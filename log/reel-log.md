@@ -1,5 +1,9 @@
 # @ai_frontiers_ Reel log
 
+**Read `PRODUCTION_RULES.md` in the repo root FIRST** — it has the deep-research
+topic-ranking process, the multi-character "director" video style, and the
+full-automation (no approval step) rule, set 2026-11-28.
+
 Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 
 | Date | Type | Topic | Status | Permalink |
