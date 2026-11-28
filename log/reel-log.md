@@ -19,7 +19,21 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-20 | VALUE | Gemini Tasks free in India (bg multi-step agent) | Posted | https://www.instagram.com/reel/Df9zwpigAZT/ |
 | 2026-11-21 | WORKSHOP AD | Zero-Code AI Workshop (weekend/calendar hook, batch 28-29 Nov per new date rule) | Posted | https://www.instagram.com/reel/Df_eqsMAKc9/ |
 | 2026-11-25 | VALUE | ChatGPT Study Mode (free, step-by-step guided learning) | Posted | https://www.instagram.com/reel/DgLKCF6BVG_/ |
-| 2026-11-26 | VALUE | Google Search AI Mode free practice quizzes (JEE/NEET, all subjects) | Rendered, awaiting Vicky yes | - |
+| 2026-11-26 | VALUE | Google Search AI Mode free practice quizzes (JEE/NEET, all subjects) | Rendered, never got a yes before the approval step was removed — stale, flagged to Vicky, not auto-published | - |
+| 2026-11-28 | VALUE | Ollama (free local/offline private AI) — deep-research top pick, ranked #1 of 4 candidates (Ollama > Groq > Aiven Text-to-SQL > Kane CLI/Qodo Gen) | Posted (first run under PRODUCTION_RULES.md: new multi-character "explainer duo" style, no approval gate) | - |
+
+### 2026-11-28 topic ranking (why Ollama won)
+Deep research (extended WebSearch) across several angles: free-AI-tool launches
+in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
+1. **Ollama** — free, open-source, runs AI models fully offline/local, data
+   never leaves the device, zero per-use cost. Chosen for broadest appeal
+   (privacy + "works with no internet" is a strong surprise hook for a
+   general audience) and strong visual/conversational potential.
+2. Groq — free LLM inference, very fast (good demo potential, less novel).
+3. Aiven Text-to-SQL — free, no signup, 13 DB dialects (solid but narrower,
+   dev/student-only audience).
+4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
+Vicky confirmed #1 (Ollama) before building.
 
 Next type due: WORKSHOP AD (both VALUE reels owed are now done, per the 2:1 ratio).
 
