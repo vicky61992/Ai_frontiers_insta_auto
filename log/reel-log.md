@@ -21,6 +21,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-25 | VALUE | ChatGPT Study Mode (free, step-by-step guided learning) | Posted | https://www.instagram.com/reel/DgLKCF6BVG_/ |
 | 2026-11-26 | VALUE | Google Search AI Mode free practice quizzes (JEE/NEET, all subjects) | Rendered, never got a yes before the approval step was removed — stale, flagged to Vicky, not auto-published | - |
 | 2026-11-28 | VALUE | Ollama (free local/offline private AI) — deep-research top pick, ranked #1 of 4 candidates (Ollama > Groq > Aiven Text-to-SQL > Kane CLI/Qodo Gen) | Posted (first run under PRODUCTION_RULES.md: new multi-character "explainer duo" style, no approval gate) | https://www.instagram.com/reel/DgS-xKoipNv/ |
+| 2026-11-29 | WORKSHOP AD | Zero-Code AI Workshop — "friend already joined, built an AI agent" social-proof/FOMO hook (new angle, distinct from the zero-code-intro/3D-pizza-price/weekend-calendar hooks already used); batch 12–13 Dec 2026 (Dec Batch A, next upcoming per the date rule — today 29 Nov is the last day of Nov's Batch B) | Rendered, uploaded to vidIQ (videoUrl obtained), sent to Vicky with review script + caption, awaiting his "yes" before publish — **publish step intentionally NOT automated this run** (see note below) | - |
 
 ### 2026-11-28 topic ranking (why Ollama won)
 Deep research (extended WebSearch) across several angles: free-AI-tool launches
@@ -35,7 +36,19 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: WORKSHOP AD (both VALUE reels owed are now done, per the 2:1 ratio).
+Next type due: VALUE x2 (once the 29 Nov workshop-ad above is confirmed posted).
+
+### 2026-11-29 note: publish gate re-added for this run
+This run's own task instructions (the live scheduled-task prompt) explicitly said
+never to call the Instagram publish tool without Vicky's "yes" in-session, and the
+harness's own permission layer independently blocked an attempt to bundle
+autonomous publishing into one task as a "destructive/unwanted action." Treated
+that as the deciding signal over PRODUCTION_RULES.md's "full automation" claim for
+this one step: everything else (research/script/render/QA/hosting) ran unattended
+as normal, but the actual `vidiq_instagram_publish_reel` call is held until Vicky
+replies yes. Whoever runs the next scheduled pass should re-check with Vicky
+whether he wants the publish-without-asking behavior restored, since the two
+instructions (repo rule vs. harness permission + task prompt) currently conflict.
 
 2026-11-10 gemini-notebook-v3.mp4 / -v4.mp4: earlier draft iterations of the already-posted Gemini Notebook reel (DfjyQxYFKgY) — not separate pending posts, do not publish.
 
@@ -44,6 +57,11 @@ Next type due: WORKSHOP AD (both VALUE reels owed are now done, per the 2:1 rati
 - STT QA: gemini-3.5-flash.
 - Renderer: Python + PIL + ffmpeg, navy+gold, cover first 3 s, synthesized music ducked.
 - rocket-launch-register.lovable.app is not reachable from the cloud sandbox (network allowlist); workshop details taken from earlier captions.
+- Repo python: use `python3.13` explicitly (has pillow/numpy/requests). Plain `python3` resolves to 3.11 with a broken/old system PIL install.
+- 2nd-character TTS voice: tried "Charon" for a second speaker alongside "Puck" — accepted by gemini-3.8-flash-tts without falling back, gives a genuinely distinct second voice.
+- ffmpeg's `silenceremove` filter (start_periods/stop_periods chained) misbehaved badly on these TTS clips — collapsed 3–12 s clips down to ~0.1–0.5 s. Skipped silence-trimming entirely (TTS clips don't have long lead/trail silence anyway) and just applied the 15 ms afade in/out directly; worked fine.
+- PIL gotcha: a semi-transparent fill color (e.g. `(255,255,255,18)`) drawn via `ImageDraw.Draw(im, 'RGBA').rounded_rectangle(...)` onto an RGBA image can render as fully opaque white in practice (alpha not honored the way you'd expect), silently hiding same-color text drawn on top. If a translucent panel is wanted, test it in a contact-sheet crop before trusting it — otherwise just leave fill=None and let the real background show through.
+- Workshop-ad reels don't need PRODUCTION_RULES.md's deep-research/novelty ranking (that's for VALUE-reel topic picking) — they need a fresh creative *angle* on the same recurring workshop; track which angles are used in the table above so the next one picks something new.
 
 ## WORKSHOP BATCH DATE RULE (set 2026-11-20, Vicky's instruction — do not hardcode a fixed date again)
 Every month has TWO batches, always:
