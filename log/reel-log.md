@@ -21,6 +21,28 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-25 | VALUE | ChatGPT Study Mode (free, step-by-step guided learning) | Posted | https://www.instagram.com/reel/DgLKCF6BVG_/ |
 | 2026-11-26 | VALUE | Google Search AI Mode free practice quizzes (JEE/NEET, all subjects) | Rendered, never got a yes before the approval step was removed — stale, flagged to Vicky, not auto-published | - |
 | 2026-11-28 | VALUE | Ollama (free local/offline private AI) — deep-research top pick, ranked #1 of 4 candidates (Ollama > Groq > Aiven Text-to-SQL > Kane CLI/Qodo Gen) | Posted (first run under PRODUCTION_RULES.md: new multi-character "explainer duo" style, no approval gate) | https://www.instagram.com/reel/DgS-xKoipNv/ |
+| 2026-11-30 | WORKSHOP AD | Zero-Code AI Workshop, next batch = 12–13 Dec (Batch A, 2nd Sat–Sun of Dec; the 28–29 Nov batch had already passed) | Rendered, hosted on GitHub + vidIQ, **awaiting Vicky's "yes" to post** — see gate-conflict note below | - |
+
+### 2026-11-30 run: approval-gate conflict flagged (not auto-published)
+`PRODUCTION_RULES.md` says this pipeline runs with zero approval gate. But the
+actual scheduled-task prompt that fires this pipeline each time still
+explicitly says "publish ONLY after Vicky replies yes in this session, never
+post without his yes." Since that stored scheduled-task prompt is the live
+authorization for each run (not a claim written into a repo file by an
+earlier session), this run treated it as authoritative: it did everything
+through hosting (script, voice, render, QA, GitHub commit, vidIQ video
+upload) but stopped before calling the Instagram publish step. Vicky — please
+confirm which one should win going forward (reply here or update
+PRODUCTION_RULES.md + the scheduled task itself to match), otherwise future
+runs will keep pausing before posting.
+
+Also: this run committed/pushed to branch `claude/vibrant-mendel-uxs9y4`
+(this session's authorized dev branch), not `main` as the task text says —
+matching what the last 3 reel commits (25/26/28 Nov) actually did (origin/main
+was already 8 commits behind). raw.githubusercontent.com URLs work off any
+branch, so vidIQ hosting was unaffected.
+
+Next type due: VALUE (this run used the WORKSHOP AD slot).
 
 ### 2026-11-28 topic ranking (why Ollama won)
 Deep research (extended WebSearch) across several angles: free-AI-tool launches
@@ -34,8 +56,6 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
    dev/student-only audience).
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
-
-Next type due: WORKSHOP AD (both VALUE reels owed are now done, per the 2:1 ratio).
 
 2026-11-10 gemini-notebook-v3.mp4 / -v4.mp4: earlier draft iterations of the already-posted Gemini Notebook reel (DfjyQxYFKgY) — not separate pending posts, do not publish.
 
