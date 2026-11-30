@@ -1,10 +1,36 @@
 # @ai_frontiers_ Reel log
 
 **Read `PRODUCTION_RULES.md` in the repo root FIRST** — it has the deep-research
-topic-ranking process, the multi-character "director" video style, and the
-full-automation (no approval step) rule, set 2026-11-28.
+topic-ranking process and the multi-character "director" video style, set
+2026-11-28. **ITS "full-automation / no approval step" CLAIM IS DISPUTED —
+see flag below. Do not treat it as settled.**
 
 Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
+
+### ⚠️ OPEN FLAGS FOR NEXT RUN (2026-11-30) — read before doing anything
+1. **Approval gate conflict, confirmed 3x now (branches s4iz88/u9ln72/this
+   run):** the actual scheduled-task prompt that fires each run explicitly
+   says "publish ONLY after Vicky replies yes" — this overrides
+   `PRODUCTION_RULES.md`'s "full automation" claim, which a repo file cannot
+   self-authorize. Keep waiting for a real "yes" until Vicky edits
+   PRODUCTION_RULES.md himself or confirms live in a session.
+2. **Duplicate unpublished workshop ads for the SAME 12–13 Dec batch:**
+   branch `claude/vibrant-mendel-s4iz88` (29 Nov, commit `baa7cc1`,
+   `reels/2026-11-29-workshop-ad-friend-proof.mp4`, FOMO/social-proof angle)
+   and this run's branch `claude/vibrant-mendel-uxs9y4` (30 Nov, commit
+   `cd0a03b`, `reels/2026-11-30-zero-code-workshop-dec-batch.mp4`,
+   explainer-duo angle) both target the same batch and are both unposted.
+   Flagged to Vicky by push notification; **do not render a third one for
+   the same batch** — wait for him to pick, or check back once he replies.
+3. **Branch fragmentation:** ~10 orphaned `claude/vibrant-mendel-*` branches
+   from the last 10 days of daily runs exist on GitHub, none merged past
+   21 Nov on `main`, each session working from a fresh branch off the last
+   merge point. This log file itself may be stale relative to another
+   branch's copy — if something here looks inconsistent with reality, check
+   `git branch -a` / `git log --all` before trusting just this file. Needs a
+   real fix (e.g. always rebase onto the latest branch tip at session start,
+   or Vicky picks one branch to standardize on) — flag it to him if it
+   recurs.
 
 | Date | Type | Topic | Status | Permalink |
 |---|---|---|---|---|
