@@ -21,7 +21,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-25 | VALUE | ChatGPT Study Mode (free, step-by-step guided learning) | Posted | https://www.instagram.com/reel/DgLKCF6BVG_/ |
 | 2026-11-26 | VALUE | Google Search AI Mode free practice quizzes (JEE/NEET, all subjects) | Rendered, never got a yes before the approval step was removed — stale, flagged to Vicky, not auto-published | - |
 | 2026-11-28 | VALUE | Ollama (free local/offline private AI) — deep-research top pick, ranked #1 of 4 candidates (Ollama > Groq > Aiven Text-to-SQL > Kane CLI/Qodo Gen) | Posted (first run under PRODUCTION_RULES.md: new multi-character "explainer duo" style, no approval gate) | https://www.instagram.com/reel/DgS-xKoipNv/ |
-| 2026-11-30 | WORKSHOP AD | "YouTube free hai, workshop kyun" — dekhna vs khud karna hook, batch 12-13 Dec per date rule | Posted (fully automated, explainer-duo style) | PENDING |
+| 2026-11-30 | WORKSHOP AD | "YouTube free hai, workshop kyun" — dekhna vs khud karna hook, batch 12-13 Dec per date rule | Posted (fully automated, explainer-duo style) | https://www.instagram.com/reel/DgYF_1gqzZD/ |
 
 ### 2026-11-28 topic ranking (why Ollama won)
 Deep research (extended WebSearch) across several angles: free-AI-tool launches
