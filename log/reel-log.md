@@ -22,6 +22,28 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-26 | VALUE | Google Search AI Mode free practice quizzes (JEE/NEET, all subjects) | Rendered, never got a yes before the approval step was removed — stale, flagged to Vicky, not auto-published | - |
 | 2026-11-28 | VALUE | Ollama (free local/offline private AI) — deep-research top pick, ranked #1 of 4 candidates (Ollama > Groq > Aiven Text-to-SQL > Kane CLI/Qodo Gen) | Posted (first run under PRODUCTION_RULES.md: new multi-character "explainer duo" style, no approval gate) | https://www.instagram.com/reel/DgS-xKoipNv/ |
 | 2026-11-30 | WORKSHOP AD | "YouTube free hai, workshop kyun" — dekhna vs khud karna hook, batch 12-13 Dec per date rule | Posted (fully automated, explainer-duo style) | https://www.instagram.com/reel/DgYF_1gqzZD/ |
+| 2026-12-01 | VALUE | Gemini Skills replacing Gems (Gems read-only since 17 Nov, fully deleted 17 Dec 2026) — deep-research top pick, ranked #1 of 4 candidates (Gemini Skills > Napkin AI > Krea AI > Opal) | Posted (fully automated, explainer-duo style, two distinct TTS voices) | https://www.instagram.com/reel/DgZE2Q2hYjH/ |
+
+### 2026-12-01 topic ranking (why Gemini Skills won)
+Deep research (extended WebSearch) across several angles: new free AI tool
+launches, Gemini/ChatGPT free-tier feature changes, obscure free productivity
+tools. Ranked candidates:
+1. **Gemini Skills** — Google confirmed (own developers.google.com/opal/faq +
+   Google Labs' own X post) that Opal shut down 17 Nov 2026 and Gems are
+   being replaced by Skills: Gems went read-only for personal accounts on
+   17 Nov 2026 and are fully deleted 17 Dec 2026. Skills are free for all
+   personal Google accounts (18+), no subscription, create via
+   gemini.google.com → Settings → Skills, invoke with "/skillname" in chat.
+   Chosen for genuine urgency (16 days left to save old Gems), verified
+   facts, and direct fit with the "Zero-Code AI" workshop branding.
+2. Napkin AI — free tier (500 credits/wk, unlimited exports), text-to-visual,
+   solid but less urgent/novel.
+3. Krea AI — real-time AI image canvas, fun demo but free-tier details
+   (commercial use, real-time model access) disputed across sources.
+4. Opal — REJECTED: confirmed shut down 17 Nov 2026 (would have been a false
+   claim to feature it as a live free tool).
+Full automation, no approval step needed (per PRODUCTION_RULES.md) — picked,
+built, and posted top-to-bottom in one run.
 
 ### 2026-11-28 topic ranking (why Ollama won)
 Deep research (extended WebSearch) across several angles: free-AI-tool launches
@@ -36,14 +58,29 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: WORKSHOP AD (both VALUE reels owed are now done, per the 2:1 ratio).
+Next type due: VALUE (1 more VALUE Reel owed before the next WORKSHOP AD, per the 2:1 ratio — 30 Nov was WORKSHOP AD, 1 Dec was VALUE #1 of 2).
+
+Previous-Reel performance check (1 Dec run, via vidiq_instagram_my_post_analytics):
+30 Nov workshop-ad reel (DgYF_1gqzZD) — 124 views, 1 like, 10.1% avg watched,
+77.3% skip rate. 28 Nov Ollama reel (DgS-xKoipNv) — 155 views, 3 likes,
+1 share, 15.0% avg watched, 61.2% skip rate. Both reels have low retention
+(skip rate >60%) — worth a look at hook strength / pacing in a future run.
 
 2026-11-10 gemini-notebook-v3.mp4 / -v4.mp4: earlier draft iterations of the already-posted Gemini Notebook reel (DfjyQxYFKgY) — not separate pending posts, do not publish.
 
 ## Notes
-- Voice: gemini-3.8-flash-tts, Puck, one request per scene ~25 s apart (429 on back-to-back calls; retry after ~20–40 s). Keep only WAV data chunk.
+- Voice: gemini-3.8-flash-tts (fallback gemini-2.5-flash-preview-tts on 429/503),
+  Puck for the teacher character, Kore for the student character — Kore was
+  accepted (no rejection/fallback needed) for the 1 Dec reel's two-voice cast.
+  One request per line/turn, ~25 s apart. Keep only WAV data chunk.
 - STT QA: gemini-3.5-flash.
 - Renderer: Python + PIL + ffmpeg, navy+gold, cover first 3 s, synthesized music ducked.
+  IMPORTANT (found 1 Dec 2026): the sandbox's default `python3` (3.11) has a
+  broken system Pillow (apt PIL compiled for a different cpython ABI, so
+  `from PIL import Image` fails with "_imaging" ImportError even though
+  `import PIL` succeeds). Use `python3.13` (has a working pip-installed
+  Pillow 13.0.0) for all PIL/rendering scripts; plain stdlib scripts
+  (TTS/music/join, no PIL) are fine under either.
 - rocket-launch-register.lovable.app is not reachable from the cloud sandbox (network allowlist); workshop details taken from earlier captions.
 
 ## WORKSHOP BATCH DATE RULE (set 2026-11-20, Vicky's instruction — do not hardcode a fixed date again)
