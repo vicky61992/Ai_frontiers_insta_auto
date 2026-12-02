@@ -23,6 +23,26 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-28 | VALUE | Ollama (free local/offline private AI) — deep-research top pick, ranked #1 of 4 candidates (Ollama > Groq > Aiven Text-to-SQL > Kane CLI/Qodo Gen) | Posted (first run under PRODUCTION_RULES.md: new multi-character "explainer duo" style, no approval gate) | https://www.instagram.com/reel/DgS-xKoipNv/ |
 | 2026-11-30 | WORKSHOP AD | "YouTube free hai, workshop kyun" — dekhna vs khud karna hook, batch 12-13 Dec per date rule | Posted (fully automated, explainer-duo style) | https://www.instagram.com/reel/DgYF_1gqzZD/ |
 | 2026-12-01 | VALUE | Gemini Skills replacing Gems (Gems read-only since 17 Nov, fully deleted 17 Dec 2026) — deep-research top pick, ranked #1 of 4 candidates (Gemini Skills > Napkin AI > Krea AI > Opal) | Posted (fully automated, explainer-duo style, two distinct TTS voices) | https://www.instagram.com/reel/DgZE2Q2hYjH/ |
+| 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
+
+### 2026-12-02 topic ranking (why Gemini Career Coach won)
+Deep research (extended WebSearch) across several angles: new free AI tool
+launches, Gemini free-tier feature changes, hidden ChatGPT tricks, obscure
+Nov 2026 launches. Ranked candidates:
+1. **Gemini Career Coach** — official gemini.google/in/discover/ai-career-coach
+   page confirms: free resume + cover-letter drafting via Canvas, plus
+   real-time spoken mock-interview practice via Gemini Live, no Google AI Pro
+   required, available in India. Chosen for genuine practical value
+   (job-hunting is highly relevant to the account's student/professional
+   audience), verifiable facts, and strong visual/demo potential.
+2. Gemini "Guided Learning" (free Socratic tutoring, LearnLM) — rejected: too
+   close in spirit to the already-posted "ChatGPT Study Mode" reel (25 Nov).
+3. Gemini custom GIF generation (Omni 1.2 Flash, launched 20 Nov 2026) —
+   rejected: multiple sources confirm it needs a paid Google AI plan and is
+   not available in India — would have been a false "free tool" claim.
+4. ChatGPT Projects free for all tiers — rejected: actually launched Sept
+   2025, not new, already widely covered.
+(Canva free AI tools were also considered and rejected as too generic/overdone.)
 
 ### 2026-12-01 topic ranking (why Gemini Skills won)
 Deep research (extended WebSearch) across several angles: new free AI tool
@@ -58,13 +78,16 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (1 more VALUE Reel owed before the next WORKSHOP AD, per the 2:1 ratio — 30 Nov was WORKSHOP AD, 1 Dec was VALUE #1 of 2).
+Next type due: WORKSHOP AD (2:1 ratio complete — 30 Nov was WORKSHOP AD, 1 Dec and 2 Dec were VALUE #1 and #2 of 2).
 
-Previous-Reel performance check (1 Dec run, via vidiq_instagram_my_post_analytics):
-30 Nov workshop-ad reel (DgYF_1gqzZD) — 124 views, 1 like, 10.1% avg watched,
-77.3% skip rate. 28 Nov Ollama reel (DgS-xKoipNv) — 155 views, 3 likes,
-1 share, 15.0% avg watched, 61.2% skip rate. Both reels have low retention
-(skip rate >60%) — worth a look at hook strength / pacing in a future run.
+Previous-Reel performance check (2 Dec run, via vidiq_instagram_my_post_analytics):
+1 Dec Gemini Skills reel (DgZE2Q2hYjH) — 140 views, 1 like, 8.7% avg watched,
+64.3% skip rate. 30 Nov workshop-ad reel (DgYF_1gqzZD) — 136 views, 2 likes,
+10.1% avg watched, 77.7% skip rate. 28 Nov Ollama reel (DgS-xKoipNv) — 156
+views, 3 likes, 1 share, 14.9% avg watched, 61.5% skip rate. Retention is
+consistently low across all recent reels (skip rate 60-78%, most viewers
+leaving well before scene 2) — the hook (first 3s) and overall pacing are
+worth rethinking in an upcoming run, not just topic selection.
 
 2026-11-10 gemini-notebook-v3.mp4 / -v4.mp4: earlier draft iterations of the already-posted Gemini Notebook reel (DfjyQxYFKgY) — not separate pending posts, do not publish.
 
