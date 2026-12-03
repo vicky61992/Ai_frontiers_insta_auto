@@ -24,6 +24,31 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-30 | WORKSHOP AD | "YouTube free hai, workshop kyun" — dekhna vs khud karna hook, batch 12-13 Dec per date rule | Posted (fully automated, explainer-duo style) | https://www.instagram.com/reel/DgYF_1gqzZD/ |
 | 2026-12-01 | VALUE | Gemini Skills replacing Gems (Gems read-only since 17 Nov, fully deleted 17 Dec 2026) — deep-research top pick, ranked #1 of 4 candidates (Gemini Skills > Napkin AI > Krea AI > Opal) | Posted (fully automated, explainer-duo style, two distinct TTS voices) | https://www.instagram.com/reel/DgZE2Q2hYjH/ |
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
+| 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Rendered + sent to Vicky for review (video + cover.jpg + voice.mp3 + script + caption), awaiting his "yes" — **not yet posted**. See note below on the approval-step conflict. | - |
+
+### 2026-12-03 note: approval-step conflict (PRODUCTION_RULES.md vs. this run's scheduled-task prompt)
+PRODUCTION_RULES.md (28 Nov) says the recurring pipeline should run with zero
+approval gate. But the scheduled-task prompt that actually fired this run
+explicitly restores the "send Vicky the files + wait for his literal 'yes'
+before vidiq_instagram_publish_reel" step. Treated the live scheduled-task
+prompt as the more current instruction and did NOT auto-publish. If Vicky
+wants full automation back, he should update the scheduled task's stored
+prompt (not just this repo file) to drop that step.
+
+### 2026-12-03 build notes (workshop-vs-reels reel)
+- Final mp4: `reels/2026-12-03-workshop-vs-reels.mp4`, commit `d116925`,
+  pushed to `main`. ffprobe: 1080x1920, 43.7s, AAC audio present — within spec.
+- vidIQ upload done ahead of time (`vidiq_video_upload`, uploadId
+  `7d80fc37-fcec-4bc3-9b0e-a7dbfe1fcaed`) so publish can happen immediately
+  once Vicky says yes — note its returned `videoUrl` is a signed, time-limited
+  storage.googleapis.com URL; re-upload from the GitHub raw URL
+  (`https://raw.githubusercontent.com/vicky61992/Ai_frontiers_insta_auto/main/reels/2026-12-03-workshop-vs-reels.mp4`)
+  if it has expired by the time he replies.
+- Lesson for future runs: the build agent's working dir (`work9/`) had no
+  `notes.txt` logging whether any TTS/STT retries happened — couldn't confirm
+  either way after the fact. Future build agents should drop a short
+  `notes.txt` with any retries/fallbacks hit, even if none, so the log can
+  record it accurately instead of "undocumented."
 
 ### 2026-12-02 topic ranking (why Gemini Career Coach won)
 Deep research (extended WebSearch) across several angles: new free AI tool
@@ -78,16 +103,19 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: WORKSHOP AD (2:1 ratio complete — 30 Nov was WORKSHOP AD, 1 Dec and 2 Dec were VALUE #1 and #2 of 2).
+Next type due: VALUE (3 Dec was WORKSHOP AD; next two runs should be VALUE #1 and #2 before another WORKSHOP AD) — but ONLY once the 3 Dec workshop-ad reel above has actually been posted (or explicitly dropped by Vicky); don't let it go stale like the 26 Nov one did.
 
-Previous-Reel performance check (2 Dec run, via vidiq_instagram_my_post_analytics):
-1 Dec Gemini Skills reel (DgZE2Q2hYjH) — 140 views, 1 like, 8.7% avg watched,
-64.3% skip rate. 30 Nov workshop-ad reel (DgYF_1gqzZD) — 136 views, 2 likes,
-10.1% avg watched, 77.7% skip rate. 28 Nov Ollama reel (DgS-xKoipNv) — 156
-views, 3 likes, 1 share, 14.9% avg watched, 61.5% skip rate. Retention is
-consistently low across all recent reels (skip rate 60-78%, most viewers
-leaving well before scene 2) — the hook (first 3s) and overall pacing are
-worth rethinking in an upcoming run, not just topic selection.
+Previous-Reel performance check (3 Dec run, via vidiq_instagram_my_post_analytics):
+2 Dec Career Coach reel (Dgbq-nXBQP1) — 1231 views, 15 likes, 2 comments, 13
+shares, 34 saves, 63s, 10.3% avg watched, 65.7% skip rate — a big jump in
+reach/shares/saves vs. the ~140-view range of the prior few reels, even
+though skip rate is still similar. 1 Dec Gemini Skills reel (DgZE2Q2hYjH) —
+141 views, 1 like, 8.7% avg watched, 64.6% skip rate. 30 Nov workshop-ad reel
+(DgYF_1gqzZD) — 139 views, 3 likes, 10.2% avg watched, 78.2% skip rate.
+Retention is still consistently low (skip rate ~65-78%) but reach/engagement
+on the 2 Dec reel broke out of the ~140-view range — worth watching whether
+that holds or was a one-off (topic relevance to the student/professional
+audience, or an algorithmic push) before changing the format again.
 
 2026-11-10 gemini-notebook-v3.mp4 / -v4.mp4: earlier draft iterations of the already-posted Gemini Notebook reel (DfjyQxYFKgY) — not separate pending posts, do not publish.
 
