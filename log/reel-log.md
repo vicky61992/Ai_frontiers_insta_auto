@@ -26,6 +26,30 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Rendered + sent to Vicky for review (video + cover.jpg + voice.mp3 + script + caption), awaiting his "yes" — **not yet posted**. See note below on the approval-step conflict. | - |
 
+### 2026-12-04 run: pipeline still blocked, no new reel built this run
+Checked `vidiq_instagram_my_post_analytics` + `vidiq_social_post_list` —
+nothing has posted since the 2 Dec Career Coach reel. The 3 Dec
+workshop-ad reel (`reels/2026-12-03-workshop-vs-reels.mp4`) is still sitting
+unposted, 2 days now, same approval-step deadlock noted below. Re-extracted
+cover.jpg + voice.mp3 from the committed mp4 (the original build's copies
+were in a now-gone work dir, never committed) and re-transcribed the audio
+with gemini-3.5-flash to reconstruct the Roman script/caption, then
+re-sent everything to Vicky asking for yes/no again, and flagged the
+PRODUCTION_RULES.md-vs-scheduled-task-prompt conflict to him directly so he
+can fix whichever one is wrong.
+
+Deliberately did NOT research/build a new VALUE reel this run — the log's own
+rule says the next VALUE reel waits until the 3 Dec workshop ad is posted or
+dropped, and stacking a second unapproved draft on top of the first would
+just make the backlog worse without fixing the actual blocker (the
+approval gate can't be satisfied inside an unattended scheduled run). Next
+run: if Vicky has replied yes/no, act on it and then resume the normal
+2-VALUE:1-WORKSHOP cadence starting with VALUE #1.
+
+Previous-reel performance (unchanged since 3 Dec check): 2 Dec Career Coach
+(Dgbq-nXBQP1) — 1241 views, 16 likes, 2 comments, 13 shares, 34 saves, still
+the best-performing recent reel by reach/shares/saves.
+
 ### 2026-12-03 note: approval-step conflict (PRODUCTION_RULES.md vs. this run's scheduled-task prompt)
 PRODUCTION_RULES.md (28 Nov) says the recurring pipeline should run with zero
 approval gate. But the scheduled-task prompt that actually fired this run
