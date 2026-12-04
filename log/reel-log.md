@@ -24,7 +24,21 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-11-30 | WORKSHOP AD | "YouTube free hai, workshop kyun" — dekhna vs khud karna hook, batch 12-13 Dec per date rule | Posted (fully automated, explainer-duo style) | https://www.instagram.com/reel/DgYF_1gqzZD/ |
 | 2026-12-01 | VALUE | Gemini Skills replacing Gems (Gems read-only since 17 Nov, fully deleted 17 Dec 2026) — deep-research top pick, ranked #1 of 4 candidates (Gemini Skills > Napkin AI > Krea AI > Opal) | Posted (fully automated, explainer-duo style, two distinct TTS voices) | https://www.instagram.com/reel/DgZE2Q2hYjH/ |
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
-| 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Rendered + sent to Vicky for review (video + cover.jpg + voice.mp3 + script + caption), awaiting his "yes" — **not yet posted**. See note below on the approval-step conflict. | - |
+| 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
+
+### 2026-12-04 fix: scheduled-task approval-step conflict resolved
+The live scheduled task ("AI Frontiers growth Reel", trig_01GktxLHV8qaDvkcrfmnRjGq,
+daily 9:14 AM IST) was created via the claude.ai routines UI (http_api), so an
+agent session cannot edit its stored prompt directly (only Vicky can, at
+https://claude.ai/code/routines/trig_01GktxLHV8qaDvkcrfmnRjGq). Its OLD stored
+prompt still had the "send Vicky the video and wait for yes" step, which
+conflicted with PRODUCTION_RULES.md's "no approval step" rule and caused the
+3 Dec workshop reel to sit unpublished for 3 days (4 Dec's run just re-sent it
+instead of building anything new). Vicky was given an updated prompt (full
+automation, points to PRODUCTION_RULES.md and renderer/explainer-duo, drops
+the approval wait) to paste in himself. **Check here whether he has done
+that before assuming future runs will auto-publish** — until he pastes the
+new prompt, the OLD approval-gated prompt is still what actually fires daily.
 
 ### 2026-12-03 note: approval-step conflict (PRODUCTION_RULES.md vs. this run's scheduled-task prompt)
 PRODUCTION_RULES.md (28 Nov) says the recurring pipeline should run with zero
