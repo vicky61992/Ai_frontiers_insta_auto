@@ -25,6 +25,19 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-01 | VALUE | Gemini Skills replacing Gems (Gems read-only since 17 Nov, fully deleted 17 Dec 2026) — deep-research top pick, ranked #1 of 4 candidates (Gemini Skills > Napkin AI > Krea AI > Opal) | Posted (fully automated, explainer-duo style, two distinct TTS voices) | https://www.instagram.com/reel/DgZE2Q2hYjH/ |
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
+| 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/PENDING |
+
+### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
+The earlier same-day attempt used ~2 TTS calls per scene (one per character
+turn within a scene) → 13-14 total calls, and hit the Gemini free tier's
+~10/day cap on the primary model before finishing. This run instead kept the
+original 7-scenes-7-calls structure (one speaker/line per scene beat,
+alternating student/teacher across scenes rather than within them) and
+completed with zero quota issues. **Future runs: default to ≤7 TTS calls per
+reel** (one per scene) unless there's a strong reason to split a scene into
+two character lines — the conversational feel still comes through via
+speaker alternation across scenes, speech bubbles, and reactive animation,
+without needing twice the TTS budget.
 
 ### 2026-12-04 fix: scheduled-task approval-step conflict resolved
 The live scheduled task ("AI Frontiers growth Reel", trig_01GktxLHV8qaDvkcrfmnRjGq,
