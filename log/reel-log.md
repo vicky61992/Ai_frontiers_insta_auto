@@ -26,6 +26,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
+| 2026-12-06 | VALUE | Gemini Notebook's free "Featured Notebooks" — curated, ready-made notebooks (NYT "Your Money Adviser", Harvard Business Review's Emotional Intelligence series, TED talks w/ Chris Anderson) you can ask questions of for free with zero upload, a genuinely free feature most users (even AI-space people) don't know exists — deep-research top pick, ranked #1 of 5 candidates (Featured Notebooks > Gemini Tasks free in 190 countries (low novelty — India already had it since the 6-country rollout) > Perplexity Comet browser (agent features stay paywalled, weak "free" claim) > Nano Banana Pro (conflicting/confusing free-tier limits across sources, risk of false claim) > ChatGPT free unlimited chats + Think button (actually an August 2026 announcement, stale, not new)). This is the 2nd VALUE reel after the 3 Dec workshop ad, completing the 2:1 ratio — next type due is WORKSHOP AD. | Posted (fully automated, explainer-duo style, Kore/Puck voices, 7 TTS calls + 1 fallback retry) | https://www.instagram.com/reel/Dgl8mXkhdiO/ |
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
@@ -130,7 +131,58 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (3 Dec was WORKSHOP AD; next two runs should be VALUE #1 and #2 before another WORKSHOP AD) — but ONLY once the 3 Dec workshop-ad reel above has actually been posted (or explicitly dropped by Vicky); don't let it go stale like the 26 Nov one did.
+Next type due: WORKSHOP AD (3 Dec was WORKSHOP AD, 5 Dec and 6 Dec were VALUE #1 and #2 — ratio complete, next run should be a workshop-ad reel; recompute the batch date live, don't reuse 12-13 Dec once it has passed).
+
+### 2026-12-06 build notes (Gemini Notebook Featured Notebooks reel)
+- Repo push: this session's environment restricted pushes to branch
+  `claude/vibrant-mendel-much67` only (not `main`). Committed the reel there
+  and pushed; the raw.githubusercontent.com URL used for vidIQ upload points
+  at that branch (`.../claude/vibrant-mendel-much67/reels/...mp4`), not main.
+  **Future runs: check which branch this session is allowed to push to
+  before building the raw URL** — if a future session can push to main,
+  prefer that for consistency with earlier reels, but a non-main branch raw
+  URL works identically for vidIQ/Instagram, it just means the file won't be
+  on `main` until someone merges the branch. Vicky may want to merge
+  `claude/vibrant-mendel-much67` into `main` periodically.
+- TTS: all 7 scenes used gemini-3.8-flash-tts except scene 7, which hit the
+  free-tier's 10/day cap mid-run and fell back to gemini-2.5-flash-preview-tts
+  automatically (no manual retry needed, no run-stopping issue). Kore
+  (student) / Puck (teacher), matching the voice pair that worked cleanly on
+  1 Dec.
+- QA note: the automatic transcript-diff flagged scenes 1 and 7 as low
+  word-overlap, but on manual read the transcripts matched the script
+  exactly in meaning — gemini-3.5-flash just transliterates English
+  loanwords/numbers into Devanagari phonetics ("Harvard Business Review" →
+  "हार्वर्ड बिजनेस रिव्यू", "12" → "12" vs "बारह") rather than keeping them
+  Latin/digit, so a literal string/word-overlap diff undercounts matches that
+  are actually correct. No regeneration was done (would have burned more of
+  the daily TTS quota for a false positive) — future runs should normalize
+  common English-loanword transliterations before diffing, or just read the
+  transcript manually when overlap is borderline instead of auto-failing.
+- Font note (important, re-confirmed): this sandbox has **no Devanagari-
+  capable font installed** (checked `fc-list | grep -i devanagari`, found
+  nothing). Caught before rendering — all on-screen text (captions AND
+  speech-bubble reaction words) was kept in Roman Hinglish/English only.
+  Any future script change that puts Devanagari text into a PIL-rendered
+  frame (not just the TTS/caption text, which was already Roman) will render
+  as blank tofu boxes. Good to re-check if a different renderer/font dir is
+  ever used.
+- Renderer: extended `renderer/explainer-duo/duo.py` primitives in a
+  standalone `work10/render.py` (not merged back into duo.py) with a
+  per-scene whiteboard tab bar (Featured/NYT/HBR/TED/Workshop) and a small
+  boxes+arrows diagram per scene; captions in a solid bar at y=1010-1085,
+  comfortably below the whiteboard (ends y=980) and above the character
+  heads — no overlap. Full 1529-frame render took ~25s (python3, no PIL ABI
+  issue this time — python3 here was already 3.13.18, so the 1 Dec note
+  about needing python3.13 explicitly may be sandbox-specific/no longer
+  needed, but keep checking `from PIL import Image` first before assuming).
+- Final mp4 50.96s, 1080x1920, AAC audio — within the 38-65s ffprobe spec.
+- Previous-reel check (via vidiq_instagram_my_post_analytics): 5 Dec AI
+  Studio reel (DgkVSFzzOwx) — 206 views, 2 likes, 2 comments, 2 shares, 2
+  saves, 15.2% avg watched, 64.1% skip rate — better engagement and lower
+  skip rate than the 3 Dec workshop reel (126 views, 10.5% avg watched,
+  67.5% skip) and the 2 Dec reel's views have likely grown further since
+  since last checked; retention is still the weak point across the board.
 
 Previous-Reel performance check (3 Dec run, via vidiq_instagram_my_post_analytics):
 2 Dec Career Coach reel (Dgbq-nXBQP1) — 1231 views, 15 likes, 2 comments, 13
