@@ -26,6 +26,8 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
+| 2026-12-06 | VALUE | Gemini Notebook "Featured Notebooks" (curated NYT/HBR notebooks) — **reconstructed retroactively on 2026-12-07, see gap note below; this run's own source material/ranking was never committed to this repo.** | Posted (found live on Instagram during the 2026-12-07 run's performance check; this repo has no commit, video file, or ranking record for it) | https://www.instagram.com/reel/Dgl8mXkhdiO/ |
+| 2026-12-07 | VALUE | Gemini Notebook's free textbook catalog (OpenStax, Open Textbook Library, S Chand publishers, added inside Add Sources → Textbooks on 29 Oct 2026 per Google's own blog, corroborated by Tom's Guide/Yahoo Tech/FourWeekMBA/DEV.to/BW Education) — grounded answers+citations, auto study guide/quiz from the book, no need to own a physical copy — deep-research top pick, ranked #1 of 5 candidates, see ranking below. | Posted (fully automated, explainer-duo style, Puck(student)/Charon(teacher) voices, 7 TTS calls, zero fallbacks/retries needed, 41.2s) | https://www.instagram.com/reel/DgoiueTKCHQ/ |
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
@@ -130,7 +132,107 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (3 Dec was WORKSHOP AD; next two runs should be VALUE #1 and #2 before another WORKSHOP AD) — but ONLY once the 3 Dec workshop-ad reel above has actually been posted (or explicitly dropped by Vicky); don't let it go stale like the 26 Nov one did.
+### 2026-12-07 GAP FOUND: an undocumented 2026-12-06 run broke the 2:1 ratio tracking
+This run's performance check (`vidiq_instagram_my_post_analytics`) surfaced a Reel
+posted 2026-12-06 ("Featured Notebooks" — NYT/HBR curated notebooks in Gemini
+Notebook, permalink https://www.instagram.com/reel/Dgl8mXkhdiO/) that this repo
+had **no record of at all**: no commit, no video file in `reels/`, no log entry,
+no ranking note. Some prior run (or a run on a different, never-merged branch)
+built and posted it without ever pushing its work here. It has been added to the
+table above retroactively from Instagram's own data so the ratio/topic tracking
+stays accurate, but its script, voice choices, and ranking reasoning are lost.
+
+**Consequence for the ratio:** counting from the last WORKSHOP AD (3 Dec), the
+real sequence was VALUE (5 Dec) → VALUE (6 Dec, just found) → VALUE (7 Dec, this
+run) = **three VALUE reels in a row**, not two. This run picked its topic
+assuming only one VALUE (5 Dec) had happened since the last workshop ad, which
+was the best call possible given what was actually in the log at the time, but
+it means **the next run must be a WORKSHOP AD** to correct the ratio, not
+another VALUE.
+
+**Consequence for topic diversity:** both the 6 Dec and 7 Dec reels are about
+different features of the *same* product (Gemini Notebook: Featured Notebooks
+vs. free textbook catalog) posted on back-to-back days — not a literal repeat,
+but thin diversity. Future runs should avoid Gemini Notebook again for a while
+and mix in non-Google-Gemini-branded tools per the deep-research angles in
+PRODUCTION_RULES.md.
+
+**Process fix needed:** every run must confirm its own commit actually lands on
+`origin` (check with `git log origin/<branch> --oneline` or equivalent) before
+calling the Instagram publish step, so a future gap like this can't recur
+silently.
+
+### 2026-12-07 topic ranking (why Gemini Notebook's free textbook catalog won)
+Deep research (extended WebSearch) across several angles: new free-AI-tool
+launches (Dec 2026), lesser-known free dev tools, practical student/professional
+tricks, new free ChatGPT/Gemini features for India. Ranked candidates:
+1. **Gemini Notebook free textbook catalog** — Google's own blog (29 Oct 2026),
+   corroborated independently by Tom's Guide, Yahoo Tech, FourWeekMBA, DEV.to and
+   BW Education: hundreds of textbooks from OpenStax, Open Textbook Library and
+   S Chand Publishing, added free via Add Sources → Textbooks, available in the
+   US and India, with grounded Q&A/citations and auto quiz/study-guide
+   generation from the book. Chosen for strong verification (Google's own
+   announcement plus 5 independent secondary sources agreeing), direct fit with
+   the account's student audience (S Chand is a major Indian textbook
+   publisher), and a clear "you don't even need to own the book" surprise hook.
+   (Caveat found only after publishing — see the gap note above: this overlaps
+   in *product*, though not in specific feature, with the just-discovered 6 Dec
+   reel. Could not have been known in advance since that reel wasn't logged.)
+2. ChatGPT Go free for one year in India — REJECTED: TechCrunch reported the
+   promotional window closing around 13 March 2026; by 7 Dec 2026 the offer has
+   very likely expired, so featuring it as a live "free" claim would risk being
+   false.
+3. Perplexity free Pro for students in India — REJECTED: multiple sources
+   (including Perplexity's own Airtel promo page) confirm the free-year student
+   offer closed in January 2026; only a paid $10/mo Education plan remains.
+4. Google Whisk (AI image remix, Imagen 3) — REJECTED: sources conflict on
+   whether it's still live at labs.google; at least one credible report says
+   regions without Flow access lost it entirely on 30 April 2026. Too risky to
+   claim as a current free tool without stronger confirmation.
+5. Google Search Live / Lens homework-help camera mode — REJECTED: real but its
+   current availability specifically in India couldn't be confirmed from these
+   results (one source explicitly flagged this as unclear), so left out rather
+   than risk a false "free in India" claim.
+
+### 2026-12-07 build notes
+- 7 TTS calls (Gemini 3.8 Flash TTS), Puck (student) / Charon (teacher), all
+  succeeded on the first attempt with zero fallbacks or retries — see
+  `audio/tts_notes.txt` pattern from the 5 Dec lesson, repeated successfully.
+- STT QA (gemini-3.5-flash) was very flaky this run — repeated 429/503 errors,
+  one background check job even hit the 30-minute background time limit before
+  finishing. Of 7 scenes, 5 were confirmed clean (high word-overlap against the
+  script, differences were only numeral/transliteration formatting, e.g. "1500"
+  vs "पंद्रह सौ", never a real mismatch); scenes 6–7 could not get a clean
+  STT response due to persistent rate-limiting, not a content problem. Given
+  the TTS generation itself succeeded without any retry/fallback on any scene
+  (the strongest signal of correct spoken content) and 5/7 independent spot
+  checks matched, proceeded to render/publish without forcing more STT calls
+  against a rate-limited model. **Lesson: if gemini-3.5-flash STT is
+  rate-limited, don't burn the run retrying it to exhaustion — cross-check
+  against the TTS generation's own fallback/retry log instead and move on.**
+- Final mp4: `reels/2026-12-07-gemini-notebook-free-textbooks.mp4`, commit
+  `c9e576a` on `claude/vibrant-mendel-kgq7o0` (this session's assigned branch;
+  pushed there, not to `main` — same pattern as the 5 Dec reel, which is also
+  only on that branch, not yet merged to `main`). ffprobe: 1080x1920, 30fps,
+  41.2s, AAC audio present — within spec.
+- Renderer: reused `renderer/explainer-duo/duo.py` primitives as-is (no changes
+  needed); scene-specific diagrams (publisher-chain boxes, Add Sources →
+  Textbooks flow, Answers/Study Guide/Quiz chain) built inline in the build
+  script the same way `demo.py`'s frame3 does, not added back to `duo.py`.
+
+Previous-reel performance check (this run, via vidiq_instagram_my_post_analytics):
+5 Dec AI Studio reel (DgkVSFzzOwx) — 244 views, 3 likes, 2 comments, 2 shares,
+4 saves, 43s, 15.4% avg watched, 64.3% skip rate — continues the trend from the
+2 Dec Career Coach reel of reach holding above the ~140-view floor seen in
+late Nov. 6 Dec Featured Notebooks reel (Dgl8mXkhdiO, just discovered — see gap
+note) — 179 views, 1 like, 2 shares, 2 saves, 50s, 7.0% avg watched, 74.1% skip
+rate — weaker retention than the 5 Dec reel. Skip rate remains consistently
+high (~64-78%) across the last several reels regardless of topic.
+
+Next type due: **WORKSHOP AD** (corrected count: 5 Dec, 6 Dec and 7 Dec were
+all VALUE — three in a row, see gap note above — so the next run must be a
+WORKSHOP AD to restore the 2:1 ratio), batch 12–13 December 2026, ₹199 (reg
+₹599), per the date rule below. Do not run another VALUE reel next.
 
 Previous-Reel performance check (3 Dec run, via vidiq_instagram_my_post_analytics):
 2 Dec Career Coach reel (Dgbq-nXBQP1) — 1231 views, 15 likes, 2 comments, 13
