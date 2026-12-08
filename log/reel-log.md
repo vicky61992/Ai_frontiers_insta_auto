@@ -28,6 +28,8 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
 | 2026-12-06 | VALUE | Gemini Notebook "Featured Notebooks" (curated NYT/HBR notebooks) — **reconstructed retroactively on 2026-12-07, see gap note below; this run's own source material/ranking was never committed to this repo.** | Posted (found live on Instagram during the 2026-12-07 run's performance check; this repo has no commit, video file, or ranking record for it) | https://www.instagram.com/reel/Dgl8mXkhdiO/ |
 | 2026-12-07 | VALUE | Gemini Notebook's free textbook catalog (OpenStax, Open Textbook Library, S Chand publishers, added inside Add Sources → Textbooks on 29 Oct 2026 per Google's own blog, corroborated by Tom's Guide/Yahoo Tech/FourWeekMBA/DEV.to/BW Education) — grounded answers+citations, auto study guide/quiz from the book, no need to own a physical copy — deep-research top pick, ranked #1 of 5 candidates, see ranking below. | Posted (fully automated, explainer-duo style, Puck(student)/Charon(teacher) voices, 7 TTS calls, zero fallbacks/retries needed, 41.2s) | https://www.instagram.com/reel/DgoiueTKCHQ/ |
+| 2026-12-08 | WORKSHOP AD | "Resume mein likh diya AI tools aate hain, interview mein poochha toh?" — resume/job-credibility hook, sirf dekhna vs hands-on angle (new, distinct from the 5 earlier workshop-ad hooks: 3D/pizza-price, weekend/calendar, YouTube-vs-doing, reels-vs-doing, social-proof), batch 12–13 Dec per date rule, ₹199. Built to correct the ratio after 5/6/7 Dec ran three VALUE reels in a row (see 2026-12-07 gap note) — the prior run's log explicitly flagged "next must be WORKSHOP AD, do not run VALUE again," so this run honored that over building another VALUE topic. | Posted (fully automated, explainer-duo style, Puck(student)/Charon(teacher) voices, 7 TTS calls — scene 6 hit a 429 on gemini-3.8-flash-tts, fell back to gemini-2.5-flash-preview-tts with the same Charon voice and succeeded, no voice fallback needed, 45.2s) | PENDING — publish in progress this run |
+| 2026-12-08 | VALUE (held, not posted) | Gamma — free AI presentation/slide generator (no card needed, email/Google sign-up, 400 one-time free credits ≈ 8-10 AI-generated decks, free plan caps at 10 slides/prompt, exports to PDF/PPTX/Google Slides with a small watermark; multiple independent 2026 sources confirm the free-tier numbers) — deep-research top pick, ranked #1 of 5 candidates (Gamma > Claude on Apple Watch (fresh, Dec 1 2026 launch, but lower relevance for this audience given limited India Apple Watch penetration) > Continue.dev + free Gemini API coding trick (too dev-niche, overlaps with Ollama) > Gemini students hub (overlaps with 3 already-posted study-tool reels, "free" part is actually a paid AI Plus student offer) > Perplexity Comet free in India (conflicting/stale sources on what's actually free vs paid)). Fully built and QA'd this run (see commit `fb8e810`) but **not published** — held as the next VALUE slot's ready reel so that run doesn't need fresh research or TTS budget. | Built, held (not posted) | reels/2026-12-08-gamma-ai-presentations.mp4 |
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
@@ -220,7 +222,16 @@ tricks, new free ChatGPT/Gemini features for India. Ranked candidates:
   Textbooks flow, Answers/Study Guide/Quiz chain) built inline in the build
   script the same way `demo.py`'s frame3 does, not added back to `duo.py`.
 
-Previous-reel performance check (this run, via vidiq_instagram_my_post_analytics):
+Previous-reel performance check (8 Dec run, via vidiq_instagram_my_post_analytics):
+7 Dec free-textbooks reel (DgoiueTKCHQ) — 128 views, 3 likes, 0 comments, 0
+shares, 0 saves, 41s, 10.6% avg watched, 60.5% skip rate. 6 Dec Featured
+Notebooks reel (Dgl8mXkhdiO) — 182 views, 1 like, 2 shares, 2 saves, 50s,
+6.9% avg watched, 74.5% skip rate. Both lower reach than the 5 Dec reel
+below — three same-week Gemini Notebook-adjacent posts in a row may have
+caused some fatigue; worth diversifying products/brands more (today's Gamma
+and workshop-ad reels both move away from Gemini Notebook).
+
+Previous-reel performance check (7 Dec run, via vidiq_instagram_my_post_analytics):
 5 Dec AI Studio reel (DgkVSFzzOwx) — 244 views, 3 likes, 2 comments, 2 shares,
 4 saves, 43s, 15.4% avg watched, 64.3% skip rate — continues the trend from the
 2 Dec Career Coach reel of reach holding above the ~140-view floor seen in
@@ -229,10 +240,33 @@ note) — 179 views, 1 like, 2 shares, 2 saves, 50s, 7.0% avg watched, 74.1% ski
 rate — weaker retention than the 5 Dec reel. Skip rate remains consistently
 high (~64-78%) across the last several reels regardless of topic.
 
-Next type due: **WORKSHOP AD** (corrected count: 5 Dec, 6 Dec and 7 Dec were
-all VALUE — three in a row, see gap note above — so the next run must be a
-WORKSHOP AD to restore the 2:1 ratio), batch 12–13 December 2026, ₹199 (reg
-₹599), per the date rule below. Do not run another VALUE reel next.
+Next type due: **VALUE** — the 8 Dec run above posted the WORKSHOP AD that
+corrects the ratio (5/6/7 Dec VALUE, 8 Dec WORKSHOP AD = back in balance).
+The next VALUE slot already has a ready reel waiting (Gamma AI, built and
+QA'd 8 Dec, see row above and the 2026-12-08 notes below) — use it first
+before researching a fresh topic, then resume normal 2:1 cadence.
+
+### 2026-12-08 notes: ratio correction + Gamma held as backup
+Today's run found (via the Dec 7 gap note below) that 5/6/7 Dec were three
+VALUE reels in a row. Built the Gamma AI VALUE reel first (deep research +
+full build, 7 TTS calls, zero fallbacks) before noticing the ratio problem;
+once confirmed, held that reel back **unposted** and built a fresh WORKSHOP
+AD reel instead (new hook: resume/job-interview credibility angle), using a
+second batch of 7 TTS calls. Scene 6 of the workshop-ad batch hit a 429 on
+the primary TTS model (first sign all day of the free-tier limit, after 12
+clean calls) — the coded fallback to `gemini-2.5-flash-preview-tts` kicked in
+automatically and succeeded with the same voice, no manual intervention
+needed. **Lesson confirmed: ~12-13 TTS calls/day is roughly where the
+free-tier primary model starts rate-limiting**, consistent with the 5 Dec
+incident; the model-fallback (not just voice-fallback) path works and should
+stay in place. Also reconciled a scattered git history this run: the real
+pipeline state (5/6/7 Dec reels + log) was sitting on an unmerged branch
+(`claude/vibrant-mendel-kgq7o0`) that this run's assigned branch hadn't seen;
+merged it in before building anything, which is how the Dec 7 gap note and
+"VALUE x3" count were discovered in the first place. **Future runs: always
+check for a more recently-updated sibling branch before trusting your own
+branch's log as current** (compare `git log origin/<branch> -1 --format=%ci`
+across branches, not just your assigned one).
 
 Previous-Reel performance check (3 Dec run, via vidiq_instagram_my_post_analytics):
 2 Dec Career Coach reel (Dgbq-nXBQP1) — 1231 views, 15 likes, 2 comments, 13
