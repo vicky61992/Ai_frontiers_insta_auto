@@ -26,6 +26,52 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
+| 2026-12-07 | VALUE | Gemini Notebook now pre-loaded with hundreds of free textbooks (OpenStax, Open Textbook Library, S Chand, etc.) | Posted (backfilled into this log by the 9 Dec run — was published to Instagram but this run was not logged at the time) | https://www.instagram.com/reel/DgoiueTKCHQ/ |
+| 2026-12-08 | WORKSHOP AD | "Resume mein likh diya AI tools aate hain" — interview-fail hook, dekhna vs hands-on karna angle | Posted (backfilled into this log by the 9 Dec run — was published to Instagram but this run was not logged at the time) | https://www.instagram.com/reel/DgrGLipNx63/ |
+| 2026-12-09 | VALUE | Canva "Cora" — new free AI creative assistant/agent, launched 8 Dec 2026 (replaces Canva AI), free on Canva's Free/Pro/Business plans: from one plain-language instruction it builds a presentation, website, social post, document or full video, keeps working in background, output stays a fully editable Canva design — deep-research top pick, ranked #1 of 4 candidates (Canva Cora > Yogurt free open-source meeting-notes app (too niche/professional) > Zapier Next Gen Zaps public beta (too dry/complex for 45s format) > dearCC Gen Z AI-credits startup (unverifiable/risky to feature)). Genuinely new (1 day old at time of posting), official Canva newsroom source, broad student/professional appeal, strong visual demo potential (1 instruction -> 4 outputs diagram). | Posted (fully automated, explainer-duo style, student=Puck / teacher=Charon, 7 TTS calls; scene 6 hit a 429 on gemini-3.8-flash-tts and fell back to gemini-2.5-flash-preview-tts cleanly) | https://www.instagram.com/reel/DgtqM1dIvXx/ |
+
+### 2026-12-09 build notes (Canva Cora reel)
+- **Log was out of date**: the 7-12-2026 and 8-12-2026 reels (Gemini Notebook
+  free textbooks; "Resume mein likh diya AI tools aate hain" workshop ad)
+  were live on Instagram but had never been added to this table — backfilled
+  above from `vidiq_instagram_my_post_analytics` caption previews. If a
+  future run finds posted Reels not in this table, backfill them the same
+  way before picking a new topic, so the never-repeat and ratio rules stay
+  accurate.
+- **Branch deviation**: this session's harness only allowed pushing to
+  `claude/vibrant-mendel-o70hua` (not `main`, which the standing pipeline
+  instructions assume for the raw.githubusercontent.com hosting URL). Pushed
+  the reel commit to that branch instead and built the raw URL from it
+  (`.../raw/claude/vibrant-mendel-o70hua/reels/2026-12-09-canva-cora.mp4`) —
+  it worked identically for the vidIQ upload. A future run with `main` access
+  should merge this branch into `main` so future raw URLs resolve the usual
+  way; until then, double-check which branch actually holds the latest reel.
+- Scene 6 TTS hit HTTP 429 on gemini-3.8-flash-tts; fallback to
+  gemini-2.5-flash-preview-tts succeeded immediately — no extra retries
+  needed, 7 TTS calls total as planned.
+- Found a renderer bug while QA'ing: full-frame render only covered each
+  scene's own duration, not the 0.4s inter-scene gaps baked into the joined
+  audio — video (39.5s) and audio (41.9s) drifted out of sync by ~2.4s by the
+  end. Fixed by stepping frames over the global cuts.json timeline
+  (freeze-hold the outgoing scene during each gap) instead of per-scene; this
+  fix now lives in `work10/reel.py` (not yet merged into `renderer/explainer-duo/`
+  as a reusable primitive — worth promoting next time duo.py is touched).
+- Also hit a missing-glyph ("tofu box") issue rendering the ✅ emoji with the
+  Inter font; replaced with a hand-drawn checkmark (`draw_check()`) instead of
+  relying on emoji glyphs in whiteboard text — future scripts should avoid
+  emoji in on-canvas text for the same reason (captions use emoji-free text
+  already; this was only whiteboard body text).
+
+Next type due: VALUE (one more VALUE reel before the next WORKSHOP AD, since
+12-07 + 12-09 are VALUE #1/#2 after the 12-08 workshop ad).
+
+Previous-Reel performance check (via `vidiq_instagram_my_post_analytics`):
+8 Dec workshop-ad reel (DgrGLipNx63) — 159 views, 4 likes, 1 share, 1 save,
+45s, 9.2% avg watched, 66.9% skip rate. 7 Dec textbooks reel (DgoiueTKCHQ) —
+133 views, 3 likes, 41s, 10.3% avg watched, 61.8% skip rate. Both in the same
+~130-160 view / ~60-67% skip-rate range as most recent reels (still well
+below the 2 Dec outlier's 1231 views) — no new regression, retention pattern
+holding steady.
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
