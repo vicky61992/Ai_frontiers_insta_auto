@@ -26,6 +26,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
+| 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
@@ -130,7 +131,32 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (3 Dec was WORKSHOP AD; next two runs should be VALUE #1 and #2 before another WORKSHOP AD) — but ONLY once the 3 Dec workshop-ad reel above has actually been posted (or explicitly dropped by Vicky); don't let it go stale like the 26 Nov one did.
+Next type due: WORKSHOP AD (3 Dec was WORKSHOP AD, then 5 Dec and 10 Dec were both VALUE — that's the 2:1 ratio satisfied, so the next run should be a WORKSHOP AD, batch 12-13 Dec per date rule as long as it's still upcoming when that run fires, else 26-27 Dec).
+
+### 2026-12-10 build notes (Goblin Tools reel)
+- Render bug found and fixed this run: the first pass of `render.py` generated
+  frames only for each scene's speech duration and skipped the 0.4s silent
+  gaps between scenes, so the video track (46.8s) ended up shorter than the
+  joined voice track (49.21s). `ffmpeg -shortest` then silently truncated the
+  last ~2.4s of real audio content off the end (right in the workshop CTA
+  scene) instead of failing loudly. Caught by comparing `ffprobe` duration
+  against the joined `voice.wav` duration before publishing, not just
+  checking "audio present, size in range". Fixed by rendering every frame
+  across the full timeline (including frozen end-pose frames during gaps)
+  so video and audio durations match exactly (49.2s both). **Future runs:
+  after render, always diff the rendered video's duration against the
+  joined voice.wav duration — don't rely on ffprobe's basic
+  width/height/audio-present check alone, since `-shortest` will hide a
+  video/audio length mismatch instead of erroring.**
+- `vidiq_instagram_my_post_analytics` (and account analytics) actually cost
+  5 credits per call, not free as an earlier version of the run prompt
+  assumed — the account had only 2 credits left, so the previous-reel
+  performance check for this run was skipped rather than spend real vidIQ
+  credits. Flag to Vicky: either top up vidIQ credits, or the pipeline will
+  keep skipping this step under the "never spend paid credits" rule.
+- Final mp4: `reels/2026-12-10-goblin-tools-duo.mp4`, 1080x1920, 30fps,
+  49.2s, AAC audio present — within spec. ffprobe duration verified to
+  match voice.wav (49.21s) before publish.
 
 Previous-Reel performance check (3 Dec run, via vidiq_instagram_my_post_analytics):
 2 Dec Career Coach reel (Dgbq-nXBQP1) — 1231 views, 15 likes, 2 comments, 13
