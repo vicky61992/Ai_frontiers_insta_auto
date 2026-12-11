@@ -27,6 +27,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
 | 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
+| 2026-12-11 | WORKSHOP AD | "Mujhe coding nahi aati, AI tool kaise banaunga?" — skeptic-objection hook (new angle, distinct from the 5 earlier workshop-ad hooks: generic intro, pizza/3D, weekend/calendar, "YouTube free hai", "reels dekh dekh kar"), batch 12-13 Dec per date rule (today 11 Dec, batch starts tomorrow — still upcoming), ₹199 (reg ₹599), 6-9 PM IST. Student(skeptic)+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero voice fallbacks. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/Dgy0Mgbhbii/ |
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
@@ -131,7 +132,47 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: WORKSHOP AD (3 Dec was WORKSHOP AD, then 5 Dec and 10 Dec were both VALUE — that's the 2:1 ratio satisfied, so the next run should be a WORKSHOP AD, batch 12-13 Dec per date rule as long as it's still upcoming when that run fires, else 26-27 Dec).
+Next type due: VALUE (11 Dec was WORKSHOP AD, completing the 2:1 ratio — next two runs should be VALUE topics before another WORKSHOP AD; that next workshop ad should use the 26-27 Dec batch since 12-13 Dec will have passed).
+
+### 2026-12-11 build notes (coding-doubt workshop-ad reel)
+- Fresh session container had no scratch dirs or `.gkey` from prior runs (ephemeral
+  sandbox) — recreated `.gkey` from the key given in the run prompt, chmod 600, and
+  built the whole pipeline (tts_scene.py, join.py, stt_check.py, music.py, render.py,
+  contact_sheet.py) from scratch in `work11/` since no earlier reusable scripts existed
+  on disk (only `renderer/explainer-duo/duo.py` primitives are committed to the repo).
+  **Future runs: consider committing the generic build scripts (TTS/join/STT/render
+  harness, not the per-reel content) to the repo under e.g. `renderer/pipeline/` so
+  they don't need to be rewritten every time the sandbox resets.**
+- STT QA caught a real issue: scene 3's original line used the English word "real"
+  ("...kuch real bana sakte hain?"), which gemini-3.5-flash transcribed back as "रील"
+  (Instagram "reel") — a genuine homophone risk given the account's own content is
+  reels. Reworded to "असली चीज़" (asli cheez) before rendering; regenerated only that
+  one clip (1 extra TTS call beyond the 7 scripted), re-verified by STT, then rejoined.
+  **Lesson: avoid the bare English word "real" in TTS lines for this account — prefer
+  "asli"/"sach mein" to dodge the real/reel homophone.**
+- Audio: 7 scenes, 0 fallbacks (all gemini-3.8-flash-tts, Kore=student, Puck=teacher),
+  34.4s speech + lead/gap/trail silence padding (0.6s/0.4s×6/2.2s) = 40.39s voice.wav —
+  padding was needed because raw speech alone (34.3s) would have landed under the
+  38s floor; synthesized pad/chord music (navy/gold, manually ducked under speech
+  windows via an amplitude envelope, mixed in with ffmpeg amix) brought it to spec
+  without needing extra TTS calls.
+- Video: 1080x1920, 30fps, 40.4s (video frame count matched exactly to voice.wav
+  duration up front — no `-shortest` mux, avoiding the 10 Dec truncation bug).
+  Rendered a contact sheet (mid+end frame × 7 scenes) before the full render; no
+  overlaps/cutoffs found, so no visual fix needed. Final: `reels/2026-12-11-workshop-zero-code-duo.mp4`.
+- **Branch note:** this session's environment restricts pushes to the dev branch
+  `claude/vibrant-mendel-n8ddvu` only ("push to no other branch without explicit
+  permission"), which conflicts with this file's standing instruction to commit/push
+  to `main`. Committed and pushed the reel to `claude/vibrant-mendel-n8ddvu` instead,
+  and used that branch's raw.githubusercontent.com URL (raw URLs work for any branch)
+  for the vidIQ upload — publish still succeeded. **If Vicky wants future reels'
+  history to land on `main`, either relax that session restriction or have someone
+  merge `claude/vibrant-mendel-n8ddvu` into `main` periodically** — flagging rather
+  than guessing since direct-to-main pushes were explicitly restricted this run.
+- vidIQ balance was only 2 credits (renewableResetsAt 2026-12-14) — skipped the
+  previous-reel performance check again this run since `vidiq_instagram_my_post_analytics`
+  costs 5 credits/call (confirmed 10 Dec) and the account can't cover it. Flagging
+  again: top up vidIQ credits (or wait for the 14 Dec renewal) if this check matters.
 
 ### 2026-12-10 build notes (Goblin Tools reel)
 - Render bug found and fixed this run: the first pass of `render.py` generated
