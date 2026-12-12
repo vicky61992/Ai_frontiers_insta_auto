@@ -27,6 +27,43 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
 | 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
+| 2026-12-12 | WORKSHOP AD | "2026 khatam ho raha hai, naya AI skill nahi seekha?" — year-end FOMO/resolution hook (new angle, distinct from the 5 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana), batch **26–27 Dec** (see dated note below for why not 12–13 Dec), ₹199 | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 precautionary scene-1 regen, zero real fallbacks) | https://www.instagram.com/reel/Dg1ZAgbhF1n/ |
+
+### 2026-12-12 build notes (year-end skill-upgrade workshop-ad reel)
+- **Batch-date call: used 26–27 Dec (Batch B), not 12–13 Dec (Batch A).** The
+  run fired the morning of 12 Dec, the same day Batch A's first session starts
+  at 6 PM IST — technically "not yet passed" so arguably still the literal
+  "next upcoming batch" per the date rule, but a reel posted hours before a
+  workshop's own start time gives almost no real registration/payment window,
+  especially for anyone who doesn't see it until later that day. Treated this
+  as the ambiguous case the date rule allows a judgment call on, and used
+  Batch B (26–27 Dec) instead so the ad has a genuine ~2-week lead time.
+  Flagging here per the rule's own "note the reasoning" instruction — if Vicky
+  wants same-day Batch-A ads to still run in future (e.g. as a last-call
+  reminder format rather than a full ad), say so and this can be a distinct
+  reel type going forward.
+- TTS: 7 scenes, 7 calls, all succeeded on gemini-3.8-flash-tts first try, no
+  voice-name fallback needed (student=Puck, teacher=Charon). One extra
+  precautionary regen of scene 1 (8th TTS call) after the STT QA pass's
+  generic transcription prompt heard "2026" as "2024" in the hook line —
+  regenerated to be safe, then isolated scene 1 and re-ran STT with an
+  explicit "transcribe the exact digits, don't guess from calendar knowledge"
+  prompt, which confirmed the audio correctly said "2026" ("do hazaar
+  chhabis") both times. **Lesson for future runs:** a generic STT transcript
+  prompt can silently "correct" a spoken year to a date the STT model's own
+  training considers more likely (e.g. 2024) even when the TTS audio is
+  correct — if a transcript disagrees with the script specifically on a
+  year/number, re-check with an explicit anti-bias prompt on the isolated
+  clip before assuming the TTS is wrong and spending a retry on it.
+- Final mp4: `reels/2026-12-12-2026-skill-upgrade-workshop.mp4`, commit
+  `a0ed186`, pushed directly to `main`. 1080x1920, 30fps, 44.97s, AAC audio
+  present. Rendered-video duration checked frame-exactly against joined
+  voice.wav (44.966667s video vs 44.965375s audio, 1.3ms rounding only) before
+  publishing — no `-shortest` truncation risk like the 10 Dec run hit.
+- vidIQ balance was only 2 credits (analytics costs ~5/call per the 10 Dec
+  note) — previous-reel performance check skipped again this run for the same
+  reason. Flagging again: this will keep being skipped every run until Vicky
+  tops up vidIQ credits.
 
 ### 2026-12-05 lesson: keep TTS calls per reel low (7, not 13-14)
 The earlier same-day attempt used ~2 TTS calls per scene (one per character
@@ -131,7 +168,7 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: WORKSHOP AD (3 Dec was WORKSHOP AD, then 5 Dec and 10 Dec were both VALUE — that's the 2:1 ratio satisfied, so the next run should be a WORKSHOP AD, batch 12-13 Dec per date rule as long as it's still upcoming when that run fires, else 26-27 Dec).
+Next type due: VALUE (12 Dec was WORKSHOP AD, so the next two runs should be VALUE reels to satisfy the 2:1 ratio before another WORKSHOP AD).
 
 ### 2026-12-10 build notes (Goblin Tools reel)
 - Render bug found and fixed this run: the first pass of `render.py` generated
