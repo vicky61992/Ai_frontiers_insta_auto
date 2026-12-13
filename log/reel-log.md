@@ -28,6 +28,82 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
 | 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
 | 2026-12-12 | WORKSHOP AD | "2026 khatam ho raha hai, naya AI skill nahi seekha?" — year-end FOMO/resolution hook (new angle, distinct from the 5 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana), batch **26–27 Dec** (see dated note below for why not 12–13 Dec), ₹199 | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 precautionary scene-1 regen, zero real fallbacks) | https://www.instagram.com/reel/Dg1ZAgbhF1n/ |
+| 2026-12-13 | VALUE | Pillowfort — Google Labs' brand-new free AI game-building canvas (announced 3 Dec 2026): sketch/describe a game idea in plain language, Gemini 4-powered AI builds a playable 2D/3D version, no coding needed; free for 18+ at launch in 7 countries incl. India (an early experiment/preview, weekly/session generation caps apply per Google's own FAQ) — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT number-bias, zero real voice-name fallbacks) | https://www.instagram.com/reel/Dg3-SwTO6Tp/ |
+
+### 2026-12-13 topic ranking (why Pillowfort won)
+Deep research (extended WebSearch) across several angles: new free AI tool
+launches in Dec 2026, lesser-known free dev tools, hidden ChatGPT/Gemini
+free-tier changes, free tools for college students. Ranked candidates:
+1. **Pillowfort (Google Labs)** — CHOSEN. Announced 3 Dec 2026 (10 days old
+   at post time), an experimental canvas where you sketch/describe a game
+   idea and Gemini-4-powered AI builds a playable 2D/3D version, no coding.
+   Free for anyone 18+ at launch in 7 countries, explicitly including India
+   (plus US, Japan, Mexico, Nigeria, Pakistan, Philippines); a waitlist
+   covers everyone else. Google itself frames it as an early experiment, not
+   a finished game-dev platform, and the official FAQ notes weekly/session
+   generation caps — stated honestly in the reel rather than oversold.
+   Chosen for genuine novelty, verified India availability, and strong
+   visual demo potential (sketch → playable game is an easy diagram).
+2. Gemini Notebook (NotebookLM) free Indian textbooks (OpenStax, Open
+   Textbook Library, and India's own S Chand Publishing, added from the
+   "Add sources" menu since 29 Oct 2026) — solid backup, rejected only
+   because the same underlying tool (Gemini Notebook) was already the
+   subject of the 10 Nov reel (PDF→podcast/quiz), too close a repeat so soon
+   after.
+3. Zapier "Next Gen Zaps" (AI-agent-built automations, public beta since
+   1 Dec 2026) — rejected: sources directly conflict on whether free-plan
+   usage is billed or capped at 1 action per Zap once a trial period ends,
+   fails the "verify the claim is still true/current" bar.
+4. Hugging Face's free Inference API — rejected: multiple Oct–Nov 2026
+   sources confirm free accounts no longer get any included Inference
+   Providers credit as of Oct 2026 (an older "100K free credits" figure
+   circulating online is outdated) — would have been a false "free tool"
+   claim.
+5. Claude Duet (Anthropic, waitlist dropped, 150+ countries, 10 Dec 2026) —
+   rejected: confirmed NOT free, requires a paid Claude plan (Pro/Max/
+   Ultra/Team); Free accounts don't qualify.
+Also checked and rejected: Perplexity Comet browser (agent features
+paywalled, India free-tier access unclear/conflicting across sources),
+GitHub Copilot Free (too dev-niche for this account's audience, and its
+billing situation is murky after a June 2026 move to usage-based billing),
+ChatGPT's new Health feature (US-eligibility only, India availability
+unconfirmed).
+
+### 2026-12-13 build notes (Pillowfort reel)
+- Cast: student=Kore, teacher=Charon — both accepted on first try, no
+  voice-name rejection/fallback needed.
+- TTS: 7 scenes, 7 initial calls, all succeeded on `gemini-3.8-flash-tts`.
+  The STT QA pass's generic transcription prompt heard scene 4's "Gemini 4"
+  as "Gemini 1.5" — re-checked with an explicit anti-bias prompt (per the
+  12 Dec lesson) and it still said "1.5", so regenerated scene 4 once as a
+  precaution (8th TTS call total), this time spelling the number as the
+  English word "four" instead of the digit "4" for clarity. The regenerated
+  clip (via the `gemini-2.5-flash-preview-tts` fallback, since the primary
+  model hit a one-off 429 on that single call) was near-identical in
+  duration to the original (6.73s vs 6.69s) despite the reworded text and a
+  different model — strong evidence the STT model itself was biased toward
+  the more common "Gemini 1.5" name rather than the TTS mispronouncing the
+  number. **Lesson for future runs:** when an STT transcript disagrees with
+  the script on a model name/version number (not just a date), the same
+  "duration barely changes across a reworded regen" check used for the
+  12 Dec date issue is a cheap way to tell STT bias from a genuine TTS
+  error before spending a retry.
+- Render: reused `renderer/explainer-duo/duo.py` unchanged, added one new
+  diagram helper (`diagram_sketch_to_game`) for the sketch→AI→playable-game
+  panel — no changes to the existing character/whiteboard primitives.
+  Initial render placed the new time-based thin progress bar directly under
+  the caption pill's top edge (visually merging with it); moved it into the
+  24px gap between the whiteboard box and the caption pill and re-rendered
+  before QA passed.
+- Final mp4: `reels/2026-12-13-pillowfort-duo.mp4`, commit `34853a7`.
+  1080x1920, 30fps, 44.538s, AAC audio present. Rendered-video duration
+  checked against joined `voice.wav`+music mix (`final_audio.wav`,
+  44.5375s) before publishing — matched to sub-10ms rounding, no
+  `-shortest` truncation risk.
+- vidIQ balance was only 2 credits at publish time — previous-reel
+  (12 Dec) performance check skipped again under the "never spend paid
+  credits" rule (analytics costs ~5/call). Same flag as the last two runs:
+  this keeps being skipped until Vicky tops up vidIQ credits.
 
 ### 2026-12-12 build notes (year-end skill-upgrade workshop-ad reel)
 - **Batch-date call: used 26–27 Dec (Batch B), not 12–13 Dec (Batch A).** The
@@ -168,7 +244,7 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (12 Dec was WORKSHOP AD, so the next two runs should be VALUE reels to satisfy the 2:1 ratio before another WORKSHOP AD).
+Next type due: VALUE (12 Dec was WORKSHOP AD, 13 Dec was the 1st of the 2 VALUE reels needed before another WORKSHOP AD — one more VALUE reel still due).
 
 ### 2026-12-10 build notes (Goblin Tools reel)
 - Render bug found and fixed this run: the first pass of `render.py` generated
