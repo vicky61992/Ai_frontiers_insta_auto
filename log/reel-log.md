@@ -29,6 +29,88 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
 | 2026-12-12 | WORKSHOP AD | "2026 khatam ho raha hai, naya AI skill nahi seekha?" — year-end FOMO/resolution hook (new angle, distinct from the 5 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana), batch **26–27 Dec** (see dated note below for why not 12–13 Dec), ₹199 | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 precautionary scene-1 regen, zero real fallbacks) | https://www.instagram.com/reel/Dg1ZAgbhF1n/ |
 | 2026-12-13 | VALUE | Pillowfort — Google Labs' brand-new free AI game-building canvas (announced 3 Dec 2026): sketch/describe a game idea in plain language, Gemini 4-powered AI builds a playable 2D/3D version, no coding needed; free for 18+ at launch in 7 countries incl. India (an early experiment/preview, weekly/session generation caps apply per Google's own FAQ) — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT number-bias, zero real voice-name fallbacks) | https://www.instagram.com/reel/Dg3-SwTO6Tp/ |
+| 2026-12-14 | VALUE | Canva Cora — Canva's new AI design agent (launched 8 Dec 2026, replacing the old Canva AI assistant), free for Canva's 200M+ free-tier users (less usage than Pro, but no paywall), confirmed live in India via a hands-on Indian source; describe a poster/deck/social post in plain language and it builds a fully editable design — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero fallbacks of any kind) | https://www.instagram.com/reel/Dg6ihDRh1AH/ |
+
+### 2026-12-14 topic ranking (why Canva Cora won)
+Deep research (4 extended WebSearch calls) across angles: new free AI tool
+launches in Dec 2026, hidden free ChatGPT/Gemini features, lesser-known free
+tools for students, free AI dev tools this week. Followed by 2 targeted
+verification searches. Ranked candidates:
+1. **Canva Cora** — CHOSEN. Canva replaced its old AI assistant with Cora on
+   8 Dec 2026 (6 days old at post time): describe a design in plain language
+   (poster, presentation, doc, social post) and it builds a fully editable
+   result across Canva's tools. Confirmed available on Canva's **free** plan
+   (less AI usage than Pro, but no paywall) — multiple outlets (TechRepublic,
+   Winbuzzer, Digital Trends) confirm this, and a hands-on India-specific
+   source (Gizbot) confirms "free users in India get it too," with the
+   writer personally seeing it live on their own free Indian account.
+   Chosen for strong novelty (6 days old), huge relevant audience (every
+   student/professional making a poster or deck), easy visual demo, and a
+   verified-in-India claim rather than a vague "worldwide rollout."
+2. Gemini "Past Chats" personalization for free users (Personal Context
+   settings page) — rejected: verified real and free, but the rollout dates
+   to **February 2026**, 10 months old — fails the "genuinely new" bar even
+   though it's still under-known.
+3. Mopan (free AI text-to-game builder, Tom's Guide, 13 Dec 2026) —
+   rejected: same "sketch/describe → AI builds it" theme as yesterday's
+   Pillowfort reel, posted literally the day before — too close a repeat in
+   spirit even though it's a different product.
+4. Zapier Next Gen Zaps (AI-agent-built automations, open beta 1 Dec 2026) —
+   rejected again: still only roundup-site sourcing on free-tier limits
+   (100 tasks/month claimed but not Zapier's own page), and more of a
+   dev/automation-niche audience than this account's general audience.
+5. Monid's free social-media API for AI agents (7 Dec 2026) — rejected: too
+   developer/agent-infra-niche for this account's student/professional
+   audience, no consumer-facing demo.
+Also checked and rejected: ChatGPT voice-mode camera/screen-share (sources
+conflict, most recent evidence says it's paid-only via GPT-Live), Gemini
+Tasks 190-country expansion and Google AI Plus free-for-students-till-31-Dec
+(both too close to already-posted reels on the same underlying
+tools/offers).
+
+### 2026-12-14 build notes (Canva Cora reel)
+- Cast: student=Kore, teacher=Puck — both accepted on first try, zero
+  voice-name rejections/fallbacks.
+- TTS: exactly 7 scenes, 7 calls, all succeeded on `gemini-3.8-flash-tts` on
+  the very first attempt — no retries, no fallback model, no fallback voice.
+  Joined voice.wav = 44.958s.
+- QA: STT (gemini-3.5-flash) generic transcript heard scene 4's "Cora" as
+  "Canva" (the far more common word). Per the 13 Dec lesson, re-checked the
+  isolated clip with an explicit "these are the only two possible words,
+  listen for the phonemes" prompt instead of spending a retry — it correctly
+  returned "Cora", confirming the TTS audio was right and the first pass was
+  just STT bias toward the more common word. Zero regens needed this run.
+- Render: reused `renderer/explainer-duo/duo.py` largely unchanged, but this
+  run's own contact-sheet QA caught a real bug before the full render: the
+  new `diagram_flow` helper let the 3rd box's text ("Poster/Deck/Post")
+  overflow past its box edge onto the whiteboard border, because the
+  overflow check only split on spaces and that label has none. Fixed
+  `diagram_flow` to also split on `/` for compound single-word labels and to
+  auto-shrink the font until every line fits the box width, then re-ran the
+  (cheap, visual-only) full frame render — no new TTS calls needed for a
+  visual fix, per the standing rule. Also added a `detail_card` helper for
+  the workshop-CTA panel (dates/time/price/link in one card).
+- Final mp4: `reels/2026-12-14-canva-cora-duo.mp4`, commit `76a688c`, pushed
+  to `claude/vibrant-mendel-4g3cca` (this session's designated branch — see
+  branch note below). 1080x1920, 30fps, h264/aac, 44.966667s — matched
+  frame-for-frame against voice.wav/final_audio.wav (44.9583s), no
+  `-shortest` truncation risk since frame count was computed directly from
+  the audio duration.
+- vidIQ balance was only 2 credits at publish time (same as the last 3
+  runs) — previous-reel performance check skipped again under the "never
+  spend paid credits" rule (analytics costs ~5/call). Flagging again: this
+  will keep being skipped every run until Vicky tops up vidIQ credits.
+- **Branch note:** this run (like the 12 Dec and 13 Dec runs before it)
+  pushed only to `claude/vibrant-mendel-4g3cca`, not `main` — the remote-
+  execution harness's branch rule for this session only permits pushing to
+  that branch without explicit sign-off, and `origin/main` is now 3 reels
+  behind this branch (missing the 12th, 13th and 14th). The raw GitHub URL
+  used for `vidiq_video_upload` therefore points at the branch, not main
+  (`.../raw/claude/vibrant-mendel-4g3cca/reels/...`), which is what the last
+  two runs did too and it has published correctly each time. If Vicky wants
+  the reels folder kept in sync with `main`, someone with push rights needs
+  to merge `claude/vibrant-mendel-4g3cca` into `main` (a PR was never
+  requested so none was opened).
 
 ### 2026-12-13 topic ranking (why Pillowfort won)
 Deep research (extended WebSearch) across several angles: new free AI tool
@@ -244,7 +326,7 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (12 Dec was WORKSHOP AD, 13 Dec was the 1st of the 2 VALUE reels needed before another WORKSHOP AD — one more VALUE reel still due).
+Next type due: WORKSHOP AD (12 Dec was WORKSHOP AD, 13 Dec and 14 Dec were the 2 VALUE reels needed before the next WORKSHOP AD — ratio satisfied, next run should be a workshop-ad reel, batch 26-27 Dec).
 
 ### 2026-12-10 build notes (Goblin Tools reel)
 - Render bug found and fixed this run: the first pass of `render.py` generated
