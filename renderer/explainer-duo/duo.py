@@ -136,20 +136,34 @@ def diagram_flow(im, cont, items, highlight_idx=None):
     total_w = cx1 - cx0
     gap = (total_w - n * bw) / (n - 1) if n > 1 else 0
     xs = []
-    f = F(34, 'Black')
+    pad = 24
     for i, label in enumerate(items):
         bx = cx0 + i * (bw + gap)
         hl = (highlight_idx == i)
         rrect(d, [bx, midY - bh / 2, bx + bw, midY + bh / 2], 24,
               fill=NAVY if hl else (230, 230, 235), outline=NAVY, width=4)
+        # break into 1-2 lines on spaces, else on '/' for compound words
         words = label.split(' ')
-        if len(' '.join(words)) > 12 and len(words) > 1:
+        if len(words) > 1:
             mid = len(words) // 2
-            l1, l2 = ' '.join(words[:mid]), ' '.join(words[mid:])
-            ctext(d, (bx + bw / 2, midY - 18), l1, f, WHITE if hl else NAVY)
-            ctext(d, (bx + bw / 2, midY + 18), l2, f, WHITE if hl else NAVY)
+            parts = [' '.join(words[:mid]), ' '.join(words[mid:])]
+        elif '/' in label:
+            segs = label.split('/')
+            mid = len(segs) // 2 or 1
+            parts = ['/'.join(segs[:mid]) + '/', '/'.join(segs[mid:])]
         else:
-            ctext(d, (bx + bw / 2, midY), label, f, WHITE if hl else NAVY)
+            parts = [label]
+        # shrink font until every line fits the box width
+        for sz in (34, 30, 26, 22, 19, 16):
+            f = F(sz, 'Black')
+            if all(d.textlength(p, font=f) <= bw - pad for p in parts):
+                break
+        col = WHITE if hl else NAVY
+        if len(parts) == 1:
+            ctext(d, (bx + bw / 2, midY), parts[0], f, col)
+        else:
+            ctext(d, (bx + bw / 2, midY - 18), parts[0], f, col)
+            ctext(d, (bx + bw / 2, midY + 18), parts[1], f, col)
         xs.append((bx, bx + bw))
     for i in range(n - 1):
         x_start = xs[i][1] + 10
