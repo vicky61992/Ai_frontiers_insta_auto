@@ -124,3 +124,53 @@ def whiteboard(im, box, tabs, active_tab, tint=WHITE, border=NAVY):
     for i, c in enumerate(cols):
         rrect(d, [x0 + 20 + i * seg_w, seg_y, x0 + 20 + (i + 1) * seg_w - 8, seg_y + 10], 5, fill=c)
     return (x0 + 40, tb_y1 + 30, x1 - 40, y1 - 50)
+
+def diagram_flow(im, cont, items, highlight_idx=None):
+    """cont = content rect (x0,y0,x1,y1) from whiteboard(). items = list of label strings (2-3).
+    Draws evenly spaced boxes with arrows between them, one highlighted in NAVY."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2
+    n = len(items)
+    bw, bh = 260, 150
+    total_w = cx1 - cx0
+    gap = (total_w - n * bw) / (n - 1) if n > 1 else 0
+    xs = []
+    f = F(34, 'Black')
+    for i, label in enumerate(items):
+        bx = cx0 + i * (bw + gap)
+        hl = (highlight_idx == i)
+        rrect(d, [bx, midY - bh / 2, bx + bw, midY + bh / 2], 24,
+              fill=NAVY if hl else (230, 230, 235), outline=NAVY, width=4)
+        words = label.split(' ')
+        if len(' '.join(words)) > 12 and len(words) > 1:
+            mid = len(words) // 2
+            l1, l2 = ' '.join(words[:mid]), ' '.join(words[mid:])
+            ctext(d, (bx + bw / 2, midY - 18), l1, f, WHITE if hl else NAVY)
+            ctext(d, (bx + bw / 2, midY + 18), l2, f, WHITE if hl else NAVY)
+        else:
+            ctext(d, (bx + bw / 2, midY), label, f, WHITE if hl else NAVY)
+        xs.append((bx, bx + bw))
+    for i in range(n - 1):
+        x_start = xs[i][1] + 10
+        x_end = xs[i + 1][0] - 10
+        d.line([(x_start, midY), (x_end - 24, midY)], fill=NAVY, width=8)
+        d.polygon([(x_end - 24, midY - 16), (x_end - 24, midY + 16), (x_end, midY)], fill=NAVY)
+
+def detail_card(im, cont, title, lines, accent=GOLD):
+    """cont = content rect. Draws a centered rounded card with a title and a few text lines
+    (used for the workshop-CTA detail panel: dates, price, link)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    cw, ch = cx1 - cx0, cy1 - cy0
+    cardbox = [cx0 + cw * 0.06, cy0 + ch * 0.08, cx1 - cw * 0.06, cy1 - ch * 0.06]
+    rrect(d, cardbox, 30, fill=WHITE, outline=accent, width=8)
+    ft = F(44, 'Black')
+    ctext(d, ((cardbox[0] + cardbox[2]) / 2, cardbox[1] + 70), title, ft, NAVY)
+    d.line([(cardbox[0] + 40, cardbox[1] + 120), (cardbox[2] - 40, cardbox[1] + 120)], fill=(220, 220, 225), width=3)
+    fl = F(38, 'Bold')
+    y = cardbox[1] + 165
+    lh = (cardbox[3] - 40 - y) / max(1, len(lines))
+    for i, line in enumerate(lines):
+        col = accent if i == len(lines) - 1 else NAVY
+        ctext(d, ((cardbox[0] + cardbox[2]) / 2, y + i * lh + lh / 2), line, fl, col)
