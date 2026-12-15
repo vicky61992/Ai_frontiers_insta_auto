@@ -29,6 +29,92 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
 | 2026-12-12 | WORKSHOP AD | "2026 khatam ho raha hai, naya AI skill nahi seekha?" — year-end FOMO/resolution hook (new angle, distinct from the 5 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana), batch **26–27 Dec** (see dated note below for why not 12–13 Dec), ₹199 | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 precautionary scene-1 regen, zero real fallbacks) | https://www.instagram.com/reel/Dg1ZAgbhF1n/ |
 | 2026-12-13 | VALUE | Pillowfort — Google Labs' brand-new free AI game-building canvas (announced 3 Dec 2026): sketch/describe a game idea in plain language, Gemini 4-powered AI builds a playable 2D/3D version, no coding needed; free for 18+ at launch in 7 countries incl. India (an early experiment/preview, weekly/session generation caps apply per Google's own FAQ) — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT number-bias, zero real voice-name fallbacks) | https://www.instagram.com/reel/Dg3-SwTO6Tp/ |
+| 2026-12-14 | VALUE (reconstructed) | Canva's new AI agent "Cora" — free for Canva's free-plan users too, one-line prompt generates a poster/deck/social post. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed; discovered only via `vidiq_instagram_my_post_analytics` during the 15 Dec run (97 views, 3 likes, 1 save at check time). Reconstructed here from the published caption so the log/ratio/repeat-check stays accurate. See the "15 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg6ihDRh1AH/ |
+| 2026-12-15 | VALUE | Google Gemini's Nano Banana 3 — free object-level photo editing (launched 8 Dec 2026, confirmed via Google's own blog): tap/circle one object to edit just that part (color, size, erase) while the rest of the photo stays untouched, auto-splits a photo into background/object/text layers, transparent-background export, and a saved style reusable via @mention — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero fallbacks needed) | https://www.instagram.com/reel/Dg9HVX9u4kh/ |
+
+### 2026-12-15 note: an unlogged reel was found on Instagram (14 Dec "Canva Cora")
+While pulling previous-reel analytics at the end of this run, `vidiq_instagram_my_post_analytics`
+showed a Reel actually published to Instagram on **2026-12-14** (topic: Canva's new free
+AI agent "Cora", permalink `Dg6ihDRh1AH`) that has **no trace anywhere in this git repo** —
+no commit, no `reels/*.mp4` file, and no log entry on any branch. Whatever session built and
+published it on 14 Dec must have completed the vidIQ publish step but then stopped (crashed,
+ran out of context, or lost its working tree) before the commit/push/log step that is supposed
+to follow immediately after. Reconstructed a best-effort log row above from the public caption
+alone, since the actual script/ranking/build notes for that run are unrecoverable.
+
+**Consequences flagged for Vicky:**
+1. **Ratio drift:** this means 13 Dec, 14 Dec and 15 Dec were *three* VALUE reels in a row
+   since the 12 Dec workshop-ad (not two) — the 2:1 ratio was already broken before this run
+   started, and this run's own research (done before this gap was discovered) picked another
+   VALUE topic on top of it. Given the video was already fully built, QA'd and ready, it was
+   still posted (Nano Banana 3 is unrelated to Cora, so no actual topic repeat happened) rather
+   than discarding finished work — but **the next scheduled run should do a WORKSHOP AD**,
+   not another VALUE reel, to correct the ratio.
+2. **Reliability gap:** if a run can publish to Instagram but silently fail to commit/log, the
+   "never repeat a topic" and "2:1 ratio" rules are only as good as the repo's own record — this
+   is the first confirmed case of that assumption breaking. Worth considering a cheap safety net
+   in a future run: check `vidiq_instagram_my_post_analytics` for any permalink without a
+   matching repo commit *before* finalizing topic choice, not just the `log/reel-log.md` table.
+3. No way to confirm whether that 14 Dec run's TTS/voice/caption followed the usual style
+   (student+teacher explainer-duo, Hinglish rules) since nothing survived locally — the caption
+   text alone suggests it did, but this can't be verified from here.
+
+### 2026-12-15 topic ranking (why Nano Banana 3 won)
+Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec
+2026, lesser-known free dev tools, free tools/tricks for students, ChatGPT/Gemini free-tier
+changes in India. Ranked candidates:
+1. **Nano Banana 3 (Gemini)** — CHOSEN. Google's own blog (blog.google) confirms it rolled out
+   in the Gemini app from 8 Dec 2026 (7 days old at post time): object-level photo editing (tap/
+   circle/doodle to isolate just one object and recolor/resize/erase it while the rest of the
+   photo stays untouched), auto-splitting a flat image into background/object/text layers,
+   transparent-background export, and saving a custom style for reuse via `@mention`. Free for
+   all signed-in Gemini users 18+ (limits vary by plan — free tier ~4 images/prompt per one
+   source), available in India since it ships inside the Gemini app itself. Chosen for strong
+   visual/demo potential (a clean before/after diagram was easy to build) and a verifiable,
+   very recent claim from Google's own source rather than just secondary blogs.
+   *Caveat noted but not treated as a blocker:* an unrelated, never-posted "Nano Banana" (the
+   original model) draft mp4 exists in this repo from 21 Nov 2026 (commit `a14487e`) but was
+   never added to this log table and was never published — Nano Banana 3 is a materially
+   different release (object isolation/layers/transparent bg vs. the original's general photo
+   generation), so this was not treated as a topic repeat.
+2. Chatterbox TTS (open-source, free, runs locally, expressive emotion control) — rejected: too
+   dev/niche-audio-tooling for this account's general student/professional audience, and weak
+   visual-diagram potential for the explainer-duo format (nothing to "show" on a whiteboard).
+3. Gemini 4 Live Translate (70+ languages, strong Hindi-accent/English improvements, announced
+   2 Dec 2026) — rejected: sources gave conflicting dates (one calls it "Gemini 3.5 Live
+   Translate", dated as far back as June 2026; another dates the India Translate-app beta to
+   Dec 2025) and none confirmed whether the real-time *call* feature itself is free — fails the
+   "verify the claim is still true/current" bar.
+4. Nous Research "Hermes Agent 1.0" (left beta 8 Dec 2026) — rejected: too dev/agent-framework
+   niche for this account's general audience, thin India-relevance.
+5. Free terminal coding agents (Aider, Cline, Kilo Code, Goose) — rejected on the same grounds
+   past runs have used for GitHub Copilot Free: too dev-niche for this account's broader
+   student/professional audience.
+Also checked and rejected: South Korea's government "AI for All" free service (launches 15 Dec
+2026) — not relevant/available to an Indian audience; Google Labs' Pillowfort — already covered
+2 days ago (13 Dec), too close a repeat.
+
+### 2026-12-15 build notes (Nano Banana 3 reel)
+- Cast: student=Kore, teacher=Puck — both accepted on first try, no voice-name
+  rejection/fallback needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero
+  retries, zero fallback to `gemini-2.5-flash-preview-tts` needed. STT QA
+  (`gemini-3.5-flash`, explicit anti-bias transcription prompt per the 13 Dec lesson) matched
+  the script on every scene; the only differences were the STT normalizing spoken number-words
+  to digits in its own transcript text ("छब्बीस" → "26", "Three" → "3") — cosmetic transcript
+  formatting, not a TTS content error, so no regen needed.
+- Render: reused `renderer/explainer-duo/duo.py` unchanged for characters/whiteboard, added two
+  new diagram helpers — `diagram_object_edit` (original vs. edited mini-photo panel, one object
+  recolored, rest unchanged) and `diagram_layers` (three fanned-out layer cards + a transparent
+  checkerboard swatch) — for this topic's two demo beats (scenes 4 and 6). Contact-sheet QA
+  (mid+end frame per scene) passed clean on the first render, no overlap/cutoff fixes needed.
+- Final mp4: `reels/2026-12-15-nano-banana-3-duo.mp4`, commit `98c2a9c`. 1080x1920, 30fps,
+  50.3s, AAC audio present (24kHz, mean -16.2dB/max -0.9dB, no clipping). Rendered-video
+  duration checked against the joined `final_audio.wav` (both 50.29-50.3s, sub-frame rounding
+  only) before publishing — no `-shortest` truncation risk.
+- vidIQ balance was 150/150 credits at publish time (back to full, after several prior runs
+  flagged it being stuck near 0) — ran the previous-reel performance check this time since it's
+  affordable again.
 
 ### 2026-12-13 topic ranking (why Pillowfort won)
 Deep research (extended WebSearch) across several angles: new free AI tool
@@ -244,7 +330,10 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: VALUE (12 Dec was WORKSHOP AD, 13 Dec was the 1st of the 2 VALUE reels needed before another WORKSHOP AD — one more VALUE reel still due).
+Next type due: **WORKSHOP AD**. 12 Dec was WORKSHOP AD; 13, 14 (Cora, reconstructed — see
+15 Dec note above) and 15 Dec (Nano Banana 3) were three VALUE reels in a row, one more than
+the 2:1 ratio calls for, because the 14 Dec run's topic was built/posted without the repo
+knowing about it. The next scheduled run should post a WORKSHOP AD to correct the ratio.
 
 ### 2026-12-10 build notes (Goblin Tools reel)
 - Render bug found and fixed this run: the first pass of `render.py` generated
@@ -270,6 +359,13 @@ Next type due: VALUE (12 Dec was WORKSHOP AD, 13 Dec was the 1st of the 2 VALUE 
 - Final mp4: `reels/2026-12-10-goblin-tools-duo.mp4`, 1080x1920, 30fps,
   49.2s, AAC audio present — within spec. ffprobe duration verified to
   match voice.wav (49.21s) before publish.
+
+Previous-Reel performance check (15 Dec run, via vidiq_instagram_my_post_analytics):
+14 Dec "Canva Cora" reel (Dg6ihDRh1AH, the reel discovered unlogged — see note above) — 97
+views, 3 likes, 1 save, 44s duration, 11.6% avg watched, 69% skip rate. Still in the same
+low-reach/high-skip-rate band as most recent reels; today's own reel (Nano Banana 3,
+Dg9HVX9u4kh) had 0 views at the moment of this check since it had just been published seconds
+earlier — too early to read anything into that.
 
 Previous-Reel performance check (3 Dec run, via vidiq_instagram_my_post_analytics):
 2 Dec Career Coach reel (Dgbq-nXBQP1) — 1231 views, 15 likes, 2 comments, 13
