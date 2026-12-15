@@ -124,3 +124,57 @@ def whiteboard(im, box, tabs, active_tab, tint=WHITE, border=NAVY):
     for i, c in enumerate(cols):
         rrect(d, [x0 + 20 + i * seg_w, seg_y, x0 + 20 + (i + 1) * seg_w - 8, seg_y + 10], 5, fill=c)
     return (x0 + 40, tb_y1 + 30, x1 - 40, y1 - 50)
+
+# ---------- diagrams ----------
+def diagram_object_edit(im, cont):
+    """Original photo (sun+mountain) with sun circled -> arrow -> edited photo (sun recolored, mountain unchanged)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bw, bh = 300, 260
+    lx = cx0 + 40
+    rx = cx1 - 40 - bw
+
+    def mini_photo(x, sun_fill):
+        rrect(d, [x, midY - bh / 2, x + bw, midY + bh / 2], 18, fill=(214, 236, 248), outline=NAVY, width=4)
+        d.polygon([(x + 20, midY + bh / 2 - 20), (x + 110, midY - 10), (x + 190, midY + bh / 2 - 20)], fill=(90, 140, 90))
+        d.ellipse([x + bw - 110, midY - bh / 2 + 24, x + bw - 40, midY - bh / 2 + 94], fill=sun_fill)
+        return x + bw - 75, midY - bh / 2 + 59
+
+    sx, sy = mini_photo(lx, GOLD)
+    d.ellipse([sx - 50, sy - 50, sx + 50, sy + 50], outline=RED, width=6)
+    ctext(d, (lx + bw / 2, midY + bh / 2 + 34), 'ORIGINAL', F(26, 'Bold'), NAVY)
+
+    ax0, ax1 = lx + bw + 20, rx - 20
+    ay = midY
+    d.line([(ax0, ay), (ax1 - 18, ay)], fill=NAVY, width=8)
+    d.polygon([(ax1 - 18, ay - 16), (ax1 - 18, ay + 16), (ax1, ay)], fill=NAVY)
+
+    mini_photo(rx, RED)
+    ctext(d, (rx + bw / 2, midY + bh / 2 + 34), 'EDITED', F(26, 'Bold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 30), 'Baaki sab waisa hi!', F(32, 'SemiBold'), GREEN)
+
+def diagram_layers(im, cont):
+    """Three fanned-out layer cards (BACKGROUND/OBJECT/TEXT) + a transparent checkerboard swatch."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midX = (cx0 + cx1) / 2 - 80
+    midY = (cy0 + cy1) / 2 - 20
+    cw, ch = 300, 180
+    layers = [('BACKGROUND', (210, 230, 245), 0), ('OBJECT', (247, 206, 120), 46), ('TEXT', (235, 235, 240), 92)]
+    for name, col, off in layers:
+        bx0, by0 = midX - cw / 2 - off * 0.4, midY - ch / 2 - off
+        rrect(d, [bx0, by0, bx0 + cw, by0 + ch], 20, fill=col, outline=NAVY, width=4)
+        ctext(d, (bx0 + cw / 2, by0 + ch / 2), name, F(30, 'Bold'), NAVY)
+    # transparent swatch (checkerboard) to the right
+    tx0, ty0, tw, th = cx1 - 190, midY - 95, 150, 150
+    sq = 25
+    for row in range(int(th // sq) + 1):
+        for col in range(int(tw // sq) + 1):
+            x0 = tx0 + col * sq
+            y0 = ty0 + row * sq
+            fill = (235, 235, 240) if (row + col) % 2 == 0 else (255, 255, 255)
+            d.rectangle([x0, y0, min(x0 + sq, tx0 + tw), min(y0 + sq, ty0 + th)], fill=fill)
+    d.rectangle([tx0, ty0, tx0 + tw, ty0 + th], outline=NAVY, width=4)
+    ctext(d, (tx0 + tw / 2, ty0 + th + 30), 'TRANSPARENT', F(24, 'Bold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Ek hi tap mein, sab alag!', F(32, 'SemiBold'), BLUE)
