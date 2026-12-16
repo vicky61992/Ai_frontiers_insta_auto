@@ -178,3 +178,86 @@ def diagram_layers(im, cont):
     d.rectangle([tx0, ty0, tx0 + tw, ty0 + th], outline=NAVY, width=4)
     ctext(d, (tx0 + tw / 2, ty0 + th + 30), 'TRANSPARENT', F(24, 'Bold'), NAVY)
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Ek hi tap mein, sab alag!', F(32, 'SemiBold'), BLUE)
+
+def diagram_calculator_proof(im, cont):
+    """Two mini-cards: person who learned the tool (green check, job safe) vs person who feared it (red cross, left behind)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    cw, ch = 330, 300
+    lx = cx0 + 30
+    rx = cx1 - 30 - cw
+
+    def card(x, label, sub, col, icon):
+        rrect(d, [x, midY - ch / 2, x + cw, midY + ch / 2], 22, fill=(246, 246, 250), outline=NAVY, width=4)
+        iy = midY - ch / 2 + 60
+        if icon == 'check':
+            d.ellipse([x + cw/2 - 55, iy - 55, x + cw/2 + 55, iy + 55], fill=col)
+            d.line([(x + cw/2 - 26, iy), (x + cw/2 - 6, iy + 24)], fill=WHITE, width=12)
+            d.line([(x + cw/2 - 6, iy + 24), (x + cw/2 + 34, iy - 22)], fill=WHITE, width=12)
+        else:
+            d.ellipse([x + cw/2 - 55, iy - 55, x + cw/2 + 55, iy + 55], fill=col)
+            d.line([(x + cw/2 - 26, iy - 26), (x + cw/2 + 26, iy + 26)], fill=WHITE, width=12)
+            d.line([(x + cw/2 - 26, iy + 26), (x + cw/2 + 26, iy - 26)], fill=WHITE, width=12)
+        ctext(d, (x + cw/2, midY + 50), label, F(30, 'Bold'), NAVY)
+        ctext(d, (x + cw/2, midY + 95), sub, F(24, 'SemiBold'), col)
+
+    card(lx, 'Calculator seekha', 'JOB SAFE', GREEN, 'check')
+    card(rx, 'Darta raha', 'PEECHE REH GAYA', RED, 'cross')
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'AI ke saath bhi wahi kahani!', F(32, 'SemiBold'), NAVY)
+
+def diagram_tool_overload(im, cont):
+    """Scattered small tool-icon chips raining around a confused '?' center -- visualizes overwhelm."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    cx = (cx0 + cx1) / 2
+    cy = (cy0 + cy1) / 2 - 20
+    names = ['GPT', 'Gemini', 'Claude', 'Sora', 'Grok', 'Nano']
+    import random
+    rnd = random.Random(7)
+    positions = []
+    for i, name in enumerate(names):
+        ang = (i / len(names)) * 2 * math.pi
+        r = 240
+        x = cx + r * math.cos(ang) + rnd.randint(-20, 20)
+        y = cy + r * 0.62 * math.sin(ang) + rnd.randint(-15, 15)
+        positions.append((x, y, name))
+    for x, y, name in positions:
+        tw = d.textlength(name, font=F(24, 'Bold')) + 30
+        rrect(d, [x - tw/2, y - 26, x + tw/2, y + 26], 16, fill=(235, 235, 240), outline=NAVY, width=3)
+        ctext(d, (x, y), name, F(24, 'Bold'), NAVY)
+    d.ellipse([cx - 70, cy - 70, cx + 70, cy + 70], fill=RED)
+    ctext(d, (cx, cy), '?', F(60, 'Black'), WHITE)
+    ctext(d, (cx, cy1 - 20), 'Akela sab seekhna mushkil hai!', F(32, 'SemiBold'), RED)
+
+def diagram_comment_cta(im, cont):
+    """Big comment-bubble icon with 'AI' keyword + arrow to a DM icon."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    cx = (cx0 + cx1) / 2
+    cy = (cy0 + cy1) / 2 - 20
+    bw, bh = 280, 180
+    rrect(d, [cx - 220 - bw/2, cy - bh/2, cx - 220 + bw/2, cy + bh/2], 30, fill=WHITE, outline=NAVY, width=5)
+    d.polygon([(cx - 220 - 16, cy + bh/2 - 4), (cx - 220 + 16, cy + bh/2 - 4), (cx - 220, cy + bh/2 + 26)], fill=WHITE)
+    ctext(d, (cx - 220, cy - 10), 'AI', F(66, 'Black'), GOLD)
+    d.line([(cx - 60, cy), (cx + 90, cy)], fill=NAVY, width=8)
+    d.polygon([(cx + 90, cy - 16), (cx + 90, cy + 16), (cx + 112, cy)], fill=NAVY)
+    rrect(d, [cx + 120, cy - 70, cx + 260, cy + 70], 24, fill=BLUE, outline=NAVY, width=4)
+    ctext(d, (cx + 190, cy), 'DM', F(40, 'Black'), WHITE)
+    ctext(d, (cx, cy1 - 20), 'Comment karo "AI", link turant milega', F(30, 'SemiBold'), NAVY)
+
+def diagram_workshop_cta(im, cont, date_str, price_str):
+    """Calendar + price-tag panel for the workshop CTA beat."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    cx = (cx0 + cx1) / 2
+    cy = (cy0 + cy1) / 2 - 40
+    cw, ch = 480, 280
+    rrect(d, [cx - cw/2, cy - ch/2, cx + cw/2, cy + ch/2], 26, fill=NAVY)
+    rrect(d, [cx - 90, cy - ch/2 + 18, cx + 90, cy - ch/2 + 58], 14, fill=RED)
+    ctext(d, (cx, cy - ch/2 + 38), 'LIVE CLASS', F(24, 'Black'), WHITE)
+    ctext(d, (cx, cy - 20), date_str, F(32, 'Bold'), GOLD)
+    ctext(d, (cx, cy + 50), price_str, F(34, 'Black'), WHITE)
+    rrect(d, [cx - 160, cy + ch/2 + 30, cx + 160, cy + ch/2 + 96], 30, fill=GOLD)
+    ctext(d, (cx, cy + ch/2 + 63), 'LINK IN BIO', F(34, 'Black'), NAVY)
+    ctext(d, (cx, cy1 - 10), 'Abhi register karo!', F(30, 'SemiBold'), RED)
