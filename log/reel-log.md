@@ -31,6 +31,57 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-13 | VALUE | Pillowfort — Google Labs' brand-new free AI game-building canvas (announced 3 Dec 2026): sketch/describe a game idea in plain language, Gemini 4-powered AI builds a playable 2D/3D version, no coding needed; free for 18+ at launch in 7 countries incl. India (an early experiment/preview, weekly/session generation caps apply per Google's own FAQ) — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT number-bias, zero real voice-name fallbacks) | https://www.instagram.com/reel/Dg3-SwTO6Tp/ |
 | 2026-12-14 | VALUE (reconstructed) | Canva's new AI agent "Cora" — free for Canva's free-plan users too, one-line prompt generates a poster/deck/social post. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed; discovered only via `vidiq_instagram_my_post_analytics` during the 15 Dec run (97 views, 3 likes, 1 save at check time). Reconstructed here from the published caption so the log/ratio/repeat-check stays accurate. See the "15 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg6ihDRh1AH/ |
 | 2026-12-15 | VALUE | Google Gemini's Nano Banana 3 — free object-level photo editing (launched 8 Dec 2026, confirmed via Google's own blog): tap/circle one object to edit just that part (color, size, erase) while the rest of the photo stays untouched, auto-splits a photo into background/object/text layers, transparent-background export, and a saved style reusable via @mention — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero fallbacks needed) | https://www.instagram.com/reel/Dg9HVX9u4kh/ |
+| 2026-12-16 | WORKSHOP AD | "AI tumhari job chura legi?" — job-security fear hook (new angle, distinct from the 6 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO), reframed via a calculator-era analogy (those who learned it kept their job, those who feared it fell behind). Batch **26–27 Dec** (same upcoming batch as the 12 Dec ad — Batch A 12–13 Dec had already passed by 16 Dec, Batch B 26–27 Dec is still the next upcoming one), ₹199 (reg ₹599) | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero fallbacks/retries needed) | https://www.instagram.com/reel/Dg_s07HBTE9/ |
+
+### 2026-12-16 build notes (job-security-fear workshop-ad reel) — ratio-correction run
+- **Ratio correction**: 12 Dec was the last WORKSHOP AD; 13, 14, 15 Dec were three VALUE reels in a row
+  (Pillowfort, the reconstructed Cora, Nano Banana 3) against the 2:1 rule. This run did the
+  WORKSHOP AD to correct it, per both the 12 Dec and 15 Dec notes flagging this.
+- **Git branch deviation (flag for Vicky):** this session's harness pinned it to branch
+  `claude/vibrant-mendel-te51wv` ("push to no other branch without explicit permission"),
+  while PRODUCTION_RULES.md / this run's own stored prompt says to commit and push straight to
+  `main`. Treated the harness-level branch restriction as the binding constraint (it's a safety
+  rail, not something a task prompt can override) and pushed the reel + renderer changes to
+  `claude/vibrant-mendel-te51wv` instead, then used that branch's raw.githubusercontent.com URL
+  for the vidIQ upload (confirmed working, HTTP 200). **`main` is now behind this branch** (last
+  common point was the 13 Dec Pillowfort commit) — Vicky should merge/fast-forward `main` to
+  `claude/vibrant-mendel-te51wv` (no conflicts expected, it's a strict superset) if he wants
+  `main` to reflect everything posted since. Flagging per the "note the reasoning" convention
+  rather than silently deviating.
+- Cast: student=Puck, teacher=Charon — both accepted on first try, no voice-name fallback needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try, ~25s apart,
+  zero retries, zero fallback to `gemini-2.5-flash-preview-tts`. No pre-flight/smoke-test calls
+  made (per the "every call counts against the daily cap" rule).
+- STT QA (`gemini-3.5-flash`, explicit anti-bias transcription prompt): matched the script on
+  every scene. The only differences were the STT model normalizing spoken number-words to
+  digits in its own transcript text ("दस" → "10", "छब्बीस" → "26", "सत्ताईस" → "27",
+  "निन्यानवे" → "199") and minor punctuation (। vs ., ... dropped) — cosmetic transcript
+  formatting per the established lesson, not a TTS content error, so no regen needed. (One
+  transient `ReadTimeoutError` on the STT HTTP call for scene 2 — not a 429/503 — was not
+  originally caught by the retry logic; fixed the script to retry on request-level exceptions
+  too, not just non-200 status codes, before re-running. Future runs: build the STT retry
+  wrapper to catch connection/timeout errors from the start, not just HTTP 429/503.)
+- Render: reused `renderer/explainer-duo/duo.py` unchanged for characters/whiteboard; added four
+  new diagram helpers for this topic's beats — `diagram_calculator_proof` (learned-it-vs-feared-it
+  job-safe/peeche-reh-gaya two-card comparison), `diagram_tool_overload` (scattered tool-name
+  chips around a confused "?" for the overwhelm beat), `diagram_comment_cta` (AI → DM
+  comment-keyword beat), `diagram_workshop_cta` (live-class date/price/link-in-bio card). First
+  draft of `diagram_workshop_cta` overflowed its own card on both sides (card too narrow for the
+  "26-27 December" / "Rs 199 (reg Rs 599)" text at the font sizes first tried, text spilling past
+  the card edges) — caught by the contact-sheet QA pass (mid+end frame per scene) before the full
+  render, fixed by widening the card and reducing font sizes to measured-fit, no new TTS needed
+  for the visual-only fix.
+- Final mp4: `reels/2026-12-16-ai-job-safe-workshop.mp4`, commit `8884f6e` on
+  `claude/vibrant-mendel-te51wv` (see branch note above). 1080x1920, 30fps, 40.97s (1229 frames),
+  AAC audio present (24kHz, mean -16.1dB/max -0.6dB, no clipping). Rendered-video duration
+  (1229/30 = 40.9667s) checked against the joined `final_audio.wav` duration (40.963s, sub-frame
+  rounding only) before publishing — no `-shortest`-style truncation risk, and no `-shortest`
+  flag used at all in the final mux.
+- vidIQ balance was 145/150 credits at publish time — ran the previous-reel performance check.
+- Previous-reel performance check (via `vidiq_instagram_my_post_analytics`): 15 Dec Nano Banana 3
+  reel (Dg9HVX9u4kh) — 180 views, 2 likes, 4 saves, 50s duration, 13.7% avg watched, 54.2% skip
+  rate (an improvement over 14 Dec Cora's 68.5% skip rate, though still a low-reach/high-skip
+  band overall, consistent with most recent reels).
 
 ### 2026-12-15 note: an unlogged reel was found on Instagram (14 Dec "Canva Cora")
 While pulling previous-reel analytics at the end of this run, `vidiq_instagram_my_post_analytics`
