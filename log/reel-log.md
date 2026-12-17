@@ -31,6 +31,36 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-13 | VALUE | Pillowfort — Google Labs' brand-new free AI game-building canvas (announced 3 Dec 2026): sketch/describe a game idea in plain language, Gemini 4-powered AI builds a playable 2D/3D version, no coding needed; free for 18+ at launch in 7 countries incl. India (an early experiment/preview, weekly/session generation caps apply per Google's own FAQ) — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT number-bias, zero real voice-name fallbacks) | https://www.instagram.com/reel/Dg3-SwTO6Tp/ |
 | 2026-12-14 | VALUE (reconstructed) | Canva's new AI agent "Cora" — free for Canva's free-plan users too, one-line prompt generates a poster/deck/social post. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed; discovered only via `vidiq_instagram_my_post_analytics` during the 15 Dec run (97 views, 3 likes, 1 save at check time). Reconstructed here from the published caption so the log/ratio/repeat-check stays accurate. See the "15 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg6ihDRh1AH/ |
 | 2026-12-15 | VALUE | Google Gemini's Nano Banana 3 — free object-level photo editing (launched 8 Dec 2026, confirmed via Google's own blog): tap/circle one object to edit just that part (color, size, erase) while the rest of the photo stays untouched, auto-splits a photo into background/object/text layers, transparent-background export, and a saved style reusable via @mention — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero fallbacks needed) | https://www.instagram.com/reel/Dg9HVX9u4kh/ |
+| 2026-12-16 | WORKSHOP AD (reconstructed) | "AI tumhari job legi?!" — AI-job-fear reassurance hook, calculator-era analogy ("jisne seekha uski job bachi, jo dara wo peeche reh gaya"), batch 26-27 Dec, ₹199. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed on any branch; discovered only via `vidiq_instagram_my_post_analytics` + `vidiq_watch_shortform_content` during the 17 Dec run (27 views at check time, explainer-duo style with JOBS/WHY NOT/PROOF/OVERLOAD/CLASS tabs). Reconstructed here from the watched video's own caption/dialogue so the log/ratio/repeat-check stays accurate. See the "17 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg_s07HBTE9/ |
+| 2026-12-17 | WORKSHOP AD | "₹199 sunke lagta hai scam hai?" — price-skepticism/trust-building hook (new angle, distinct from all 7 earlier workshop-ad hooks incl. 16 Dec's job-fear angle): a skeptical student doubts the ₹199 price, teacher explains the live-hands-on-vs-recorded-course value difference (price-compare diagram: ₹15-20k recorded course vs ₹199 live class, "SAME SKILLS"), batch **26-27 Dec** (Batch B, confirmed next-upcoming per date rule — Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). This run's own research/planning started before the 16 Dec gap was discovered (see note below) — ended up stacking a 2nd consecutive workshop-ad on top of the unlogged 16 Dec one. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT mishearing, zero voice-name fallbacks) | https://www.instagram.com/reel/DhCSO6ggbit/ |
+
+### 2026-12-17 note: a second unlogged reel was found on Instagram (16 Dec "AI job fear" workshop ad)
+Same failure mode as the 14 Dec "Canva Cora" incident (see the 15 Dec note below): a Reel was
+published to Instagram on **2026-12-16** with no trace anywhere in this git repo — no commit, no
+`reels/*.mp4`, no log entry. Found via `vidiq_instagram_my_post_analytics` (27 views) then
+`vidiq_watch_shortform_content` (10 credits) to recover its caption/dialogue, since nothing
+survived locally. Reconstructed above as a WORKSHOP AD row.
+
+**Consequences flagged for Vicky:**
+1. **This run (17 Dec) had already started building its own workshop-ad reel before this gap was
+   discovered** — by the time it surfaced (during the previous-reel-performance check, which now
+   runs near the *end* of a build), the video was already rendered, QA'd and published. Net effect:
+   two workshop-ad reels in a row (16 Dec job-fear, 17 Dec price-skepticism) with no VALUE reel
+   between them, the opposite drift from the 14-15 Dec incident (three VALUE in a row back then).
+   **The next scheduled run should do a VALUE reel** (arguably two, to fully restore the running
+   2:1 ratio) — not another WORKSHOP AD.
+2. **This is now the second confirmed case** (14 Dec, 16 Dec) of a run publishing to Instagram but
+   silently failing to commit/push/log. Both times the publish itself succeeded; something after it
+   (commit, push, or the log-update step) didn't survive. The 15 Dec note's suggested safety net —
+   check `vidiq_instagram_my_post_analytics` for any permalink without a matching repo commit
+   *before* finalizing topic choice, not just at the end — clearly hasn't been applied yet by
+   whatever produced the 16 Dec run; this run did the check again only near the end, same as 15 Dec.
+   **Worth moving this check to the very start of the topic-selection step**, not after the video
+   is already built, so a same-day ratio/repeat conflict can still change the plan instead of just
+   being logged after the fact.
+3. No way to confirm whether the 16 Dec run's TTS/voice/caption followed the usual technical
+   process (fallback usage, STT QA, retries) since nothing survived locally — the caption/dialogue
+   text alone was recoverable, not the build notes.
 
 ### 2026-12-15 note: an unlogged reel was found on Instagram (14 Dec "Canva Cora")
 While pulling previous-reel analytics at the end of this run, `vidiq_instagram_my_post_analytics`
@@ -330,10 +360,49 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **WORKSHOP AD**. 12 Dec was WORKSHOP AD; 13, 14 (Cora, reconstructed — see
-15 Dec note above) and 15 Dec (Nano Banana 3) were three VALUE reels in a row, one more than
-the 2:1 ratio calls for, because the 14 Dec run's topic was built/posted without the repo
-knowing about it. The next scheduled run should post a WORKSHOP AD to correct the ratio.
+Next type due: **VALUE** (ideally two in a row to fully correct the ratio). 16 Dec (job-fear,
+reconstructed — see 17 Dec note above) and 17 Dec (price-skepticism) were two WORKSHOP ADs in a
+row with no VALUE reel between them, because the 16 Dec run's topic was built/posted without the
+repo knowing about it until the 17 Dec run's own end-of-run analytics check. The next scheduled
+run should post a VALUE reel (deep-research a genuinely new free AI tool/trick) to correct the
+ratio — do not pick another workshop-ad topic even if the 26-27 Dec batch still feels "due" for
+more promotion; it has now had three ad angles (12 Dec, 16 Dec, 17 Dec) in six days.
+
+### 2026-12-17 build notes (₹199 price-trust workshop-ad reel)
+- Cast: student=Kore, teacher=Puck — both accepted on first try, no voice-name rejection/fallback
+  needed.
+- TTS: 7 scenes, 7 initial calls, all succeeded on `gemini-3.8-flash-tts` first try. The STT QA
+  pass heard scene 4's "बेचते" (sell) as "भेजते" (send) — a meaning-level discrepancy, not just a
+  number/date — so regenerated scene 4 once as a precaution (8th TTS call total, same
+  `gemini-3.8-flash-tts`, +0.28s vs the original, consistent with STT mishearing rather than a
+  genuine TTS error); the regenerated clip's re-check matched the script exactly. STT calls this
+  run were noticeably slower/flakier than usual (one full `stt_check.py` background run hung
+  indefinitely on scene 3 and had to be killed; switching the JSON key from snake_case
+  `inline_data` to camelCase `inlineData` for the audio part, plus per-scene calls with an explicit
+  30-75s timeout instead of one long batched script, fixed it — still hit two isolated 429/503s
+  along the way, both cleared after a ~40s wait and a retry).
+  **Lesson for future runs:** prefer `inlineData`/`mimeType` (camelCase) over `inline_data`/
+  `mime_type` for the Gemini REST JSON body when sending audio for STT — the snake_case form
+  seemed to cause a silent multi-minute hang rather than a clean error on at least one call this
+  run, and per-scene calls with a real timeout make a stuck call fail fast instead of blocking the
+  whole QA pass.
+- Render: reused `renderer/explainer-duo/duo.py` unchanged for characters/whiteboard/tabs, added
+  one new diagram helper (`diagram_price_compare`) — a side-by-side "₹15-20k recorded course" vs
+  "₹199 live hands-on class" comparison card with a "SAME SKILLS" label — for this topic's scenes
+  3-4. Contact-sheet QA (mid+end frame per scene) passed clean on the first full render; an earlier
+  single-frame smoke test caught the cover-frame's big title text overlapping the student
+  character's head, fixed by moving it into a dedicated card inside the whiteboard before the full
+  1355-frame render.
+- Final mp4: `reels/2026-12-17-workshop-199-trust-duo.mp4`, commit `e549f91`, pushed to both `main`
+  and this session's dev branch (they were already in sync at the same commit before this run).
+  1080x1920, 30fps, 45.18s, AAC audio present. Rendered-video duration (45.167s) checked against
+  the joined `final_audio.wav` (45.18s) before publishing — 13ms difference is sub-frame rounding
+  only (one frame = 33.3ms at 30fps), no `-shortest` truncation risk.
+- vidIQ balance was 140/150 credits at publish time — affordable, so ran the previous-reel
+  performance check, which is what surfaced the unlogged 16 Dec reel (see note above). That check
+  itself cost 5 credits, plus 10 credits for `vidiq_watch_shortform_content` to recover the 16
+  Dec reel's caption/dialogue for this log — both one-off costs for this run's reconciliation work,
+  not part of the normal per-run pipeline cost.
 
 ### 2026-12-10 build notes (Goblin Tools reel)
 - Render bug found and fixed this run: the first pass of `render.py` generated
