@@ -178,3 +178,34 @@ def diagram_layers(im, cont):
     d.rectangle([tx0, ty0, tx0 + tw, ty0 + th], outline=NAVY, width=4)
     ctext(d, (tx0 + tw / 2, ty0 + th + 30), 'TRANSPARENT', F(24, 'Bold'), NAVY)
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Ek hi tap mein, sab alag!', F(32, 'SemiBold'), BLUE)
+
+def diagram_price_compare(im, cont):
+    """Two cards: 'OTHERS' recorded course (grey play icon, Rs 15-20k) vs 'HUMARI CLASS'
+    live workshop (gold wrench/tool icon, Rs 199), same 'SAME SKILLS' label on top."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2
+    cw, ch = 300, 280
+    gap = 40
+    lx = (cx0 + cx1) / 2 - gap / 2 - cw
+    rx = (cx0 + cx1) / 2 + gap / 2
+
+    GREY = (205, 205, 212)
+    rrect(d, [lx, midY - ch / 2, lx + cw, midY + ch / 2], 22, fill=(238, 238, 242), outline=GREY, width=4)
+    d.ellipse([lx + cw / 2 - 55, midY - ch / 2 + 40, lx + cw / 2 + 55, midY - ch / 2 + 150], fill=GREY)
+    d.polygon([(lx + cw / 2 - 18, midY - ch / 2 + 70), (lx + cw / 2 - 18, midY - ch / 2 + 120),
+               (lx + cw / 2 + 28, midY - ch / 2 + 95)], fill=WHITE)
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 70), 'RECORDED', F(24, 'Bold'), (120, 120, 130))
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 32), '₹15-20,000', F(28, 'ExtraBold'), (120, 120, 130))
+
+    rrect(d, [rx, midY - ch / 2, rx + cw, midY + ch / 2], 22, fill=(255, 247, 224), outline=GOLD, width=5)
+    d.ellipse([rx + cw / 2 - 55, midY - ch / 2 + 40, rx + cw / 2 + 55, midY - ch / 2 + 150], fill=GOLD)
+    ctext(d, (rx + cw / 2, midY - ch / 2 + 95), 'LIVE', F(26, 'ExtraBold'), WHITE)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 70), 'HANDS-ON', F(24, 'Bold'), NAVY)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 32), '₹199', F(32, 'Black'), RED)
+
+    ax0 = lx + cw + 6
+    ax1 = rx - 6
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'SAME SKILLS', F(26, 'Bold'), GREEN)
