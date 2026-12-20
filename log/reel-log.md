@@ -33,6 +33,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-15 | VALUE | Google Gemini's Nano Banana 3 — free object-level photo editing (launched 8 Dec 2026, confirmed via Google's own blog): tap/circle one object to edit just that part (color, size, erase) while the rest of the photo stays untouched, auto-splits a photo into background/object/text layers, transparent-background export, and a saved style reusable via @mention — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero fallbacks needed) | https://www.instagram.com/reel/Dg9HVX9u4kh/ |
 | 2026-12-16 | WORKSHOP AD (reconstructed) | "AI tumhari job legi?!" — AI-job-fear reassurance hook, calculator-era analogy ("jisne seekha uski job bachi, jo dara wo peeche reh gaya"), batch 26-27 Dec, ₹199. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed on any branch; discovered only via `vidiq_instagram_my_post_analytics` + `vidiq_watch_shortform_content` during the 17 Dec run (27 views at check time, explainer-duo style with JOBS/WHY NOT/PROOF/OVERLOAD/CLASS tabs). Reconstructed here from the watched video's own caption/dialogue so the log/ratio/repeat-check stays accurate. See the "17 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg_s07HBTE9/ |
 | 2026-12-17 | WORKSHOP AD | "₹199 sunke lagta hai scam hai?" — price-skepticism/trust-building hook (new angle, distinct from all 7 earlier workshop-ad hooks incl. 16 Dec's job-fear angle): a skeptical student doubts the ₹199 price, teacher explains the live-hands-on-vs-recorded-course value difference (price-compare diagram: ₹15-20k recorded course vs ₹199 live class, "SAME SKILLS"), batch **26-27 Dec** (Batch B, confirmed next-upcoming per date rule — Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). This run's own research/planning started before the 16 Dec gap was discovered (see note below) — ended up stacking a 2nd consecutive workshop-ad on top of the unlogged 16 Dec one. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT mishearing, zero voice-name fallbacks) | https://www.instagram.com/reel/DhCSO6ggbit/ |
+| 2026-12-20 | VALUE | Gemini Computer Use — Google made its AI-controls-your-computer feature free in India (Dec 15, 2026, Mac only for now: Apple Silicon + macOS Sequoia 15+), confirmed via Google's own rollout + MacRumors/Digital Trends/Unite.ai/ppc.land — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged reel existed since 17 Dec, so this is the first VALUE reel to correct the 16-17 Dec back-to-back-workshop-ad drift. | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks) | https://www.instagram.com/reel/DhKEp7WBjWX/ |
 
 ### 2026-12-17 note: a second unlogged reel was found on Instagram (16 Dec "AI job fear" workshop ad)
 Same failure mode as the 14 Dec "Canva Cora" incident (see the 15 Dec note below): a Reel was
@@ -360,13 +361,81 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **VALUE** (ideally two in a row to fully correct the ratio). 16 Dec (job-fear,
-reconstructed — see 17 Dec note above) and 17 Dec (price-skepticism) were two WORKSHOP ADs in a
-row with no VALUE reel between them, because the 16 Dec run's topic was built/posted without the
-repo knowing about it until the 17 Dec run's own end-of-run analytics check. The next scheduled
-run should post a VALUE reel (deep-research a genuinely new free AI tool/trick) to correct the
-ratio — do not pick another workshop-ad topic even if the 26-27 Dec batch still feels "due" for
-more promotion; it has now had three ad angles (12 Dec, 16 Dec, 17 Dec) in six days.
+Next type due: **VALUE** (one more, to fully correct the ratio — 20 Dec was the first of the two
+VALUE reels needed after the 16-17 Dec back-to-back workshop ads).
+
+### 2026-12-20 topic ranking (why Gemini Computer Use won)
+Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec 2026,
+lesser-known free tools/tricks for students/professionals, ChatGPT/Gemini free-tier changes in
+India, obscure new launches this week. Pre-build check of `vidiq_instagram_my_post_analytics`
+(latest post still 17 Dec's price-trust reel, nothing newer) confirmed no repeat of the 14/16 Dec
+unlogged-reel problem — safe to proceed with a VALUE pick. Ranked candidates:
+1. **Gemini Computer Use, free in India** — CHOSEN. Google removed the paid-plan requirement for
+   the Gemini Mac app's "computer use" feature in personal accounts in the US, India, Japan and
+   South Korea on 15 Dec 2026 (5 days old at post time) — confirmed via Google's own rollout plus
+   independent coverage (MacRumors, Digital Trends, Unite.ai, ppc.land, croma.com). It runs tasks
+   in its own virtual display (user's real screen/cursor stay free), requires a separate
+   confirmation checkpoint before sensitive actions (payments, permanent deletion), and had been
+   paid-only (AI Plus/Pro/Ultra) since its US-only Nov 19 launch. Chosen for strong, very recent,
+   multi-source verification and a clean "AI does your computer work while you do something else"
+   hook. **Caveat stated honestly in the reel itself** (own scene, not buried): it currently needs a
+   Mac with Apple Silicon + macOS Sequoia 15+ in India — most of the account's audience can't try
+   it yet — framed as "abhi Mac-only, par ye shuruaat hai" rather than oversold as universally
+   available.
+2. Apna.co's "AI Job Prep" (resume-based mock interview simulator, Hindi/Hinglish support,
+   India-specific, free) — rejected despite excellent audience/language fit: the tool itself
+   launched June 2025 (18 months old) and has since had a government-minister ribbon-cutting at a
+   physical "AI interview lounge" — too well-established/overdone to frame as a fresh find.
+3. Microsoft 365 Personal + Copilot free for Indian students (12 months) — rejected: sources
+   conflict on current dates (one Nov 2025 community post vs. undated pricing pages), and it's
+   the same "free AI subscription for students" angle already covered by the 11 Nov Google AI Plus
+   reel — too close a repeat in spirit even though a different company.
+4. EaseLearn AI / other "doubt-solving app" listings — rejected: sources were almost entirely
+   self-published company blog posts (dev.to) with no independent verification — fails the
+   claim-verification bar.
+5. South Korea's "AI for All" government chatbot — rejected (same reasoning as past runs): not
+   relevant/available to an Indian audience.
+Also checked and rejected: Google Vids' free Omni 1.2 Flash video (3/month) — already the subject
+of the 15 Nov reel, too close a repeat; Google AI Studio "Build" mode — already posted 5 Dec;
+Google Tables — source too stale/undated to confirm current India free availability; Zapier Next
+Gen Zaps, Hermes Agent 1.0, Monid's social API — all too dev/automation-niche for this account's
+general student/professional audience, consistent with past rejections of similar tools.
+
+### 2026-12-20 build notes (Gemini Computer Use reel)
+- Cast: student=Puck, teacher=Charon — both accepted on first try, no voice-name rejection/
+  fallback needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries,
+  zero fallback to `gemini-2.5-flash-preview-tts` needed. Final joined `voice.wav` = 49.48s.
+- STT QA was unusually rough this run: `gemini-3.5-flash` (the documented STT model) hit repeated
+  503 "high demand" errors and read-timeouts across most scenes, even with ~45-60s backoff between
+  retries (scenes 3 and 4 eventually succeeded on it). For the 3 scenes that kept failing on
+  `gemini-3.5-flash` (1, 2, 6, 7 initially; scene 1 and 5 eventually cleared on the primary model),
+  switched to **`gemini-3.5-flash-lite`** as an ad-hoc STT fallback — it responded immediately where
+  the primary model was still 503/429-ing, and transcripts matched the script on every scene (the
+  usual cosmetic STT digit-normalization showed up again, e.g. spoken "छब्बीस और सत्ताईस" / "एक सौ
+  निन्यानवे" transcribed back as "26 और 27" / "₹199" — not a TTS content error, consistent with the
+  15 Dec lesson). **Lesson for future runs:** if `gemini-3.5-flash` is itself returning 503/429 on
+  the STT pass (not just the TTS models), `gemini-3.5-flash-lite` is a usable same-family fallback
+  for transcription-only QA calls — much lighter load, same transcription quality in this run.
+  (Also confirmed `gemini-2.5-flash` is fully deprecated for new API keys as of this run — 404,
+  Google's own error message points to `gemini-3.5-flash-lite` as the replacement.)
+- Render: reused `renderer/explainer-duo/duo.py` unchanged for characters/whiteboard/tabs, added
+  two new diagram helpers — `diagram_computer_use` (laptop + AI cursor clicking an app icon, a
+  "TUM FREE" cup badge, a drawn padlock badge for the payment/delete confirmation checkpoint) and
+  `diagram_workshop_cta` (reusable date-pill + price-burst + "LINK IN BIO" card for future
+  workshop-ad closing scenes) — committed to `main` separately from the reel itself since they're
+  shared renderer code. First contact-sheet pass caught emoji glyphs (☕ 🔒 🔗) rendering as empty
+  tofu boxes, since the Inter font used by the renderer has no emoji glyphs — fixed by replacing
+  them with plain text/drawn icon shapes (a simple drawn cup + padlock) before the full render; no
+  other overlap/cutoff issues found.
+- Final mp4: `reels/2026-12-20-gemini-computer-use-duo.mp4`, commit `dee34de` (renderer extension
+  committed separately as `073b118`), pushed to `main`. 1080x1920, 30fps, 49.467s video vs. 49.451s
+  audio (16ms sub-frame rounding only, no `-shortest` truncation risk), AAC audio present
+  (mean -23.5dB/max -7.0dB, no clipping).
+- vidIQ balance was 125/150 credits at publish time — affordable, previous-reel performance check
+  ran at the very start of this run (per the 17 Dec note's suggestion) rather than at the end: as
+  of the check, the latest post was still 17 Dec's reel (130 views, 0 likes, 77.9% skip rate) —
+  confirmed no unlogged gap existed before committing to a VALUE topic this run.
 
 ### 2026-12-17 build notes (₹199 price-trust workshop-ad reel)
 - Cast: student=Kore, teacher=Puck — both accepted on first try, no voice-name rejection/fallback
