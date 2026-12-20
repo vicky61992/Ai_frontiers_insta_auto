@@ -209,3 +209,67 @@ def diagram_price_compare(im, cont):
     d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
     d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
     ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'SAME SKILLS', F(26, 'Bold'), GREEN)
+
+def diagram_computer_use(im, cont):
+    """Laptop screen w/ AI cursor clicking app icons on one side, a tea-cup 'YOU'
+    badge floating free on the other, and a lock/checkmark 'confirm' badge below
+    for sensitive actions (payment/delete)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    lw, lh = (cx1 - cx0) - 60, 330
+    lx0, ly0 = cx0 + 30, (cy0 + cy1) / 2 - 190
+    # laptop screen bezel
+    rrect(d, [lx0, ly0, lx0 + lw, ly0 + lh], 20, fill=NAVY, outline=NAVY, width=4)
+    rrect(d, [lx0 + 14, ly0 + 14, lx0 + lw - 14, ly0 + lh - 14], 12, fill=(234, 240, 248))
+    # app icon grid (left half of screen)
+    icon_cols, icon_rows = 3, 2
+    gx0, gy0 = lx0 + 50, ly0 + 55
+    gap = 110
+    cur = None
+    for r in range(icon_rows):
+        for c in range(icon_cols):
+            ix = gx0 + c * gap
+            iy = gy0 + r * gap
+            rrect(d, [ix, iy, ix + 80, iy + 80], 16, fill=(GOLD if (r, c) == (0, 1) else (210, 222, 238)), outline=NAVY, width=3)
+            if (r, c) == (0, 1):
+                cur = (ix + 40, iy + 40)
+    # AI cursor/robot badge pointing at the highlighted (gold) icon
+    if cur:
+        rx, ry = cur[0] + 55, cur[1] + 45
+        d.ellipse([rx - 34, ry - 34, rx + 34, ry + 34], fill=BLUE, outline=WHITE, width=5)
+        ctext(d, (rx, ry), 'AI', F(26, 'Black'), WHITE)
+        d.polygon([(cur[0] + 18, cur[1] + 18), (rx - 24, ry - 10), (rx - 10, ry - 24)], fill=BLUE)
+    # 'YOU' badge, free, off to the side of the laptop (simple cup icon, no emoji)
+    by = ly0 + lh / 2
+    bx = cx1 - 70
+    d.ellipse([bx - 55, by - 55, bx + 55, by + 55], fill=GOLD, outline=NAVY, width=5)
+    rrect(d, [bx - 20, by - 22, bx + 20, by + 10], 6, fill=WHITE, outline=NAVY, width=3)
+    d.arc([bx + 14, by - 18, bx + 34, by + 2], -90, 90, fill=NAVY, width=3)
+    ctext(d, (bx, by + 30), 'TUM FREE', F(18, 'Bold'), NAVY)
+    # confirm/lock badge below for sensitive actions (drawn padlock, no emoji)
+    cby = ly0 + lh + 70
+    rrect(d, [cx0 + 50, cby - 38, cx1 - 50, cby + 38], 20, fill=(255, 247, 224), outline=GOLD, width=4)
+    lockx = cx0 + 100
+    d.arc([lockx - 14, cby - 26, lockx + 14, cby - 2], 180, 360, fill=NAVY, width=5)
+    rrect(d, [lockx - 18, cby - 12, lockx + 18, cby + 18], 6, fill=NAVY)
+    ctext(d, ((cx0 + cx1) / 2 + 20, cby), 'Payment/Delete se pehle CONFIRM maangta hai', F(23, 'SemiBold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Apni virtual screen mein kaam karta hai', F(30, 'SemiBold'), BLUE)
+
+def diagram_workshop_cta(im, cont, date_str, price_str):
+    """Final workshop-ad CTA card: big date pill, price burst, 'LINK IN BIO' banner."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2
+    # date pill
+    dy = midY - 90
+    rrect(d, [cx0 + 40, dy - 55, cx1 - 40, dy + 55], 28, fill=NAVY)
+    ctext(d, ((cx0 + cx1) / 2, dy), date_str, F(48, 'Black'), WHITE)
+    ctext(d, ((cx0 + cx1) / 2, dy + 80), '6 - 9 PM IST', F(26, 'SemiBold'), NAVY)
+    # price burst
+    py = midY + 90
+    pr = 85
+    px = (cx0 + cx1) / 2
+    d.ellipse([px - pr, py - pr, px + pr, py + pr], fill=RED, outline=GOLD, width=6)
+    ctext(d, (px, py - 16), price_str, F(40, 'Black'), WHITE)
+    ctext(d, (px, py + 26), 'reg ₹599', F(20, 'Bold'), (255, 220, 220))
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 30), 'LINK IN BIO — abhi register karo', F(28, 'ExtraBold'), GREEN)
