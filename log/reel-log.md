@@ -25,8 +25,10 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-01 | VALUE | Gemini Skills replacing Gems (Gems read-only since 17 Nov, fully deleted 17 Dec 2026) — deep-research top pick, ranked #1 of 4 candidates (Gemini Skills > Napkin AI > Krea AI > Opal) | Posted (fully automated, explainer-duo style, two distinct TTS voices) | https://www.instagram.com/reel/DgZE2Q2hYjH/ |
 | 2026-12-02 | VALUE | Gemini's free "Career Coach" (resume/cover-letter via Canvas + Gemini Live mock-interview practice, no Pro plan needed) — deep-research top pick, ranked #1 of 4 candidates (Career Coach > Guided Learning > Omni GIF gen > ChatGPT Projects free) | Posted (fully automated, explainer-duo style, Puck/Kore voices) | https://www.instagram.com/reel/Dgbq-nXBQP1/ |
 | 2026-12-03 | WORKSHOP AD | "Reels dekh dekh kar AI nahi seekhte" — dekhna vs khud banana hook (new angle, distinct from the 4 earlier workshop-ad hooks), batch 12–13 Dec per date rule, ₹199 | Posted — Vicky said yes on 2026-12-04 (3-day delay caused by the approval-step conflict, now fixed, see note below) | https://www.instagram.com/reel/Dgg1ir8qVED/ |
+| 2026-12-09 | VALUE (reconstructed) | Canva's new AI agent "Cora" — free plan too, one-line prompt generates a poster/deck/social post (Canva launched Cora 8 Dec 2026). **This run was not found in this repo at all** — no commit, no mp4, no log entry existed on any branch; discovered only via `vidiq_instagram_my_post_analytics` during the 21 Dec run's pre-check (234 views at check time). Reconstructed here from the published caption. **This is the SAME topic as the already-known 14 Dec "Cora" entry below** — i.e. Cora was posted twice (9 Dec and 14 Dec), a genuine topic repeat that slipped through because the 9 Dec run was never logged in the first place. See the 21 Dec note below for the full implications. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/DgtqM1dIvXx/ |
 | 2026-12-05 | VALUE | Google AI Studio "Build" mode — plain-language idea → working app, free Starter Tier deploys up to 2 apps to Cloud Run without a billing account (eligible accounts; Cloud Run usage costs may still apply) — deep-research top pick, ranked #1 of 5 candidates (AI Studio Build > Google Antigravity (free quota cut 250→20/day) > Perplexity Comet free-in-India (conflicting sources) > Meshy AI photo-to-3D (too niche) > ShadowHire (wrong audience/unverifiable)). An earlier same-day attempt by the scheduled-task session hit the Gemini TTS free-tier's ~10/day cap at line 13/13 and stopped cleanly without posting (see note below); this run redid it with a leaner 7-TTS-call structure (one line per scene instead of per character-turn) and hit no quota issue. | Posted (fully automated, explainer-duo style, Puck/Charon voices, 7 TTS calls total) | https://www.instagram.com/reel/DgkVSFzzOwx/ |
 | 2026-12-10 | VALUE | Goblin Tools / Magic ToDo — free web tool (goblin.tools), no signup/account needed, breaks an overwhelming task into small steps via a "magic wand" + a "spiciness" slider for granularity — deep-research top pick, ranked #1 of 4 candidates (Goblin Tools > Yogurt (free open-source local meeting-notes app, rejected: needs a desktop install + 8GB RAM, higher friction for this audience than a zero-signup web tool) > Gemini Tasks 190-country expansion (rejected: same underlying tool as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat) > ChatGPT Free-tier Projects (rejected: already rejected 2 Dec — actually launched Sept 2025, not new)). Student+teacher explainer-duo, Kore (student) / Puck (teacher), 7 TTS calls total, zero fallbacks needed. | Posted (fully automated, no approval step) | https://www.instagram.com/reel/DgwPi6GODR6/ |
+| 2026-12-11 | WORKSHOP AD (reconstructed) | "Sochte ho coding nahi aati?" — no-code doubt/reassurance hook (drag + type, no coding needed), batch 12-13 Dec per date rule at the time. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed on any branch; discovered only via `vidiq_instagram_my_post_analytics` during the 21 Dec run's pre-check (142 views at check time). Reconstructed here from the published caption. This means 11-12 Dec were also two back-to-back WORKSHOP AD reels with no VALUE between them — a second instance of the same drift later seen on 16-17 Dec. See the 21 Dec note below. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dgy0Mgbhbii/ |
 | 2026-12-12 | WORKSHOP AD | "2026 khatam ho raha hai, naya AI skill nahi seekha?" — year-end FOMO/resolution hook (new angle, distinct from the 5 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana), batch **26–27 Dec** (see dated note below for why not 12–13 Dec), ₹199 | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 precautionary scene-1 regen, zero real fallbacks) | https://www.instagram.com/reel/Dg1ZAgbhF1n/ |
 | 2026-12-13 | VALUE | Pillowfort — Google Labs' brand-new free AI game-building canvas (announced 3 Dec 2026): sketch/describe a game idea in plain language, Gemini 4-powered AI builds a playable 2D/3D version, no coding needed; free for 18+ at launch in 7 countries incl. India (an early experiment/preview, weekly/session generation caps apply per Google's own FAQ) — deep-research top pick, ranked #1 of 5 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT number-bias, zero real voice-name fallbacks) | https://www.instagram.com/reel/Dg3-SwTO6Tp/ |
 | 2026-12-14 | VALUE (reconstructed) | Canva's new AI agent "Cora" — free for Canva's free-plan users too, one-line prompt generates a poster/deck/social post. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed; discovered only via `vidiq_instagram_my_post_analytics` during the 15 Dec run (97 views, 3 likes, 1 save at check time). Reconstructed here from the published caption so the log/ratio/repeat-check stays accurate. See the "15 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg6ihDRh1AH/ |
@@ -34,6 +36,103 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-16 | WORKSHOP AD (reconstructed) | "AI tumhari job legi?!" — AI-job-fear reassurance hook, calculator-era analogy ("jisne seekha uski job bachi, jo dara wo peeche reh gaya"), batch 26-27 Dec, ₹199. **This run was not found in this repo at all** — no commit, no mp4, no log entry existed on any branch; discovered only via `vidiq_instagram_my_post_analytics` + `vidiq_watch_shortform_content` during the 17 Dec run (27 views at check time, explainer-duo style with JOBS/WHY NOT/PROOF/OVERLOAD/CLASS tabs). Reconstructed here from the watched video's own caption/dialogue so the log/ratio/repeat-check stays accurate. See the "17 Dec" note below for what this means for the pipeline. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/Dg_s07HBTE9/ |
 | 2026-12-17 | WORKSHOP AD | "₹199 sunke lagta hai scam hai?" — price-skepticism/trust-building hook (new angle, distinct from all 7 earlier workshop-ad hooks incl. 16 Dec's job-fear angle): a skeptical student doubts the ₹199 price, teacher explains the live-hands-on-vs-recorded-course value difference (price-compare diagram: ₹15-20k recorded course vs ₹199 live class, "SAME SKILLS"), batch **26-27 Dec** (Batch B, confirmed next-upcoming per date rule — Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). This run's own research/planning started before the 16 Dec gap was discovered (see note below) — ended up stacking a 2nd consecutive workshop-ad on top of the unlogged 16 Dec one. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT mishearing, zero voice-name fallbacks) | https://www.instagram.com/reel/DhCSO6ggbit/ |
 | 2026-12-20 | VALUE | Gemini Computer Use — Google made its AI-controls-your-computer feature free in India (Dec 15, 2026, Mac only for now: Apple Silicon + macOS Sequoia 15+), confirmed via Google's own rollout + MacRumors/Digital Trends/Unite.ai/ppc.land — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged reel existed since 17 Dec, so this is the first VALUE reel to correct the 16-17 Dec back-to-back-workshop-ad drift. | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks) | https://www.instagram.com/reel/DhKEp7WBjWX/ |
+| 2026-12-21 | VALUE | Gemini Live's new free upgrade — Google made Gemini Live agentic (announced 14 Dec 2026 on blog.google): start a task by voice on a live call, hang up, and it keeps working in the background, pinging you when done; free in 70+ languages, confirmed available in India via multiple independent sources (not excluded, unlike the separate Gemini Agent tab which explicitly excludes India for now) — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check confirmed the 20 Dec reel is still the latest post (no new gap right after it), but this same check surfaced TWO previously-unknown unlogged reels from 9 Dec and 11 Dec (reconstructed above) — see note below. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed) | https://www.instagram.com/reel/DhMkxddBMIK/ |
+
+### 2026-12-21 note: TWO MORE unlogged reels found on Instagram (9 Dec "Cora" VALUE, 11 Dec "no-code doubt" WORKSHOP AD)
+This run's pre-check (`vidiq_instagram_my_post_analytics`, run at the very start per the 17 Dec note's
+suggestion) confirmed the 20 Dec reel is still the latest post — no new gap right after it — but
+while reading through the full returned list, two more reels turned up with **no trace anywhere in
+this repo**: posted 2026-12-09 (Canva "Cora", `DgtqM1dIvXx`) and 2026-12-11 ("Sochte ho coding nahi
+aati?" workshop ad, `Dgy0Mgbhbii`). Reconstructed both as table rows above from their public
+captions. This is now the **third and fourth** confirmed case of this failure mode (after 14 Dec and
+16 Dec) — some run completes the vidIQ publish step but then stops before commit/push/log.
+
+**Consequences flagged for Vicky:**
+1. **A genuine topic repeat happened and was invisible until now:** the 9 Dec reel and the already-
+   logged 14 Dec reel are BOTH about Canva's Cora agent — the exact same tool, same angle. The
+   "never repeat a topic" rule failed here specifically because the first occurrence (9 Dec) was
+   never in the log to check against. No practical fix for the past repeat, but it confirms the
+   15 Dec note's worry was correct: the log is only as reliable as every run's own logging step.
+2. **The true posting sequence was more drifted than the log showed:** with 9 Dec and 11 Dec added
+   in, the real order since 28 Nov is V,W,V,V,W,V,**V,W**,W,V,V(repeat),V,W,W,V,V — i.e. 11-12 Dec
+   was ALSO a back-to-back double workshop-ad (not just 16-17 Dec). The running ratio has been
+   closer to even than 2:1 for weeks; this run still went with VALUE (per the existing "next type
+   due" note, confirmed independently by the actual tail of the sequence: ...13V,14V,15V,16W,17W,
+   20V — one VALUE needed after 17 Dec's workshop pair before the ratio reset). **The next run after
+   this one should do WORKSHOP AD.**
+3. **Recommendation for Vicky, now that this has happened four times:** the pre-check this run (and
+   16/17/20 Dec) already does catch these eventually, but only after the fact. If the underlying
+   cause is a run losing its working tree or context after publishing (crash, timeout, compaction)
+   before the git commit, consider either (a) committing+pushing the mp4 and log BEFORE calling
+   `vidiq_instagram_publish_reel` rather than after, so the record survives even if the step after
+   publish fails, or (b) adding a lightweight checkpoint. Flagging the idea here rather than
+   changing the pipeline order unilaterally, since the current rule explicitly sequences hosting
+   before publishing before the log update.
+
+### 2026-12-21 topic ranking (why Gemini Live's call-handoff upgrade won)
+Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec 2026,
+free tools/tricks for students/professionals, ChatGPT/Gemini free-tier changes in India, obscure
+tool launches this week. Ranked candidates:
+1. **Gemini Live's agentic upgrade ("keeps working after you hang up")** — CHOSEN. Google's own
+   blog.google announced it 14 Dec 2026 (7 days old at post time): during/after a Gemini Live voice
+   call, ask it to do a task, hang up, and it keeps running in the background and notifies you when
+   done — free, 70+ languages, on Android and iOS. Multiple independent sources (MSN, Gizbot,
+   HowToGeek, AndroidHeadlines) confirm it specifically; one MSN headline reads "India gets the
+   Gemini Live upgrade for now" in contrast to the separate, NOT-India-yet Gemini Agent tab (that
+   tab launched the same week, free, but only in US/Canada/Australia/South Korea — explicitly
+   rejected below to avoid a false "free in India" claim). Chosen for a strong, relatable hook
+   (everyone has waited on a customer-care call) and clean verification from a major company's own
+   announcement plus independent press, distinct from the already-posted 20 Nov "Gemini Tasks" reel
+   (that one = a standalone background-agent mode in the Gemini app itself; this one = a live voice
+   call specifically that keeps working after you disconnect).
+2. Ptero (ptero.pro) — free, open-source, no-signup multi-model AI chat, chats stored locally in
+   the browser — solid "hidden free tool" candidate, rejected only because it's a small independent
+   project (verified mainly through tool-directory listings, not an established company) with a
+   weaker confirmation trail than Gemini Live's multi-source, official-blog-backed story, and a
+   privacy caveat (messages still route to third-party model providers despite "local-first"
+   framing) that would need careful honest framing.
+3. Monid (free social API letting an agent read Reddit/TikTok/YouTube) — rejected: too dev/agent-
+   framework niche for this account's general student/professional audience, consistent with past
+   rejections of similar dev-tool topics (Hermes Agent, GitHub Copilot Free, Zapier Next Gen Zaps).
+4. Thinking Machines' real-time AI model (free web demo, 17 Dec 2026) — rejected: demo access
+   confirmed US-only; developer API is waitlist-gated — fails India-relevance for this audience.
+5. Gemini Agent tab (the new single-tab agent that calls businesses/shops, 14 Dec 2026) — rejected:
+   multiple sources explicitly confirm it is NOT yet available in India (US/Canada/Australia/South
+   Korea only, more countries "early next year") — would have been a false "free in India" claim if
+   conflated with the separate Gemini Live upgrade.
+Also checked and rejected: South Korea's "AI for All" (not India-relevant, same reasoning as past
+runs); Cohere's Transcribe 2/Nano STT models (open-source, but dev/API-niche, no consumer-facing
+free-tool angle for this audience); a search for a December-2026 free AI resume/interview tool
+launch in India turned up nothing newer than Apna.co's June-2025 AI Job Prep (already stale/
+established, same reasoning as the 20 Dec rejection of the same tool).
+
+### 2026-12-21 build notes (Gemini Live call-handoff reel)
+- Cast: student=Kore, teacher=Charon — both accepted on first try, no voice-name rejection/
+  fallback needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries,
+  zero fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 45.05s.
+- STT QA: `gemini-3.5-flash` hit the same 503 "high demand"/read-timeout pattern as the 20 Dec run
+  on about half the scenes; `gemini-3.5-flash-lite` fallback cleared every one of them immediately,
+  consistent with the 20 Dec lesson. All 7 transcripts matched the script exactly in meaning — the
+  only differences were cosmetic (STT normalizing spoken number-words to digits: "सत्तर" → "70",
+  "छब्बीस और सत्ताईस" → "26 aur 27", and one STT mis-rendering of "निपटाए" as "nip-tae" in its own
+  Roman transliteration, not a TTS content error). Zero regens needed.
+- Render: reused `renderer/explainer-duo/duo.py` unchanged for characters/whiteboard/tabs/workshop
+  CTA diagram, added two new diagram helpers — `diagram_live_handoff` (call icon → hang up → gear/
+  clock → notification bell, used for both the "reveal" and "how it works" scenes) and
+  `diagram_examples_badges` (two example-task badges → "TUM FREE" badge) — for this topic's demo
+  beats. Contact-sheet QA (mid+end frame per scene, 14 frames) passed clean on the first render —
+  no overlaps, no cutoffs, captions stayed clear of character heads and the whiteboard. No re-render
+  needed.
+- Final mp4: `reels/2026-12-21-gemini-live-handoff-duo.mp4`, commit `0b8cf2f` (renderer extension
+  committed separately as `f40968a`), pushed to both `main` and this session's dev branch.
+  1080x1920, 30fps, 45.067s video vs. 45.05s audio (17ms sub-frame rounding only, no `-shortest`
+  truncation risk — frames were generated directly from the joined voice track's own duration, no
+  separate audio file was ever trimmed to fit), AAC audio present (mean -15.6dB/max -0.6dB, no
+  clipping).
+- vidIQ balance was 115/150 credits at publish time — affordable; the previous-reel check ran at
+  the very start of this run (per the 17/20 Dec convention), which is what surfaced the 9 Dec and
+  11 Dec gaps this time (see note above).
 
 ### 2026-12-17 note: a second unlogged reel was found on Instagram (16 Dec "AI job fear" workshop ad)
 Same failure mode as the 14 Dec "Canva Cora" incident (see the 15 Dec note below): a Reel was
@@ -361,8 +460,9 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **VALUE** (one more, to fully correct the ratio — 20 Dec was the first of the two
-VALUE reels needed after the 16-17 Dec back-to-back workshop ads).
+Next type due: **WORKSHOP AD** (20 Dec and 21 Dec completed the two VALUE reels needed after the
+16-17 Dec back-to-back workshop ads; see the 21 Dec note above on how drifted the real ratio has
+been once the 9/11 Dec unlogged reels are counted in).
 
 ### 2026-12-20 topic ranking (why Gemini Computer Use won)
 Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec 2026,
@@ -497,6 +597,13 @@ general student/professional audience, consistent with past rejections of simila
 - Final mp4: `reels/2026-12-10-goblin-tools-duo.mp4`, 1080x1920, 30fps,
   49.2s, AAC audio present — within spec. ffprobe duration verified to
   match voice.wav (49.21s) before publish.
+
+Previous-Reel performance check (21 Dec run, via vidiq_instagram_my_post_analytics, run at the
+start of this run): 20 Dec "Gemini Computer Use" reel (DhKEp7WBjWX) — 362 views, 5 likes, 3 shares,
+5 saves, 49s duration, 12.3% avg watched, 58.8% skip rate — notably better skip rate than the
+17 Dec reel (77.9%) and the highest view count of any reel in the last two weeks; today's own reel
+(Gemini Live call-handoff, DhMkxddBMIK) had just been published at check-adjacent time, too early
+to read anything into yet.
 
 Previous-Reel performance check (15 Dec run, via vidiq_instagram_my_post_analytics):
 14 Dec "Canva Cora" reel (Dg6ihDRh1AH, the reel discovered unlogged — see note above) — 97
