@@ -255,6 +255,86 @@ def diagram_computer_use(im, cont):
     ctext(d, ((cx0 + cx1) / 2 + 20, cby), 'Payment/Delete se pehle CONFIRM maangta hai', F(23, 'SemiBold'), NAVY)
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Apni virtual screen mein kaam karta hai', F(30, 'SemiBold'), BLUE)
 
+def diagram_live_handoff(im, cont):
+    """Phone call icon -> hang up -> background gear/clock -> notification bell.
+    Shows: start a Gemini Live call, hang up, it keeps working, pings you when done."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    n = 3
+    seg = (cx1 - cx0) / n
+    cx_call = cx0 + seg * 0.5
+    cx_bg = cx0 + seg * 1.5
+    cx_bell = cx0 + seg * 2.5
+
+    # 1. phone call icon
+    rrect(d, [cx_call - 55, midY - 80, cx_call + 55, midY + 80], 24, fill=GREEN, outline=NAVY, width=4)
+    d.ellipse([cx_call - 22, midY - 22, cx_call + 22, midY + 22], fill=WHITE)
+    ctext(d, (cx_call, midY), 'TALK', F(18, 'Bold'), GREEN)
+    ctext(d, (cx_call, midY + 110), 'GEMINI LIVE', F(22, 'Bold'), NAVY)
+
+    # arrow 1
+    a1x0, a1x1 = cx_call + 60, cx_bg - 65
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    # 2. background gear/clock (hang up, still working)
+    d.ellipse([cx_bg - 55, midY - 55, cx_bg + 55, midY + 55], outline=BLUE, width=10)
+    d.ellipse([cx_bg - 6, midY - 6, cx_bg + 6, midY + 6], fill=BLUE)
+    d.line([(cx_bg, midY), (cx_bg, midY - 38)], fill=BLUE, width=6)
+    d.line([(cx_bg, midY), (cx_bg + 26, midY + 14)], fill=BLUE, width=6)
+    ctext(d, (cx_bg, midY + 110), 'PHONE RAKHO', F(22, 'Bold'), NAVY)
+
+    # arrow 2
+    a2x0, a2x1 = cx_bg + 60, cx_bell - 65
+    d.line([(a2x0, midY), (a2x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a2x1 - 14, midY - 12), (a2x1 - 14, midY + 12), (a2x1, midY)], fill=NAVY)
+
+    # 3. notification bell (done)
+    d.pieslice([cx_bell - 45, midY - 50, cx_bell + 45, midY + 50], 200, 340, fill=GOLD, outline=NAVY, width=4)
+    rrect(d, [cx_bell - 10, midY + 38, cx_bell + 10, midY + 54], 8, fill=GOLD, outline=NAVY, width=3)
+    d.ellipse([cx_bell + 24, midY - 56, cx_bell + 64, midY - 16], fill=RED, outline=WHITE, width=4)
+    ctext(d, (cx_bell + 44, midY - 36), '1', F(22, 'Black'), WHITE)
+    ctext(d, (cx_bell, midY + 110), 'DONE!', F(22, 'Bold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Call ke baad bhi kaam chalta rehta hai', F(30, 'SemiBold'), BLUE)
+
+def diagram_examples_badges(im, cont):
+    """Two example-task badges (restaurant table booking, price compare) -> arrow -> 'TUM FREE' badge."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 20
+    bw, bh = 220, 200
+    gap = 50
+    total = bw * 2 + gap
+    lx0 = (cx0 + cx1) / 2 - total / 2 - 70
+
+    def task_badge(x, label, kind):
+        rrect(d, [x, midY - bh / 2, x + bw, midY + bh / 2], 20, fill=(234, 240, 248), outline=NAVY, width=4)
+        iconY = midY - 30
+        if kind == 'table':
+            rrect(d, [x + bw / 2 - 45, iconY - 10, x + bw / 2 + 45, iconY + 10], 6, fill=(150, 110, 70))
+            for lx in (x + bw / 2 - 35, x + bw / 2 + 35):
+                d.line([(lx, iconY + 10), (lx, iconY + 55)], fill=(100, 75, 50), width=8)
+        else:
+            d.ellipse([x + bw / 2 - 45, iconY - 45, x + bw / 2 + 45, iconY + 45], fill=GOLD, outline=NAVY, width=4)
+            ctext(d, (x + bw / 2, iconY), '₹', F(44, 'Black'), NAVY)
+        ctext(d, (x + bw / 2, midY + bh / 2 - 34), label, F(22, 'Bold'), NAVY)
+
+    task_badge(lx0, 'TABLE BOOK', 'table')
+    task_badge(lx0 + bw + gap, 'PRICE COMPARE', 'price')
+
+    bx = cx1 - 90
+    d.ellipse([bx - 60, midY - 60, bx + 60, midY + 60], fill=GOLD, outline=NAVY, width=5)
+    ctext(d, (bx, midY - 10), 'TUM', F(24, 'Black'), NAVY)
+    ctext(d, (bx, midY + 22), 'FREE', F(24, 'Black'), NAVY)
+
+    ax0, ax1 = lx0 + bw * 2 + gap + 10, bx - 65
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(ax1 - 14, midY - 12), (ax1 - 14, midY + 12), (ax1, midY)], fill=NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Ye kaam karega, tum doosra kaam karo', F(30, 'SemiBold'), GREEN)
+
 def diagram_workshop_cta(im, cont, date_str, price_str):
     """Final workshop-ad CTA card: big date pill, price burst, 'LINK IN BIO' banner."""
     d = ImageDraw.Draw(im, 'RGBA')
