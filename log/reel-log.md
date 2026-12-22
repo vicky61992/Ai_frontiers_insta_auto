@@ -37,6 +37,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-17 | WORKSHOP AD | "₹199 sunke lagta hai scam hai?" — price-skepticism/trust-building hook (new angle, distinct from all 7 earlier workshop-ad hooks incl. 16 Dec's job-fear angle): a skeptical student doubts the ₹199 price, teacher explains the live-hands-on-vs-recorded-course value difference (price-compare diagram: ₹15-20k recorded course vs ₹199 live class, "SAME SKILLS"), batch **26-27 Dec** (Batch B, confirmed next-upcoming per date rule — Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). This run's own research/planning started before the 16 Dec gap was discovered (see note below) — ended up stacking a 2nd consecutive workshop-ad on top of the unlogged 16 Dec one. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 8 TTS calls total incl. 1 regen on scene 4 for a suspected STT mishearing, zero voice-name fallbacks) | https://www.instagram.com/reel/DhCSO6ggbit/ |
 | 2026-12-20 | VALUE | Gemini Computer Use — Google made its AI-controls-your-computer feature free in India (Dec 15, 2026, Mac only for now: Apple Silicon + macOS Sequoia 15+), confirmed via Google's own rollout + MacRumors/Digital Trends/Unite.ai/ppc.land — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged reel existed since 17 Dec, so this is the first VALUE reel to correct the 16-17 Dec back-to-back-workshop-ad drift. | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks) | https://www.instagram.com/reel/DhKEp7WBjWX/ |
 | 2026-12-21 | VALUE | Gemini Live's new free upgrade — Google made Gemini Live agentic (announced 14 Dec 2026 on blog.google): start a task by voice on a live call, hang up, and it keeps working in the background, pinging you when done; free in 70+ languages, confirmed available in India via multiple independent sources (not excluded, unlike the separate Gemini Agent tab which explicitly excludes India for now) — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check confirmed the 20 Dec reel is still the latest post (no new gap right after it), but this same check surfaced TWO previously-unknown unlogged reels from 9 Dec and 11 Dec (reconstructed above) — see note below. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed) | https://www.instagram.com/reel/DhMkxddBMIK/ |
+| 2026-12-22 | WORKSHOP AD | "Tutorials dekh dekh ke atke ho?" — live doubt-clearing hook (new angle, distinct from all 9 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO, job-fear, price-trust, no-code reassurance): a student stuck re-watching tutorials still can't get past an error, teacher points out recorded video's core flaw (no one to ask when you're stuck), reveals the live class's hands-raised-turant-solve format, then the price-compare payoff (same skills, ₹15-20k recorded vs ₹199 live). Ranked #1 of 5 candidate hook angles (see ranking below). Batch **26-27 Dec** (Batch B, 4th Saturday — confirmed next-upcoming: Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed — 2 of 7 scene transcriptions hit transient gemini-3.5-flash 503s during QA and were simply re-transcribed, not regenerated, since the underlying clips were already fine) | https://www.instagram.com/reel/DhPJkS3tvBj/ |
 
 ### 2026-12-21 note: TWO MORE unlogged reels found on Instagram (9 Dec "Cora" VALUE, 11 Dec "no-code doubt" WORKSHOP AD)
 This run's pre-check (`vidiq_instagram_my_post_analytics`, run at the very start per the 17 Dec note's
@@ -460,9 +461,55 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **WORKSHOP AD** (20 Dec and 21 Dec completed the two VALUE reels needed after the
-16-17 Dec back-to-back workshop ads; see the 21 Dec note above on how drifted the real ratio has
-been once the 9/11 Dec unlogged reels are counted in).
+Next type due: **VALUE** (22 Dec completed the WORKSHOP AD reel due after the 20-21 Dec pair of
+VALUE reels; see the 21 Dec note above on how drifted the real ratio has been once the 9/11 Dec
+unlogged reels are counted in).
+
+### 2026-12-22 build notes (live doubt-clearing workshop-ad reel)
+Candidate hook-angle ranking (this run's "deep research" — for a recurring workshop ad, the
+research is about finding a genuinely new, non-repeat angle rather than verifying a tool claim):
+1. **Live doubt-clearing** (chosen) — pain point: tutorial-fatigue + still-stuck-on-error is
+   universal and true to the format itself (no invented claim), distinct from all 9 earlier hooks,
+   and reuses the existing `diagram_price_compare` for the payoff. New `diagram_doubt_clear`
+   primitive added to `duo.py` for the "RECORDED = ATKA" vs "LIVE = TURANT SOLVE" beat.
+2. "Saal ka aakhri weekend" (last-weekend-of-year framing) — rejected: too close to the already-used
+   12 Dec year-end-FOMO/resolution angle, same emotional lever (year-end guilt).
+3. "Bore ho rahe ho Christmas week mein?" — rejected, same time-framing overlap as #2.
+4. Past-student social-proof/testimonial angle — rejected: no specific testimonial content Vicky
+   has confirmed, would risk inventing a quote/result not actually verified.
+5. "Dost ne join kiya, mujhe nahi bataya" (friend-FOMO) — rejected: gimmicky, unverifiable premise
+   about a specific friend's experience.
+- Cast: student (Puck) + teacher (Charon), same pairing as 20 Dec, both accepted first try, zero
+  voice-name fallbacks.
+- TTS: exactly 7 calls, one per scene, ~25s apart, all succeeded on `gemini-3.8-flash-tts` first
+  attempt — no model fallback to `gemini-2.5-flash-preview-tts` needed.
+- QA: `gemini-3.5-flash` STT hit persistent 503s (Service Unavailable) specifically on scenes 1 and
+  2 during the main QA pass — not a one-off transient blip, took several minutes of retry/backoff
+  before the service recovered. Since the underlying audio clips had no reason to be bad (TTS
+  itself succeeded cleanly), re-ran STT on just those two scenes afterward rather than regenerating
+  the TTS clips — both came back with 1.00 word-overlap against the script. All 7 scenes clean,
+  gap-silence check clean (no loud 20ms frame in any inter-scene gap).
+- Render: reused `renderer/explainer-duo/duo.py` for characters/whiteboard/tabs/`diagram_price_compare`,
+  added `diagram_doubt_clear`. Contact-sheet QA (mid+end frame per scene) caught two real bugs
+  before the full render: (1) the `@ai_frontiers_` watermark was drawing its text twice at
+  mismatched x-offsets, leaving a ghosted "iers_" artifact bleeding past the badge edge — fixed to
+  draw the badge box sized to the text once, then the text once; (2) the whiteboard tab-highlight
+  index was computed as `scene_num - 1` against a 5-tab list for 7 scenes, so scenes 6-7 had no
+  tab highlighted (silently out of range, not a crash) — fixed with an explicit per-scene
+  `TAB_MAP`. Re-rendered contact sheet confirmed both fixes clean, no other overlaps/cutoffs.
+- Final mp4: `reels/2026-12-22-workshop-doubt-clear-duo.mp4`, commit `9d0abf5`, pushed to both
+  `main` and this session's dev branch (fast-forward, no divergence). 1080x1920, 30fps, 48.47s,
+  AAC audio present. Rendered-video duration (48.467s) checked against the joined `voice.wav`
+  duration (48.4535s) before publishing — 13ms difference is sub-frame rounding only (one frame =
+  33.3ms at 30fps), no `-shortest` truncation risk; final audio was voice+synthesized-music mixed
+  via `ffmpeg amix` with the music ducked to 0.35 volume, matching voice.wav's duration exactly.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the prompt's named
+  `vidiq_instagram_publish_reel`/`vidiq_video_timeline` tool doesn't exist in this session's vidIQ
+  toolset — this draft+publish pair is the real equivalent and is the one actually available).
+- Previous-reel check (`vidiq_instagram_my_post_analytics`, 5 credits): 21 Dec "Gemini Live
+  call-handoff" reel (DhMkxddBMIK) — 128 views, 0 likes, 1 save, 48s duration, 12.7% avg watched,
+  62.9% skip rate, up from 116 views a day earlier — slow but steady growth, no major change from
+  the band most recent reels have sat in.
 
 ### 2026-12-20 topic ranking (why Gemini Computer Use won)
 Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec 2026,
