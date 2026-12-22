@@ -255,6 +255,42 @@ def diagram_computer_use(im, cont):
     ctext(d, ((cx0 + cx1) / 2 + 20, cby), 'Payment/Delete se pehle CONFIRM maangta hai', F(23, 'SemiBold'), NAVY)
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Apni virtual screen mein kaam karta hai', F(30, 'SemiBold'), BLUE)
 
+def diagram_doubt_clear(im, cont):
+    """Stuck-video icon (pause + '?') vs. raised-hand icon -> checkmark, labeled
+    'RECORDED = ATKA' / 'LIVE = TURANT SOLVE'. For the workshop-ad doubt-clearing angle."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2
+    cw, ch = 300, 280
+    gap = 40
+    lx = (cx0 + cx1) / 2 - gap / 2 - cw
+    rx = (cx0 + cx1) / 2 + gap / 2
+
+    GREY = (205, 205, 212)
+    rrect(d, [lx, midY - ch / 2, lx + cw, midY + ch / 2], 22, fill=(238, 238, 242), outline=GREY, width=4)
+    d.ellipse([lx + cw / 2 - 55, midY - ch / 2 + 35, lx + cw / 2 + 55, midY - ch / 2 + 145], fill=GREY)
+    d.rectangle([lx + cw / 2 - 22, midY - ch / 2 + 62, lx + cw / 2 - 6, midY - ch / 2 + 118], fill=WHITE)
+    d.rectangle([lx + cw / 2 + 6, midY - ch / 2 + 62, lx + cw / 2 + 22, midY - ch / 2 + 118], fill=WHITE)
+    ctext(d, (lx + cw / 2 + 60, midY - ch / 2 + 55), '?', F(48, 'Black'), RED)
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 70), 'RECORDED', F(24, 'Bold'), (120, 120, 130))
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 32), 'ATKA = ATKA', F(26, 'ExtraBold'), (120, 120, 130))
+
+    rrect(d, [rx, midY - ch / 2, rx + cw, midY + ch / 2], 22, fill=(255, 247, 224), outline=GOLD, width=5)
+    d.ellipse([rx + cw / 2 - 55, midY - ch / 2 + 35, rx + cw / 2 + 55, midY - ch / 2 + 145], fill=GOLD)
+    d.polygon([(rx + cw / 2 - 10, midY - ch / 2 + 115), (rx + cw / 2 - 10, midY - ch / 2 + 55),
+               (rx + cw / 2 + 10, midY - ch / 2 + 40), (rx + cw / 2 + 28, midY - ch / 2 + 60)], fill=WHITE)
+    d.ellipse([rx + cw / 2 + 22, midY - ch / 2 + 95, rx + cw / 2 + 62, midY - ch / 2 + 135], fill=GREEN, outline=WHITE, width=4)
+    d.line([(rx + cw / 2 + 32, midY - ch / 2 + 116), (rx + cw / 2 + 40, midY - ch / 2 + 124)], fill=WHITE, width=5)
+    d.line([(rx + cw / 2 + 40, midY - ch / 2 + 124), (rx + cw / 2 + 54, midY - ch / 2 + 104)], fill=WHITE, width=5)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 70), 'LIVE', F(26, 'ExtraBold'), NAVY)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 32), 'TURANT SOLVE', F(24, 'ExtraBold'), RED)
+
+    ax0 = lx + cw + 6
+    ax1 = rx - 6
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'HAATH UTHAO', F(26, 'Bold'), GREEN)
+
 def diagram_live_handoff(im, cont):
     """Phone call icon -> hang up -> background gear/clock -> notification bell.
     Shows: start a Gemini Live call, hang up, it keeps working, pings you when done."""
