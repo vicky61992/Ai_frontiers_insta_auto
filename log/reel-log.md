@@ -38,6 +38,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-20 | VALUE | Gemini Computer Use — Google made its AI-controls-your-computer feature free in India (Dec 15, 2026, Mac only for now: Apple Silicon + macOS Sequoia 15+), confirmed via Google's own rollout + MacRumors/Digital Trends/Unite.ai/ppc.land — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged reel existed since 17 Dec, so this is the first VALUE reel to correct the 16-17 Dec back-to-back-workshop-ad drift. | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks) | https://www.instagram.com/reel/DhKEp7WBjWX/ |
 | 2026-12-21 | VALUE | Gemini Live's new free upgrade — Google made Gemini Live agentic (announced 14 Dec 2026 on blog.google): start a task by voice on a live call, hang up, and it keeps working in the background, pinging you when done; free in 70+ languages, confirmed available in India via multiple independent sources (not excluded, unlike the separate Gemini Agent tab which explicitly excludes India for now) — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check confirmed the 20 Dec reel is still the latest post (no new gap right after it), but this same check surfaced TWO previously-unknown unlogged reels from 9 Dec and 11 Dec (reconstructed above) — see note below. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed) | https://www.instagram.com/reel/DhMkxddBMIK/ |
 | 2026-12-22 | WORKSHOP AD | "Tutorials dekh dekh ke atke ho?" — live doubt-clearing hook (new angle, distinct from all 9 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO, job-fear, price-trust, no-code reassurance): a student stuck re-watching tutorials still can't get past an error, teacher points out recorded video's core flaw (no one to ask when you're stuck), reveals the live class's hands-raised-turant-solve format, then the price-compare payoff (same skills, ₹15-20k recorded vs ₹199 live). Ranked #1 of 5 candidate hook angles (see ranking below). Batch **26-27 Dec** (Batch B, 4th Saturday — confirmed next-upcoming: Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed — 2 of 7 scene transcriptions hit transient gemini-3.5-flash 503s during QA and were simply re-transcribed, not regenerated, since the underlying clips were already fine) | https://www.instagram.com/reel/DhPJkS3tvBj/ |
+| 2026-12-24 | VALUE | Meta's Muse AI agent, free on WhatsApp in India (launched 15-16 Dec 2026, 8-9 days old at post time) — order food, book travel, shop online and manage email via a plain WhatsApp message, works with ~20 local partners (Zomato, Swiggy, MakeMyTrip among them), free tier covers most everyday use with paid Power/Maximum tiers only for heavier usage — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged-reel gap since 22 Dec, so this VALUE pick is on-ratio. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — 3 of 7 STT QA checks hit the documented `gemini-3.5-flash` 503 pattern and cleared immediately on the `gemini-3.5-flash-lite` fallback) | https://www.instagram.com/reel/DhUSuA3B1Hd/ |
 
 ### 2026-12-21 note: TWO MORE unlogged reels found on Instagram (9 Dec "Cora" VALUE, 11 Dec "no-code doubt" WORKSHOP AD)
 This run's pre-check (`vidiq_instagram_my_post_analytics`, run at the very start per the 17 Dec note's
@@ -461,9 +462,86 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **VALUE** (22 Dec completed the WORKSHOP AD reel due after the 20-21 Dec pair of
-VALUE reels; see the 21 Dec note above on how drifted the real ratio has been once the 9/11 Dec
-unlogged reels are counted in).
+Next type due: **WORKSHOP AD** (24 Dec completed the VALUE reel due after 22 Dec's workshop ad,
+restoring the on-paper 2:1 rhythm one more step; see the 21 Dec note above on how drifted the real
+ratio has been once the 9/11 Dec unlogged reels are counted in).
+
+### 2026-12-24 topic ranking (why Meta's Muse on WhatsApp won)
+Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec 2026,
+Google/Gemini free-tier changes in India, lesser-known free dev tools/tricks, free AI resume/
+interview tools for India. Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the
+22 Dec workshop-ad reel is still the latest post — no unlogged gap — so VALUE was the correct type
+to build per the running ratio. Ranked candidates:
+1. **Meta's Muse AI agent, free on WhatsApp in India** — CHOSEN. Meta launched Muse in India on
+   15-16 Dec 2026 (8-9 days old at post time), confirmed via many independent outlets (TechCrunch,
+   Reuters-sourced coverage, Deccan Chronicle, Inc42, Analytics India Mag, YourStory, Unite.ai,
+   CXOToday) plus Meta's own quote ("it's free for most of what people need, with subscription
+   plans for people who want to do more"). It runs inside WhatsApp itself (iOS first, Android
+   "expected later"), 18+, and can order food, book travel, shop online and manage email via a
+   plain-language message, working with ~20 local partners including Zomato, Swiggy and MakeMyTrip,
+   with UPI supported for payments. Chosen for enormous relevance (WhatsApp has 500M+ users in
+   India — nobody needs to install a new app), strong multi-source verification, a very recent and
+   genuinely novel launch, and excellent visual/demo potential (a chat message literally becoming a
+   completed task). **Caveat stated honestly in the reel itself** (its own scene, scene 6, not
+   buried): iOS + WhatsApp only for now, Android support "jaldi aa raha hai" — framed honestly
+   rather than oversold as available to every phone today.
+2. Claude Sheets free on all plans (Anthropic, generally available 17 Dec 2026) — rejected: sources
+   directly conflict on whether the Free plan actually gets it (one pre-17-Dec beta article says
+   paid-only, several post-17-Dec articles say all plans including Free, Anthropic's own pricing
+   page didn't show Sheets details in these results) — fails the "verify the claim is still true"
+   bar until a primary source confirms the Free-tier rollout.
+3. DeepWiki (deepwiki.com, turn any public GitHub repo into a browsable/askable wiki) — rejected:
+   too dev-niche for this account's general student/professional audience, consistent with past
+   rejections of similar dev-tool topics (GitHub Copilot Free, Hermes Agent, Jules).
+4. Qwen Chat (free multi-model chat/search/image/video assistant) — rejected: generic "yet another
+   free AI chatbot" angle, already an overdone category for this account (similar to past
+   ChatGPT/Gemini free-tier posts), with no single standout feature to hook on.
+5. Apna.co's AI Interview Prep Lounge (Mumbai) — rejected on the same grounds as the 20 Dec
+   rejection of Apna's AI Job Prep: the underlying tool is well-established (18+ months old),
+   just with a new physical-lounge PR angle, not a fresh free-tool claim.
+Also checked and rejected: Meta's own Gemini-agent-style competitor features already covered via
+past Gemini Live/Agent research; Microsoft 365 Personal + Copilot free for Indian students
+(rejected again — conflicting/undated sources, too close in spirit to the already-posted 11 Nov
+Google AI Plus reel); no verifiable December-2026 free AI resume/interview tool launch in India
+turned up beyond Apna's already-rejected offerings.
+
+### 2026-12-24 build notes (Meta Muse WhatsApp reel)
+- Cast: student=Kore, teacher=Puck — both accepted on first try, no voice-name rejection/fallback
+  needed (a pairing not used in the two most recent runs, which both used Puck/Charon).
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries,
+  zero fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 44.31s.
+- STT QA: `gemini-3.5-flash` hit the same 503 "high demand" pattern seen in several recent runs on
+  scenes 1, 6 and 7; `gemini-3.5-flash-lite` cleared all three immediately. All 7 transcripts
+  matched the script in meaning — the only differences were the STT's usual cosmetic digit/number
+  normalization ("दस" → "10", "छब्बीस aur सत्ताईस" → "26 aur 27", "एक सौ निन्यानवे रुपये" → "₹199").
+  Zero regens needed.
+- Render: reused `renderer/explainer-duo/duo.py` for characters/whiteboard/tabs, added two new
+  diagram helpers — `diagram_whatsapp_muse` (chat bubble "order biryani" → MUSE AI badge → green
+  DONE checkmark, for the "how it works" scene) and `diagram_platform_badges` (iOS + WhatsApp
+  badges shown active/available, Android badge greyed with "JALDI", for the honest-caveat scene) —
+  committed to `main` separately from the reel itself. Contact-sheet QA (mid+end frame per scene,
+  14 frames) passed clean on the first render — no overlaps, no cutoffs, captions stayed clear of
+  character heads and the whiteboard, speech bubbles never collided with the caption pill.
+- Final mp4: `reels/2026-12-24-whatsapp-muse-duo.mp4`, commit `228794b` (renderer extension
+  committed separately as `b1b7aea`), pushed to `main` **before** the Instagram publish call (per
+  the 21 Dec note's suggestion, to protect against the repeated "published but never logged"
+  failure mode seen on 9/11/14/16 Dec). 1080x1920, 30fps, 44.31s, AAC audio present
+  (mean -22.0dB/max -7.1dB, no clipping). Rendered-video duration checked against the joined
+  `final_audio.wav` duration (both 44.31s exactly, built from the same duration end-to-end) before
+  publishing — no `-shortest` truncation risk.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (confirmed again
+  this run: `vidiq_instagram_publish_reel`/`vidiq_video_timeline` as named in the prompt are not
+  the right tools for a direct Instagram publish in this session's vidIQ toolset — the draft+publish
+  pair is the actual equivalent, consistent with the 22 Dec run).
+- vidIQ balance was 105/150 credits at publish time — affordable; previous-reel check ran at the
+  start of this run per the established convention (see analytics note below).
+
+Previous-Reel performance check (24 Dec run, via `vidiq_instagram_my_post_analytics`, run at the
+start of this run): 22 Dec "live doubt-clearing" workshop-ad reel (DhPJkS3tvBj) — 125 views, 1 like,
+1 save, 48s duration, 19.8% avg watched, 65.8% skip rate — notably better average-watched % than
+most recent reels, though views are modest; 20 Dec "Gemini Computer Use" reel (DhKEp7WBjWX) kept
+climbing to 379 views, 5 likes, 3 shares, 5 saves — still the best-performing reel of the last two
+weeks.
 
 ### 2026-12-22 build notes (live doubt-clearing workshop-ad reel)
 Candidate hook-angle ranking (this run's "deep research" — for a recurring workshop ad, the
