@@ -389,3 +389,74 @@ def diagram_workshop_cta(im, cont, date_str, price_str):
     ctext(d, (px, py - 16), price_str, F(40, 'Black'), WHITE)
     ctext(d, (px, py + 26), 'reg ₹599', F(20, 'Bold'), (255, 220, 220))
     ctext(d, ((cx0 + cx1) / 2, cy1 - 30), 'LINK IN BIO — abhi register karo', F(28, 'ExtraBold'), GREEN)
+
+def diagram_whatsapp_muse(im, cont):
+    """WhatsApp chat bubble (order request) -> MUSE AI badge -> green DONE checkmark badge."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    WA_GREEN = (37, 160, 88)
+    pw, ph = 230, 300
+    px0 = cx0 + 20
+    py0 = midY - ph / 2
+    rrect(d, [px0, py0, px0 + pw, py0 + ph], 28, fill=WHITE, outline=NAVY, width=5)
+    rrect(d, [px0 + 10, py0 + 10, px0 + pw - 10, py0 + 56], 14, fill=WA_GREEN)
+    ctext(d, (px0 + pw / 2, py0 + 33), 'WhatsApp', F(20, 'Bold'), WHITE)
+    bx0, by0 = px0 + 18, py0 + 76
+    bw, bh = pw - 36, 90
+    rrect(d, [bx0, by0, bx0 + bw, by0 + bh], 16, fill=(220, 248, 220), outline=WA_GREEN, width=3)
+    ctext(d, (bx0 + bw / 2, by0 + bh / 2 - 14), 'Mujhe biryani', F(20, 'Bold'), NAVY)
+    ctext(d, (bx0 + bw / 2, by0 + bh / 2 + 18), 'order karo', F(20, 'Bold'), NAVY)
+    ctext(d, (px0 + pw / 2, py0 + ph - 28), 'TUM TYPE KARO', F(18, 'Bold'), (120, 120, 130))
+
+    musecx = (cx0 + cx1) / 2
+    a1x0, a1x1 = px0 + pw + 15, musecx - 60
+    d.line([(a1x0, midY - 30), (a1x1 - 14, midY - 30)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 42), (a1x1 - 14, midY - 18), (a1x1, midY - 30)], fill=NAVY)
+
+    d.ellipse([musecx - 55, midY - 85, musecx + 55, midY + 25], fill=BLUE, outline=WHITE, width=5)
+    ctext(d, (musecx, midY - 30), 'MUSE', F(22, 'Black'), WHITE)
+    ctext(d, (musecx, midY + 55), 'KHUD KARTA HAI', F(18, 'Bold'), NAVY)
+
+    donecx = cx1 - 95
+    a2x0, a2x1 = musecx + 60, donecx - 60
+    d.line([(a2x0, midY - 30), (a2x1 - 14, midY - 30)], fill=NAVY, width=6)
+    d.polygon([(a2x1 - 14, midY - 42), (a2x1 - 14, midY - 18), (a2x1, midY - 30)], fill=NAVY)
+
+    d.ellipse([donecx - 55, midY - 85, donecx + 55, midY + 25], fill=GREEN, outline=WHITE, width=5)
+    d.line([(donecx - 22, midY - 28), (donecx - 6, midY - 10)], fill=WHITE, width=7)
+    d.line([(donecx - 6, midY - 10), (donecx + 26, midY - 48)], fill=WHITE, width=7)
+    ctext(d, (donecx, midY + 55), 'ORDER DONE', F(18, 'Bold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Bas ek message, baaki Muse sambhalta hai', F(28, 'SemiBold'), GREEN)
+
+def diagram_platform_badges(im, cont):
+    """iOS + WhatsApp badges (active/available) vs a greyed-out Android badge ('jaldi aa raha hai')."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bw, bh = 220, 220
+    gap = 40
+    total = bw * 3 + gap * 2
+    lx0 = (cx0 + cx1) / 2 - total / 2
+
+    def badge(x, lines, active):
+        col = (255, 247, 224) if active else (238, 238, 242)
+        outc = GOLD if active else (205, 205, 212)
+        rrect(d, [x, midY - bh / 2, x + bw, midY + bh / 2], 20, fill=col, outline=outc, width=5)
+        cc = GREEN if active else (180, 180, 188)
+        d.ellipse([x + bw / 2 - 45, midY - bh / 2 + 25, x + bw / 2 + 45, midY - bh / 2 + 115], fill=cc)
+        if active:
+            d.line([(x + bw / 2 - 18, midY - bh / 2 + 71), (x + bw / 2 - 4, midY - bh / 2 + 87)], fill=WHITE, width=6)
+            d.line([(x + bw / 2 - 4, midY - bh / 2 + 87), (x + bw / 2 + 22, midY - bh / 2 + 51)], fill=WHITE, width=6)
+        else:
+            ctext(d, (x + bw / 2, midY - bh / 2 + 72), '...', F(34, 'Black'), WHITE)
+        ty = midY + bh / 2 - 34 - (14 if len(lines) > 1 else 0)
+        for ln in lines:
+            ctext(d, (x + bw / 2, ty), ln, F(21, 'Bold'), NAVY if active else (130, 130, 138))
+            ty += 26
+
+    badge(lx0, ['iOS'], True)
+    badge(lx0 + bw + gap, ['WHATSAPP'], True)
+    badge(lx0 + 2 * (bw + gap), ['ANDROID', 'JALDI'], False)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Abhi dono free, Android jald aa raha hai', F(28, 'SemiBold'), BLUE)
