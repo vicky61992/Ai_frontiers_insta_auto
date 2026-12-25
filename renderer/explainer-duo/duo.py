@@ -430,6 +430,78 @@ def diagram_whatsapp_muse(im, cont):
 
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Bas ek message, baaki Muse sambhalta hai', F(28, 'SemiBold'), GREEN)
 
+def diagram_tools_countdown(im, cont):
+    """Clock badge '3 GHANTE' -> arrow -> grid of 10 small tool-icon squares -> green checkmark 'SEEKHOGE' badge."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+
+    # 1. clock badge
+    ccx = cx0 + 95
+    d.ellipse([ccx - 70, midY - 70, ccx + 70, midY + 70], fill=(255, 247, 224), outline=GOLD, width=6)
+    d.line([(ccx, midY), (ccx, midY - 42)], fill=NAVY, width=7)
+    d.line([(ccx, midY), (ccx + 28, midY + 16)], fill=NAVY, width=7)
+    ctext(d, (ccx, midY + 100), '3 GHANTE', F(24, 'ExtraBold'), NAVY)
+
+    # arrow 1
+    a1x0, a1x1 = ccx + 80, cx0 + 240
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    # 2. grid of 10 tool-icon squares
+    gx0 = cx0 + 260
+    sq, gap = 44, 14
+    cols = 5
+    cols_colors = [GOLD, BLUE, GREEN, RED, (150, 110, 210)]
+    for i in range(10):
+        r, c = divmod(i, cols)
+        x = gx0 + c * (sq + gap)
+        y = midY - 70 + r * (sq + gap)
+        rrect(d, [x, y, x + sq, y + sq], 10, fill=cols_colors[c], outline=NAVY, width=3)
+    ctext(d, (gx0 + (cols * (sq + gap) - gap) / 2, midY + 100), '10+ AI TOOLS', F(22, 'ExtraBold'), NAVY)
+
+    # arrow 2
+    a2x0 = gx0 + cols * (sq + gap) + 10
+    a2x1 = cx1 - 100
+    d.line([(a2x0, midY), (a2x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a2x1 - 14, midY - 12), (a2x1 - 14, midY + 12), (a2x1, midY)], fill=NAVY)
+
+    # 3. checkmark badge
+    dcx = cx1 - 55
+    d.ellipse([dcx - 55, midY - 55, dcx + 55, midY + 55], fill=GREEN, outline=WHITE, width=5)
+    d.line([(dcx - 24, midY - 2), (dcx - 4, midY + 20)], fill=WHITE, width=8)
+    d.line([(dcx - 4, midY + 20), (dcx + 28, midY - 24)], fill=WHITE, width=8)
+    ctext(d, (dcx, midY + 100), 'SEEKHOGE', F(20, 'ExtraBold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Koi prep nahi chahiye, sab live sikhaya jaayega', F(28, 'SemiBold'), BLUE)
+
+def diagram_batch_timeline(im, cont):
+    """Two pills on a timeline: '26-27 DEC' (gold, highlighted, '2026 ka AAKHRI') vs 'JANUARY' (grey, 'agla saal')."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    pw, ph = 300, 220
+    gap = 60
+    lx = (cx0 + cx1) / 2 - gap / 2 - pw
+    rx = (cx0 + cx1) / 2 + gap / 2
+
+    rrect(d, [lx, midY - ph / 2, lx + pw, midY + ph / 2], 24, fill=(255, 247, 224), outline=GOLD, width=6)
+    ctext(d, (lx + pw / 2, midY - 50), '26-27', F(44, 'Black'), NAVY)
+    ctext(d, (lx + pw / 2, midY + 6), 'DECEMBER', F(26, 'ExtraBold'), NAVY)
+    ctext(d, (lx + pw / 2, midY + 60), '2026 KA AAKHRI', F(22, 'Bold'), RED)
+
+    GREY = (205, 205, 212)
+    rrect(d, [rx, midY - ph / 2, rx + pw, midY + ph / 2], 24, fill=(238, 238, 242), outline=GREY, width=5)
+    ctext(d, (rx + pw / 2, midY - 50), 'JANUARY', F(38, 'Black'), (130, 130, 138))
+    ctext(d, (rx + pw / 2, midY + 6), '2027', F(30, 'ExtraBold'), (130, 130, 138))
+    ctext(d, (rx + pw / 2, midY + 60), 'AGLA SAAL', F(22, 'Bold'), (130, 130, 138))
+
+    ax0, ax1 = lx + pw + 8, rx - 8
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Ab miss mat karo!', F(30, 'ExtraBold'), RED)
+
 def diagram_platform_badges(im, cont):
     """iOS + WhatsApp badges (active/available) vs a greyed-out Android badge ('jaldi aa raha hai')."""
     d = ImageDraw.Draw(im, 'RGBA')
