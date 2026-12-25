@@ -39,6 +39,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-21 | VALUE | Gemini Live's new free upgrade — Google made Gemini Live agentic (announced 14 Dec 2026 on blog.google): start a task by voice on a live call, hang up, and it keeps working in the background, pinging you when done; free in 70+ languages, confirmed available in India via multiple independent sources (not excluded, unlike the separate Gemini Agent tab which explicitly excludes India for now) — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check confirmed the 20 Dec reel is still the latest post (no new gap right after it), but this same check surfaced TWO previously-unknown unlogged reels from 9 Dec and 11 Dec (reconstructed above) — see note below. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed) | https://www.instagram.com/reel/DhMkxddBMIK/ |
 | 2026-12-22 | WORKSHOP AD | "Tutorials dekh dekh ke atke ho?" — live doubt-clearing hook (new angle, distinct from all 9 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO, job-fear, price-trust, no-code reassurance): a student stuck re-watching tutorials still can't get past an error, teacher points out recorded video's core flaw (no one to ask when you're stuck), reveals the live class's hands-raised-turant-solve format, then the price-compare payoff (same skills, ₹15-20k recorded vs ₹199 live). Ranked #1 of 5 candidate hook angles (see ranking below). Batch **26-27 Dec** (Batch B, 4th Saturday — confirmed next-upcoming: Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed — 2 of 7 scene transcriptions hit transient gemini-3.5-flash 503s during QA and were simply re-transcribed, not regenerated, since the underlying clips were already fine) | https://www.instagram.com/reel/DhPJkS3tvBj/ |
 | 2026-12-24 | VALUE | Meta's Muse AI agent, free on WhatsApp in India (launched 15-16 Dec 2026, 8-9 days old at post time) — order food, book travel, shop online and manage email via a plain WhatsApp message, works with ~20 local partners (Zomato, Swiggy, MakeMyTrip among them), free tier covers most everyday use with paid Power/Maximum tiers only for heavier usage — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged-reel gap since 22 Dec, so this VALUE pick is on-ratio. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — 3 of 7 STT QA checks hit the documented `gemini-3.5-flash` 503 pattern and cleared immediately on the `gemini-3.5-flash-lite` fallback) | https://www.instagram.com/reel/DhUSuA3B1Hd/ |
+| 2026-12-26 | WORKSHOP AD | "2026 ka aakhri batch" — scarcity hook: this is literally the calendar year's last Zero-Code AI Workshop batch, next one isn't until January 2027 (new angle, distinct from all 10 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution, job-fear, price-trust, no-code reassurance, live doubt-clearing). Batch 26-27 Dec (Batch B, confirmed via date-rule computation: Dec 1 2026 = Tuesday, so the 4th Saturday = 26 Dec), 6-9 PM IST, ₹199 (reg ₹599). **Batch-date judgment call:** this run fired the morning of 25 Dec, only ~1-2 days before the 26-27 Dec batch starts — shorter lead time than ideal, but not the "hours before start" case the 12 Dec precedent skipped ahead for. Rather than jump to January (losing the "this run's turn" workshop ad entirely), used the short lead time itself as the hook's core honest claim (it genuinely is the last batch of 2026) rather than inventing fake urgency — flagging here per the date rule's "note the reasoning" instruction. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — see build notes below) | https://www.instagram.com/reel/DhW3vN6ggMW/ |
 
 ### 2026-12-21 note: TWO MORE unlogged reels found on Instagram (9 Dec "Cora" VALUE, 11 Dec "no-code doubt" WORKSHOP AD)
 This run's pre-check (`vidiq_instagram_my_post_analytics`, run at the very start per the 17 Dec note's
@@ -462,9 +463,70 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **WORKSHOP AD** (24 Dec completed the VALUE reel due after 22 Dec's workshop ad,
-restoring the on-paper 2:1 rhythm one more step; see the 21 Dec note above on how drifted the real
-ratio has been once the 9/11 Dec unlogged reels are counted in).
+Next type due: **VALUE** (26 Dec completed the WORKSHOP AD due after 24 Dec's VALUE reel, restoring
+the on-paper 2:1 rhythm one more step; see the 21 Dec note above on how drifted the real ratio has
+been once the 9/11 Dec unlogged reels are counted in — ideally two VALUE reels next to fully reset it).
+
+### 2026-12-26 build notes ("2026 ka aakhri batch" workshop-ad reel)
+Pre-build check (`vidiq_instagram_my_post_analytics`, run at the very start of this run): latest post
+was still 24 Dec's "WhatsApp Muse" reel (DhUSuA3B1Hd, 136 views, 3 likes, 1 comment, 44s, 12.66% avg
+watched, 61.4% skip rate) — no unlogged gap, confirming WORKSHOP AD was the correct type to build.
+20 Dec "Gemini Computer Use" (DhKEp7WBjWX) kept climbing to 381 views, 5 likes, 3 shares, 5 saves —
+still clearly the best-performing reel of the last two weeks.
+
+Hook-angle research (for a recurring workshop ad, "deep research" means finding a genuinely new,
+non-repeat angle, consistent with the 22 Dec convention): this run's date-rule computation (Dec 1
+2026 = Tuesday, so Saturdays fall on 5/12/19/26 Dec) confirmed 26-27 Dec as Batch B, the 4th
+Saturday-Sunday — and noticing that is *also* the final batch of the 2026 calendar year immediately
+suggested the angle: "2026 ka sabse aakhri batch, kal se shuru" (this year's last batch, starting
+tomorrow). Chosen over inventing generic urgency because it's a true, verifiable fact about the
+schedule itself (the real next batch genuinely is in January), distinct from the 12 Dec year-end-FOMO
+angle (that one was about personal New Year skill-resolutions, not about this specific batch being
+literally the calendar's last one) and from all 9 other prior hooks.
+
+Cast: student=Kore, teacher=Charon — both accepted on first try, no voice-name rejection/fallback
+needed.
+
+TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries, zero
+fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 46.61s.
+
+STT QA (`gemini-3.5-flash`, explicit anti-digit-bias prompt): two discrepancies surfaced and were both
+resolved as STT artifacts, not real TTS errors, without any regen:
+1. Scene 1's first transcription (`gemini-3.5-flash-lite`, after the primary model hit a 503) read
+   "Ruko ruko" (word doubled) — re-checked on the primary model after a ~45s backoff, which
+   transcribed the line exactly once, confirming the doubling was a flash-lite hallucination.
+2. Scene 7's first transcription said "2024" instead of "2026" (same STT year-bias pattern first
+   documented 12 Dec) — a second pass on the primary model after backoff correctly read "2026".
+3. Scene 5 was transcribed as "...ye badge bhi miss..." twice in a row, but both times on the
+   `gemini-3.5-flash-lite` fallback (primary model was 503 both times); once the primary model
+   finally responded, it correctly transcribed "batch", confirming "badge" was a lite-model-specific
+   substitution, not a genuine TTS mispronunciation.
+**Lesson for future runs:** when `gemini-3.5-flash-lite` is doing double duty as the STT fallback
+during a primary-model outage, don't trust its transcript alone on a meaning-level discrepancy —
+retry the primary model (even after a longer backoff) before spending a TTS regen; this run's three
+suspected issues all cleared on the primary model with the audio unchanged.
+
+Render: reused `renderer/explainer-duo/duo.py`'s whiteboard/characters/`diagram_workshop_cta`
+unchanged, added two new diagram helpers — `diagram_tools_countdown` (clock "3 GHANTE" → 10-icon tool
+grid → green checkmark "SEEKHOGE") and `diagram_batch_timeline` (gold "26-27 DEC / 2026 KA AAKHRI"
+pill vs grey "JANUARY 2027 / AGLA SAAL" pill) — committed separately from the reel itself. Contact-
+sheet QA (mid+end frame per scene, 14 frames) passed clean on the first render — no overlaps, no
+cutoffs, captions stayed clear of character heads and the whiteboard, tab highlighting correct for
+all 7 scenes (tab map 0,1,2,2,3,3,4 across 5 tabs).
+
+Final mp4: `reels/2026-12-26-workshop-aakhri-batch-duo.mp4`, commit `d5563c0` (renderer extension
+committed separately as `c1cd0e9`), pushed to both `main` and this session's dev branch **before**
+the Instagram publish call (per the 21/24 Dec convention, to protect against the repeated
+"published but never logged" failure mode seen on 9/11/14/16 Dec). 1080x1920, 30fps, video and audio
+both exactly 46.6s/46.61s (frames generated directly from the joined audio's own duration end-to-end,
+no `-shortest` truncation risk), AAC audio present (mean -22.1dB/max -6.8dB, no clipping). Music:
+simple synthesized I-V-vi-IV chord loop with a light pluck pulse, ducked to 0.35 volume under the
+voice track via `ffmpeg amix`.
+
+Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the established
+equivalent for this session's vidIQ toolset, consistent with 20/22/24 Dec). vidIQ balance was
+105/150 credits at the start of this run (100/150 after the one 5-credit analytics call) —
+affordable throughout.
 
 ### 2026-12-24 topic ranking (why Meta's Muse on WhatsApp won)
 Deep research (extended WebSearch) across several angles: new free AI tool launches in Dec 2026,
