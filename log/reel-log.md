@@ -40,6 +40,86 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-22 | WORKSHOP AD | "Tutorials dekh dekh ke atke ho?" — live doubt-clearing hook (new angle, distinct from all 9 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO, job-fear, price-trust, no-code reassurance): a student stuck re-watching tutorials still can't get past an error, teacher points out recorded video's core flaw (no one to ask when you're stuck), reveals the live class's hands-raised-turant-solve format, then the price-compare payoff (same skills, ₹15-20k recorded vs ₹199 live). Ranked #1 of 5 candidate hook angles (see ranking below). Batch **26-27 Dec** (Batch B, 4th Saturday — confirmed next-upcoming: Batch A, 12-13 Dec, already passed), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero fallbacks needed, zero STT regens needed — 2 of 7 scene transcriptions hit transient gemini-3.5-flash 503s during QA and were simply re-transcribed, not regenerated, since the underlying clips were already fine) | https://www.instagram.com/reel/DhPJkS3tvBj/ |
 | 2026-12-24 | VALUE | Meta's Muse AI agent, free on WhatsApp in India (launched 15-16 Dec 2026, 8-9 days old at post time) — order food, book travel, shop online and manage email via a plain WhatsApp message, works with ~20 local partners (Zomato, Swiggy, MakeMyTrip among them), free tier covers most everyday use with paid Power/Maximum tiers only for heavier usage — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged-reel gap since 22 Dec, so this VALUE pick is on-ratio. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — 3 of 7 STT QA checks hit the documented `gemini-3.5-flash` 503 pattern and cleared immediately on the `gemini-3.5-flash-lite` fallback) | https://www.instagram.com/reel/DhUSuA3B1Hd/ |
 | 2026-12-26 | WORKSHOP AD | "2026 ka aakhri batch" — scarcity hook: this is literally the calendar year's last Zero-Code AI Workshop batch, next one isn't until January 2027 (new angle, distinct from all 10 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution, job-fear, price-trust, no-code reassurance, live doubt-clearing). Batch 26-27 Dec (Batch B, confirmed via date-rule computation: Dec 1 2026 = Tuesday, so the 4th Saturday = 26 Dec), 6-9 PM IST, ₹199 (reg ₹599). **Batch-date judgment call:** this run fired the morning of 25 Dec, only ~1-2 days before the 26-27 Dec batch starts — shorter lead time than ideal, but not the "hours before start" case the 12 Dec precedent skipped ahead for. Rather than jump to January (losing the "this run's turn" workshop ad entirely), used the short lead time itself as the hook's core honest claim (it genuinely is the last batch of 2026) rather than inventing fake urgency — flagging here per the date rule's "note the reasoning" instruction. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — see build notes below) | https://www.instagram.com/reel/DhW3vN6ggMW/ |
+| 2026-12-26 | VALUE | Airtel + Adobe Express Premium free (₹4,000 value, 1 year) — Airtel Thanks app users can claim a free 12-month Adobe Express Premium subscription (no credit card needed), confirmed via Adobe's own Premium-with-Airtel FAQ (helpx.adobe.com/in/express) plus Airtel's own blog post and corroborated by Business Today, Beebom, Digit.in, Smartprix and Analytics Vidhya — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 25-logged 26 Dec workshop-ad reel is still the latest post, so VALUE was correct per the running ratio (last 3: WORKSHOP(22) → VALUE(24) → WORKSHOP(26, prior run) → VALUE(26, this run)). | Posted (fully automated, no approval step, student=Puck/teacher=Kore — new voice pairing, both accepted first try, zero fallbacks) | https://www.instagram.com/reel/DhZca5IB3yV/ |
+
+### 2026-12-26 topic ranking (why Airtel + Adobe Express Premium won) — second run of the day
+Deep research (several extended WebSearch calls) across angles: new free AI tool launches in Dec
+2026, Google/Gemini free-tier changes, lesser-known free dev tools/tricks, ChatGPT/OpenAI free-tier
+changes, Google Photos AI features, GitHub Copilot student changes, NotebookLM updates. Pre-build
+check of `vidiq_instagram_my_post_analytics` confirmed the prior run's "2026 ka aakhri batch"
+workshop-ad reel (posted real-time on 25 Dec, logged under the 2026-12-26 date) is still the latest
+post, so VALUE was the correct type per the running ratio. Ranked candidates:
+1. **Airtel + Adobe Express Premium free, ₹4,000 value, 1 year** — CHOSEN. Airtel partnered with
+   Adobe (announced 29 Jan 2026) so Airtel Thanks app users can claim a complimentary 12-month
+   Adobe Express Premium subscription, no credit card required, claimable till 28 Jan 2027 per
+   Adobe's own helpx FAQ page, corroborated by Airtel's own blog and multiple Indian outlets
+   (Business Today, Beebom, Digit.in, Smartprix, Analytics Vidhya, Croma). Not previously covered on
+   this account (checked the full log — no "Airtel"/"Adobe Express" mention anywhere). Chosen for
+   massive relevance (360M+ Airtel subscribers in India, most don't know their SIM already unlocks
+   a paid design tool), strong multi-source verification from a primary vendor FAQ, a genuine
+   deadline for urgency (28 Jan 2027, not invented), and clean visual/demo potential (SIM → claim
+   flow → AI-made poster/resume/reel-thumbnail). Launch itself is ~11 months old, but this is a
+   "practical trick" pick (explicitly allowed by the research-angles rule), not a "new launch" pick,
+   and the deadline framing keeps it timely and honest.
+2. Freebuff / MiMo Code free AI coding agent — rejected: one source's own pricing page contradicts
+   its "unlimited" marketing (30 hrs/day refill, ad-funded), too shaky to state as fact, and too
+   dev-niche for this account's general audience (consistent with past DeepWiki/GitHub Copilot
+   rejections).
+3. Elicit (free AI research assistant, unlimited searches, 4-paper summaries) — rejected: solid
+   product but audience mismatch (grad/PhD researchers vs. this account's student/professional
+   audience), and the specific free-plan claims came only from a secondary blog, not Elicit's own
+   pricing page.
+4. ChatGPT free "audio-only conversations" (Dec 2026 voice update) — rejected: could not pin down a
+   verifiable December-2026 date or confirm India availability; a direct search of OpenAI's own
+   release-notes page turned up no matching entry, conflicting with an earlier vaguer summary —
+   fails the "verify the claim is current" bar.
+5. GitHub Copilot free-for-students plan changes — rejected: most recent confirmed changes are from
+   March–June 2026, nothing new this month; would effectively repeat stale info as new.
+Also checked and rejected: Google Photos "Help me edit" (India rollout was actually Jan 2026, not a
+new launch, and already adjacent to the already-posted 15 Dec Nano Banana 3 photo-editing topic);
+NotebookLM new features (no confirmed Dec-2026 free-tier launch found, premium capabilities cited
+as paid-only); Google Gemini Agent free rollout (excluded from India per the already-documented 21
+Dec research); Gemini Tasks 190-country expansion (same underlying tool as the already-posted 20
+Nov "Gemini Tasks" reel).
+
+### 2026-12-26 build notes (Airtel-Adobe VALUE reel, second run of the day)
+- Cast: student=Puck, teacher=Kore — a pairing not used in any of the last several runs (recent:
+  Kore/Charon, Puck/Kore wasn't used before this), both accepted on first try, no voice-name
+  rejection/fallback needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries,
+  zero fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 50.07s.
+- STT QA: all 7 scenes transcribed cleanly on `gemini-3.5-flash` first try (no 503/429s hit this
+  run), and every transcript matched the script in meaning — only the documented cosmetic
+  digit-normalization showed up ("10" for "दस", "9 और 10" for "नौ और दस", "199" for "एक सौ
+  निन्यानवे"). Zero regens needed.
+- Render: reused `renderer/explainer-duo/duo.py` for characters/whiteboard/tabs/reusable
+  `diagram_workshop_cta`, added four new diagram helpers — `diagram_airtel_reveal` (SIM card badge
+  → arrow → Adobe Express Premium "₹4,000 FREE 1 SAAL" badge), `diagram_airtel_claim_flow` (Airtel
+  Thanks app → Benefits tab → green "1 CLICK CLAIM" checkmark), `diagram_ai_design_outputs` (three
+  badges: POSTER/RESUME/REELS THUMB), and `diagram_free_deadline` (no-credit-card badge → "AIRTEL"
+  comment speech-bubble → "28 JAN" calendar deadline badge) — committed to `main` separately from
+  the reel itself. Contact-sheet QA (mid+95%-mark frame per scene, 14 frames) passed clean on the
+  first pass — no overlaps, captions stayed clear of character heads and the whiteboard.
+- Workshop-batch date used in the mandatory closing CTA: **9-10 January 2027** (Batch A, 2nd
+  Saturday of January — computed live with Python's `datetime`/`calendar`, confirmed Jan 1 2027 =
+  Friday so Jan 9 is the 2nd Saturday). **Judgment call:** today (26 Dec) is itself the first day of
+  the current 26-27 Dec batch (confirmed: Dec 26 2026 = Saturday, the 4th Saturday of December),
+  which already has its own dedicated workshop-ad reel from the prior run today and starts at 6 PM
+  IST today — only hours of notice by the time this VALUE reel's CTA could reach anyone, so rather
+  than promote an already-started/already-advertised batch, used the next batch with reasonable
+  lead time (9-10 Jan 2027) instead, per the date rule's "ask/judge if ambiguous, note the
+  reasoning" guidance.
+- Final mp4: `reels/2026-12-26-airtel-adobe-express-duo.mp4`, commit `597ddac` (renderer extension
+  committed separately as `8cb7de5`), pushed to both `main` and this session's dev branch before
+  the Instagram publish call. 1080x1920, 30fps, 50.03s video vs. 50.02s audio (sub-frame rounding
+  only, no `-shortest` truncation risk), AAC audio present (mean -22.0dB/max -5.2dB, no clipping).
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the draft+publish
+  pair, not `vidiq_instagram_publish_reel`, consistent with the 22/24 Dec lesson).
+- vidIQ balance check and `vidiq_instagram_my_post_analytics` pre-check both ran at no extra paid
+  cost beyond the standard 5-credit analytics call; previous two reels — 25 Dec "aakhri batch"
+  workshop-ad (DhW3vN6ggMW): 145 views, 1 like, 7.97% avg watched, 59.1% skip rate; 24 Dec "Muse
+  WhatsApp" VALUE (DhUSuA3B1Hd): 138 views, 3 likes, 1 comment, 12.48% avg watched, 62% skip rate —
+  both still in the same low-reach/high-skip-rate band as most recent reels, nothing to flag.
 
 ### 2026-12-21 note: TWO MORE unlogged reels found on Instagram (9 Dec "Cora" VALUE, 11 Dec "no-code doubt" WORKSHOP AD)
 This run's pre-check (`vidiq_instagram_my_post_analytics`, run at the very start per the 17 Dec note's
