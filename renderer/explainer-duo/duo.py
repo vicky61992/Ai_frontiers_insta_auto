@@ -502,6 +502,109 @@ def diagram_batch_timeline(im, cont):
 
     ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Ab miss mat karo!', F(30, 'ExtraBold'), RED)
 
+def diagram_airtel_reveal(im, cont):
+    """SIM card icon -> arrow -> Adobe Express Premium badge with ₹4000 FREE label."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    simcx = cx0 + 150
+    rrect(d, [simcx - 90, midY - 110, simcx + 90, midY + 110], 22, fill=RED, outline=NAVY, width=5)
+    d.polygon([(simcx + 20, midY - 110), (simcx + 90, midY - 40), (simcx + 90, midY + 110), (simcx - 90, midY + 110), (simcx - 90, midY - 110)], fill=RED, outline=NAVY)
+    rrect(d, [simcx - 45, midY - 45, simcx + 45, midY + 35], 10, fill=GOLD)
+    ctext(d, (simcx, midY + 100), 'AIRTEL SIM', F(20, 'Bold'), NAVY)
+
+    acx = (cx0 + cx1) / 2 + 10
+    a1x0, a1x1 = simcx + 100, acx - 150
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    bcx = cx1 - 160
+    rrect(d, [bcx - 120, midY - 115, bcx + 120, midY + 115], 24, fill=(255, 247, 224), outline=GOLD, width=6)
+    ctext(d, (bcx, midY - 55), 'ADOBE', F(26, 'Black'), NAVY)
+    ctext(d, (bcx, midY - 18), 'EXPRESS', F(26, 'Black'), NAVY)
+    ctext(d, (bcx, midY + 30), '\u20b94,000', F(34, 'Black'), RED)
+    ctext(d, (bcx, midY + 75), 'FREE 1 SAAL', F(20, 'ExtraBold'), GREEN)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Pehle se tumhare number mein chhupa hai', F(28, 'SemiBold'), BLUE)
+
+def diagram_airtel_claim_flow(im, cont):
+    """Airtel Thanks app icon -> arrow -> BENEFITS tab -> arrow -> green CLAIMED checkmark badge."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    n = 3
+    seg = (cx1 - cx0) / n
+    cx_app = cx0 + seg * 0.5
+    cx_ben = cx0 + seg * 1.5
+    cx_done = cx0 + seg * 2.5
+
+    rrect(d, [cx_app - 60, midY - 70, cx_app + 60, midY + 70], 20, fill=RED, outline=NAVY, width=4)
+    ctext(d, (cx_app, midY), 'AIRTEL', F(18, 'Black'), WHITE)
+    ctext(d, (cx_app, midY + 100), 'THANKS APP', F(20, 'Bold'), NAVY)
+
+    a1x0, a1x1 = cx_app + 65, cx_ben - 65
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    rrect(d, [cx_ben - 65, midY - 60, cx_ben + 65, midY + 60], 18, fill=(234, 240, 248), outline=NAVY, width=4)
+    ctext(d, (cx_ben, midY), 'BENEFITS', F(18, 'Bold'), NAVY)
+    ctext(d, (cx_ben, midY + 100), 'TAB', F(20, 'Bold'), NAVY)
+
+    a2x0, a2x1 = cx_ben + 70, cx_done - 65
+    d.line([(a2x0, midY), (a2x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a2x1 - 14, midY - 12), (a2x1 - 14, midY + 12), (a2x1, midY)], fill=NAVY)
+
+    d.ellipse([cx_done - 55, midY - 55, cx_done + 55, midY + 55], fill=GREEN, outline=WHITE, width=5)
+    d.line([(cx_done - 22, midY - 2), (cx_done - 4, midY + 18)], fill=WHITE, width=7)
+    d.line([(cx_done - 4, midY + 18), (cx_done + 26, midY - 24)], fill=WHITE, width=7)
+    ctext(d, (cx_done, midY + 100), '1 CLICK CLAIM', F(18, 'Bold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Poore saal ke liye, ek hi baar mein', F(28, 'SemiBold'), GREEN)
+
+def diagram_ai_design_outputs(im, cont):
+    """Three badges: POSTER, RESUME, REELS THUMB -- what you can make with the free tool."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bw, bh = 230, 240
+    gap = 36
+    total = bw * 3 + gap * 2
+    lx0 = (cx0 + cx1) / 2 - total / 2
+    cols = [RED, BLUE, GREEN]
+    labels = ['POSTER', 'RESUME', 'REELS THUMB']
+    for i in range(3):
+        x = lx0 + i * (bw + gap)
+        rrect(d, [x, midY - bh / 2, x + bw, midY + bh / 2], 22, fill=(234, 240, 248), outline=NAVY, width=4)
+        d.ellipse([x + bw / 2 - 48, midY - bh / 2 + 28, x + bw / 2 + 48, midY - bh / 2 + 124], fill=cols[i])
+        ctext(d, (x + bw / 2, midY - bh / 2 + 76), 'AI', F(26, 'Black'), WHITE)
+        ctext(d, (x + bw / 2, midY + bh / 2 - 30), labels[i], F(19, 'ExtraBold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Jo bhi banana ho, bas likh ke bolo', F(28, 'SemiBold'), BLUE)
+
+def diagram_free_deadline(im, cont):
+    """No-credit-card badge -> comment bubble 'AIRTEL' -> calendar badge '28 JAN' deadline."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    n = 3
+    seg = (cx1 - cx0) / n
+    cx_card = cx0 + seg * 0.5
+    cx_comment = cx0 + seg * 1.5
+    cx_cal = cx0 + seg * 2.5
+
+    rrect(d, [cx_card - 70, midY - 48, cx_card + 70, midY + 48], 14, fill=(205, 205, 212), outline=NAVY, width=4)
+    d.line([(cx_card - 55, midY - 40), (cx_card + 55, midY + 40)], fill=RED, width=8)
+    d.line([(cx_card - 55, midY + 40), (cx_card + 55, midY - 40)], fill=RED, width=8)
+    ctext(d, (cx_card, midY + 90), 'NO CARD', F(20, 'ExtraBold'), NAVY)
+
+    speech_bubble(im, cx_comment, midY + 20, 'AIRTEL', F(24, 'Black'), w=190, h=85)
+    ctext(d, (cx_comment, midY + 100), 'COMMENT', F(20, 'ExtraBold'), NAVY)
+
+    d.pieslice([cx_cal - 55, midY - 55, cx_cal + 55, midY + 55], 0, 360, fill=(255, 247, 224), outline=GOLD, width=5)
+    ctext(d, (cx_cal, midY - 10), '28', F(32, 'Black'), RED)
+    ctext(d, (cx_cal, midY + 24), 'JAN', F(20, 'ExtraBold'), NAVY)
+    ctext(d, (cx_cal, midY + 100), 'DEADLINE', F(20, 'ExtraBold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Bilkul free, bas date yaad rakho', F(28, 'SemiBold'), GREEN)
+
 def diagram_platform_badges(im, cont):
     """iOS + WhatsApp badges (active/available) vs a greyed-out Android badge ('jaldi aa raha hai')."""
     d = ImageDraw.Draw(im, 'RGBA')
