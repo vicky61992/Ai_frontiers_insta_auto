@@ -41,6 +41,90 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-24 | VALUE | Meta's Muse AI agent, free on WhatsApp in India (launched 15-16 Dec 2026, 8-9 days old at post time) — order food, book travel, shop online and manage email via a plain WhatsApp message, works with ~20 local partners (Zomato, Swiggy, MakeMyTrip among them), free tier covers most everyday use with paid Power/Maximum tiers only for heavier usage — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged-reel gap since 22 Dec, so this VALUE pick is on-ratio. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — 3 of 7 STT QA checks hit the documented `gemini-3.5-flash` 503 pattern and cleared immediately on the `gemini-3.5-flash-lite` fallback) | https://www.instagram.com/reel/DhUSuA3B1Hd/ |
 | 2026-12-26 | WORKSHOP AD | "2026 ka aakhri batch" — scarcity hook: this is literally the calendar year's last Zero-Code AI Workshop batch, next one isn't until January 2027 (new angle, distinct from all 10 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution, job-fear, price-trust, no-code reassurance, live doubt-clearing). Batch 26-27 Dec (Batch B, confirmed via date-rule computation: Dec 1 2026 = Tuesday, so the 4th Saturday = 26 Dec), 6-9 PM IST, ₹199 (reg ₹599). **Batch-date judgment call:** this run fired the morning of 25 Dec, only ~1-2 days before the 26-27 Dec batch starts — shorter lead time than ideal, but not the "hours before start" case the 12 Dec precedent skipped ahead for. Rather than jump to January (losing the "this run's turn" workshop ad entirely), used the short lead time itself as the hook's core honest claim (it genuinely is the last batch of 2026) rather than inventing fake urgency — flagging here per the date rule's "note the reasoning" instruction. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — see build notes below) | https://www.instagram.com/reel/DhW3vN6ggMW/ |
 | 2026-12-26 | VALUE | Airtel + Adobe Express Premium free (₹4,000 value, 1 year) — Airtel Thanks app users can claim a free 12-month Adobe Express Premium subscription (no credit card needed), confirmed via Adobe's own Premium-with-Airtel FAQ (helpx.adobe.com/in/express) plus Airtel's own blog post and corroborated by Business Today, Beebom, Digit.in, Smartprix and Analytics Vidhya — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 25-logged 26 Dec workshop-ad reel is still the latest post, so VALUE was correct per the running ratio (last 3: WORKSHOP(22) → VALUE(24) → WORKSHOP(26, prior run) → VALUE(26, this run)). | Posted (fully automated, no approval step, student=Puck/teacher=Kore — new voice pairing, both accepted first try, zero fallbacks) | https://www.instagram.com/reel/DhZca5IB3yV/ |
+| 2026-12-27 | VALUE | ChatGPT's free voice gets smarter: GPT-Live-1.2 Quip (launched 18 Dec 2026, 9 days old at post time) is now the default voice model for Free and Go users — free users get noticeably better audio understanding/instruction-following, plus 15 new TTS voices across 11 languages including a new Indian English voice, all free — confirmed via OpenAI's own India-language announcement pages (openai.com/hi-IN, mr-IN, te-IN index/introducing-gpt-live-1-2) and corroborated by Inc42, Gizbot, AnalyticsInsight and AndroidHeadlines — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 26 Dec Airtel-Adobe VALUE reel is still the latest post (no unlogged gap), and per that reel's own log note ("ideally two VALUE reels next to fully reset the ratio"), this run built a second consecutive VALUE reel. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total + 1 regen on scene 5 for a genuine TTS pronoun error, zero voice-name fallbacks) | https://www.instagram.com/reel/DhcBlHhBGS4/ |
+
+### 2026-12-27 topic ranking (why ChatGPT's GPT-Live-1.2 + Indian English voice won)
+Deep research (several extended WebSearch calls) across angles: new free AI tool launches in India
+(Dec 2026), Google/Gemini free-tier rollouts, hidden/lesser-known free tools and tricks for
+students/professionals, ChatGPT/OpenAI free-tier changes, NotebookLM updates, free AI resume/
+interview tools for India. Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very
+start, per the 17/20/21 Dec convention) confirmed no unlogged-reel gap since the 26 Dec Airtel-Adobe
+VALUE reel — safe to proceed. Ranked candidates:
+1. **ChatGPT's free voice upgrade (GPT-Live-1.2 Quip) + new Indian English voice** — CHOSEN. OpenAI
+   shipped GPT-Live-1.2 on 18 Dec 2026 (9 days old at post time): Free and Go plan users now default
+   to "GPT-Live-1.2 Quip", a smarter, better-hearing, better-instruction-following voice model
+   (confirmed via OpenAI's own system card and India-language announcement pages at openai.com/hi-IN,
+   mr-IN and te-IN /index/introducing-gpt-live-1-2/), plus 15 new TTS voices across 11 languages
+   including a dedicated Indian English voice (API-documented as "aabha") — all on the free tier, no
+   Plus/Pro needed. Corroborated independently by Inc42, Gizbot, AnalyticsInsight and
+   AndroidHeadlines, with Gizbot specifically headlining the India/Indian-English-voice angle. Chosen
+   for massive relevance (ChatGPT's free tier has enormous reach in India), strong multi-source +
+   primary-source (OpenAI's own India-locale pages) verification, very recent (9 days old), and a
+   relatable hook (everyone who's tried ChatGPT voice and found it stilted/foreign-accented). **Honest
+   caveat stated in the reel itself** (scene 6, not buried): live video + screen-share stays
+   Plus/Pro/Business/Enterprise-only — the audio-only Quip model is what's free — framed honestly
+   rather than oversold as "everything is now free."
+2. Kaju (Bengaluru-founded AI personal assistant, YC-backed, announced ~24 Dec 2026) — rejected: still
+   in waitlist phase (hellokaju.com sign-ups only), no source confirms it's free or that it runs on
+   WhatsApp — fails the "verify the claim is current/true" bar on the two most interesting claims.
+3. Perplexity Comet browser free in India — rejected again (same reasoning as multiple past runs):
+   every source found was ~14 months old (Sept-Oct 2025), nothing from December 2026, sources
+   conflicted even back then on free-tier India access — stale, not a fresh claim.
+4. NotebookLM / Gemini Notebook new free feature — rejected: no confirmed new free-tier capability
+   found for December 2026 specifically; most recent official update (June-July 2026) didn't state
+   which parts are free, and the only Dec-dated piece found was a generic SEO blog post naming no
+   concrete new feature.
+5. Free AI resume/interview tools for India (JobRise, InterviewSetu, Kickresume) — rejected: nothing
+   newly launched in December 2026, same category already covered via past rejections of Apna.co's
+   AI Job Prep (20 Dec) and AI Interview Prep Lounge (24 Dec).
+Also checked and rejected: free AI coding tool/dev-trick angle — no verifiably new December 2026
+launch found, mostly stale "free tier changed earlier in the year" roundups; Google Photos "Help me
+edit" — already adjacent to the posted 15 Dec Nano Banana 3 reel, rejected before for the same reason.
+
+### 2026-12-27 build notes (ChatGPT voice/India reel)
+- Cast: student=Kore, teacher=Charon — both accepted on first try, no voice-name rejection/fallback
+  needed.
+- TTS: 7 scenes, 7 initial calls, all succeeded on `gemini-3.8-flash-tts` first try (voices Kore/
+  Charon). STT QA (`gemini-3.5-flash`, explicit anti-digit/pronoun-bias prompt) hit the now-familiar
+  `gemini-3.5-flash` 503 pattern on every scene, cleared immediately on the `gemini-3.5-flash-lite`
+  fallback. Scene 5's transcript came back as second-person ("tum...kar sakte ho") against a
+  first-person script ("main...kar sakta hoon") — re-checked with the primary model after 40s and
+  60s backoffs (both still 503), then re-ran the fallback with an explicit pronoun-focused prompt,
+  which confirmed the same second-person reading twice — unlike past cosmetic digit/number STT
+  artifacts, this was a genuine TTS content deviation (consistent second-person across two separate
+  transcription attempts, not a one-off mishearing). Regenerated scene 5 once (8th TTS call,
+  `gemini-3.8-flash-tts`, same voice/text) and the re-check confirmed correct first-person audio.
+  **Lesson for future runs:** when an STT discrepancy is a pronoun/person mismatch (not a
+  number/date), and it's reproducible across two independent transcription attempts with an explicit
+  anti-bias prompt, treat it as a likely genuine TTS error worth a regen — this is a different
+  signal than the documented "duration barely changes" digit-bias check, since here the actual
+  grammatical subject changed, not just a transcribed number.
+- Render: reused `renderer/explainer-duo/duo.py` for characters/whiteboard/tabs, added three new
+  diagram helpers — `diagram_voice_reveal` (mic/"AWAAZ" icon → arrow → "GPT-LIVE-1.2" badge with an
+  "18 DEC" date tag and a green FREE ribbon), `diagram_voices_grid` (grid of 15 small voice-icon
+  squares with one gold-highlighted "IN" voice + FREE tag), and `diagram_audio_video_compare` (left
+  "AWAAZ/FREE" card vs right "VIDEO/SCREEN/PAID" card, for the honest-caveat scene) — committed to
+  `main` separately from the reel itself. Contact-sheet QA (mid+95%-mark frame per scene, 14 frames,
+  rendered before the full video) passed clean on the first pass — no overlaps, captions stayed clear
+  of character heads and the whiteboard, tab highlighting correct for all 7 scenes via an explicit
+  `TAB_MAP` (lesson from the 22 Dec bug, applied again here).
+- Final mp4: `reels/2026-12-27-chatgpt-voice-india-duo.mp4`, commit `0279472` (renderer extension
+  committed separately as `1a69322`), pushed to both `main` and this session's dev branch
+  (`claude/vibrant-mendel-v7aiqo`) **before** the Instagram publish call, per the established
+  convention to protect against the "published but never logged" failure mode. 1080x1920, 30fps,
+  54.6s video vs. 54.59s audio (10ms sub-frame rounding only — frames generated directly from the
+  joined audio's own duration, no `-shortest` truncation risk), AAC audio present (mean -25.2dB/
+  max -9.7dB, no clipping). Music: synthesized I-V-vi-IV-style chord bed + light pluck melody,
+  ducked to 0.32 volume under the voice track via `ffmpeg amix`.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the established
+  equivalent for this session's vidIQ toolset, consistent with every run since 17/20/22/24/26 Dec).
+- Previous-reel performance check (run at the very start of this run, via
+  `vidiq_instagram_my_post_analytics`): 26 Dec "Airtel-Adobe" VALUE reel (DhZca5IB3yV) — only 34
+  views, 0 likes, 90.9% skip rate at check time (posted ~23h earlier, still very fresh); 25 Dec
+  "aakhri batch" workshop-ad (DhW3vN6ggMW) — 157 views, 1 like, 58.6% skip rate; 20 Dec "Gemini
+  Computer Use" (DhKEp7WBjWX) still the strongest performer of the last two weeks at 382 views, 5
+  likes, 3 shares, 5 saves — nothing new to flag beyond the usual low-reach/high-skip-rate band most
+  recent reels have sat in.
 
 ### 2026-12-26 topic ranking (why Airtel + Adobe Express Premium won) — second run of the day
 Deep research (several extended WebSearch calls) across angles: new free AI tool launches in Dec
@@ -543,9 +627,10 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **VALUE** (26 Dec completed the WORKSHOP AD due after 24 Dec's VALUE reel, restoring
-the on-paper 2:1 rhythm one more step; see the 21 Dec note above on how drifted the real ratio has
-been once the 9/11 Dec unlogged reels are counted in — ideally two VALUE reels next to fully reset it).
+Next type due: **WORKSHOP AD** (27 Dec completed the second of the "two VALUE reels next" the 26 Dec
+note called for — tail is now V(24),W(25/26),V(26),V(27), i.e. two VALUE reels in a row have run
+since the last workshop ad, so the next scheduled run should build a WORKSHOP AD to keep the 2:1
+rhythm from drifting further toward all-VALUE).
 
 ### 2026-12-26 build notes ("2026 ka aakhri batch" workshop-ad reel)
 Pre-build check (`vidiq_instagram_my_post_analytics`, run at the very start of this run): latest post
