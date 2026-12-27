@@ -635,3 +635,84 @@ def diagram_platform_badges(im, cont):
     badge(lx0 + bw + gap, ['WHATSAPP'], True)
     badge(lx0 + 2 * (bw + gap), ['ANDROID', 'JALDI'], False)
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Abhi dono free, Android jald aa raha hai', F(28, 'SemiBold'), BLUE)
+
+def diagram_voice_reveal(im, cont):
+    """Mic icon -> arrow -> 'GPT-Live-1.2' badge with an '18 DEC' date tag and a green FREE ribbon."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    micx = cx0 + 140
+    rrect(d, [micx - 55, midY - 95, micx + 55, midY + 40], 40, fill=(205, 205, 212), outline=NAVY, width=5)
+    d.rectangle([micx - 6, midY + 40, micx + 6, midY + 85], fill=NAVY)
+    d.line([(micx - 40, midY + 85), (micx + 40, midY + 85)], fill=NAVY, width=8)
+    ctext(d, (micx, midY + 125), 'AWAAZ', F(22, 'Bold'), NAVY)
+
+    bcx = (cx0 + cx1) / 2 + 60
+    a1x0, a1x1 = micx + 75, bcx - 160
+    d.line([(a1x0, midY - 20), (a1x1 - 14, midY - 20)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 32), (a1x1 - 14, midY - 8), (a1x1, midY - 20)], fill=NAVY)
+
+    rrect(d, [bcx - 155, midY - 115, bcx + 155, midY + 95], 24, fill=(255, 247, 224), outline=GOLD, width=6)
+    ctext(d, (bcx, midY - 60), 'GPT-LIVE-1.2', F(30, 'Black'), NAVY)
+    ctext(d, (bcx, midY - 14), '18 DEC', F(24, 'ExtraBold'), RED)
+    rrect(d, [bcx - 90, midY + 30, bcx + 90, midY + 78], 16, fill=GREEN)
+    ctext(d, (bcx, midY + 54), 'FREE', F(26, 'Black'), WHITE)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Free account mein bhi free mil raha hai', F(28, 'SemiBold'), BLUE)
+
+def diagram_voices_grid(im, cont):
+    """Grid of 15 small voice-icon squares with one highlighted (gold) 'INDIA' voice badge -> FREE tag."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 20
+    sq, gap = 46, 12
+    cols = 5
+    rows = 3
+    gw = cols * (sq + gap) - gap
+    gx0 = (cx0 + cx1) / 2 - gw / 2
+    gy0 = midY - (rows * (sq + gap) - gap) / 2
+    highlight = (1, 2)  # row, col for the Indian English voice
+    for r in range(rows):
+        for c in range(cols):
+            x = gx0 + c * (sq + gap)
+            y = gy0 + r * (sq + gap)
+            is_hl = (r, c) == highlight
+            rrect(d, [x, y, x + sq, y + sq], 10, fill=GOLD if is_hl else (210, 222, 238), outline=NAVY, width=3)
+            if is_hl:
+                ctext(d, (x + sq / 2, y + sq / 2), 'IN', F(18, 'Black'), NAVY)
+    hlx = gx0 + highlight[1] * (sq + gap) + sq / 2
+    hly = gy0 + highlight[0] * (sq + gap) + sq / 2
+    rrect(d, [hlx - 70, hly + 46, hlx + 70, hly + 90], 14, fill=GREEN)
+    ctext(d, (hlx, hly + 68), 'FREE', F(20, 'Black'), WHITE)
+    ctext(d, ((cx0 + cx1) / 2, gy0 - 36), '15 NAYE VOICES', F(26, 'ExtraBold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Ek Indian English voice bhi shaamil', F(28, 'SemiBold'), BLUE)
+
+def diagram_audio_video_compare(im, cont):
+    """Left card: mic icon, 'AWAAZ' / FREE (green). Right card: video-camera icon, 'VIDEO + SCREEN' / PAID (grey)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2
+    cw, ch = 300, 280
+    gap = 40
+    lx = (cx0 + cx1) / 2 - gap / 2 - cw
+    rx = (cx0 + cx1) / 2 + gap / 2
+
+    rrect(d, [lx, midY - ch / 2, lx + cw, midY + ch / 2], 22, fill=(255, 247, 224), outline=GOLD, width=5)
+    d.ellipse([lx + cw / 2 - 55, midY - ch / 2 + 35, lx + cw / 2 + 55, midY - ch / 2 + 145], fill=GREEN)
+    d.rectangle([lx + cw / 2 - 8, midY - ch / 2 + 125, lx + cw / 2 + 8, midY - ch / 2 + 150], fill=GREEN)
+    d.line([(lx + cw / 2 - 30, midY - ch / 2 + 150), (lx + cw / 2 + 30, midY - ch / 2 + 150)], fill=GREEN, width=6)
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 70), 'AWAAZ', F(26, 'ExtraBold'), NAVY)
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 32), 'FREE', F(30, 'Black'), GREEN)
+
+    GREY = (205, 205, 212)
+    rrect(d, [rx, midY - ch / 2, rx + cw, midY + ch / 2], 22, fill=(238, 238, 242), outline=GREY, width=4)
+    rrect(d, [rx + cw / 2 - 55, midY - ch / 2 + 50, rx + cw / 2 + 35, midY - ch / 2 + 125], 10, fill=GREY)
+    d.polygon([(rx + cw / 2 + 35, midY - ch / 2 + 65), (rx + cw / 2 + 35, midY - ch / 2 + 110),
+               (rx + cw / 2 + 70, midY - ch / 2 + 130), (rx + cw / 2 + 70, midY - ch / 2 + 45)], fill=GREY)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 70), 'VIDEO/SCREEN', F(22, 'Bold'), (120, 120, 130))
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 32), 'PAID', F(30, 'Black'), (120, 120, 130))
+
+    ax0 = lx + cw + 6
+    ax1 = rx - 6
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'NAYA MODEL', F(26, 'Bold'), GREEN)
