@@ -41,6 +41,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-24 | VALUE | Meta's Muse AI agent, free on WhatsApp in India (launched 15-16 Dec 2026, 8-9 days old at post time) — order food, book travel, shop online and manage email via a plain WhatsApp message, works with ~20 local partners (Zomato, Swiggy, MakeMyTrip among them), free tier covers most everyday use with paid Power/Maximum tiers only for heavier usage — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged-reel gap since 22 Dec, so this VALUE pick is on-ratio. | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — 3 of 7 STT QA checks hit the documented `gemini-3.5-flash` 503 pattern and cleared immediately on the `gemini-3.5-flash-lite` fallback) | https://www.instagram.com/reel/DhUSuA3B1Hd/ |
 | 2026-12-26 | WORKSHOP AD | "2026 ka aakhri batch" — scarcity hook: this is literally the calendar year's last Zero-Code AI Workshop batch, next one isn't until January 2027 (new angle, distinct from all 10 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution, job-fear, price-trust, no-code reassurance, live doubt-clearing). Batch 26-27 Dec (Batch B, confirmed via date-rule computation: Dec 1 2026 = Tuesday, so the 4th Saturday = 26 Dec), 6-9 PM IST, ₹199 (reg ₹599). **Batch-date judgment call:** this run fired the morning of 25 Dec, only ~1-2 days before the 26-27 Dec batch starts — shorter lead time than ideal, but not the "hours before start" case the 12 Dec precedent skipped ahead for. Rather than jump to January (losing the "this run's turn" workshop ad entirely), used the short lead time itself as the hook's core honest claim (it genuinely is the last batch of 2026) rather than inventing fake urgency — flagging here per the date rule's "note the reasoning" instruction. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — see build notes below) | https://www.instagram.com/reel/DhW3vN6ggMW/ |
 | 2026-12-26 | VALUE | Airtel + Adobe Express Premium free (₹4,000 value, 1 year) — Airtel Thanks app users can claim a free 12-month Adobe Express Premium subscription (no credit card needed), confirmed via Adobe's own Premium-with-Airtel FAQ (helpx.adobe.com/in/express) plus Airtel's own blog post and corroborated by Business Today, Beebom, Digit.in, Smartprix and Analytics Vidhya — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 25-logged 26 Dec workshop-ad reel is still the latest post, so VALUE was correct per the running ratio (last 3: WORKSHOP(22) → VALUE(24) → WORKSHOP(26, prior run) → VALUE(26, this run)). | Posted (fully automated, no approval step, student=Puck/teacher=Kore — new voice pairing, both accepted first try, zero fallbacks) | https://www.instagram.com/reel/DhZca5IB3yV/ |
+| 2026-12-28 | WORKSHOP AD | "Naya saal, SAME resolution?" — New Year resolution accountability/follow-through hook (new angle, distinct from all 11 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution-intent, job-fear, price-trust, no-code reassurance, live doubt-clearing, "2026 ka aakhri batch" scarcity): student calls out that "naye saal mein AI seekhunga" is the same resolution he made last January too; teacher explains resolutions fail because they have no fixed date/deadline, then reveals the fix — a weekend live class is a forced, undodgeable deadline. Ranked #1 of several hook-angle candidates (see ranking below). Batch **9-10 January 2027** (Batch A, 2nd Saturday — both December batches, 12-13 and 26-27 Dec, had already passed as of this run's date), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Charon/teacher=Puck — new pairing, both accepted first try, zero fallbacks, 7 TTS calls total, zero regens) | https://www.instagram.com/reel/Dhel-KRBp6F/ |
 | 2026-12-27 | VALUE | ChatGPT's free voice gets smarter: GPT-Live-1.2 Quip (launched 18 Dec 2026, 9 days old at post time) is now the default voice model for Free and Go users — free users get noticeably better audio understanding/instruction-following, plus 15 new TTS voices across 11 languages including a new Indian English voice, all free — confirmed via OpenAI's own India-language announcement pages (openai.com/hi-IN, mr-IN, te-IN index/introducing-gpt-live-1-2) and corroborated by Inc42, Gizbot, AnalyticsInsight and AndroidHeadlines — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 26 Dec Airtel-Adobe VALUE reel is still the latest post (no unlogged gap), and per that reel's own log note ("ideally two VALUE reels next to fully reset the ratio"), this run built a second consecutive VALUE reel. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total + 1 regen on scene 5 for a genuine TTS pronoun error, zero voice-name fallbacks) | https://www.instagram.com/reel/DhcBlHhBGS4/ |
 
 ### 2026-12-27 topic ranking (why ChatGPT's GPT-Live-1.2 + Indian English voice won)
@@ -627,10 +628,84 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **WORKSHOP AD** (27 Dec completed the second of the "two VALUE reels next" the 26 Dec
-note called for — tail is now V(24),W(25/26),V(26),V(27), i.e. two VALUE reels in a row have run
-since the last workshop ad, so the next scheduled run should build a WORKSHOP AD to keep the 2:1
-rhythm from drifting further toward all-VALUE).
+Next type due: **VALUE** (28 Dec built the WORKSHOP AD the 27 Dec note called for — tail is now
+W(25/26),V(26),V(27),W(28), i.e. the ratio is back in balance, so the next scheduled run should
+build a VALUE reel).
+
+### 2026-12-28 topic ranking (why "New Year resolution accountability" won the workshop-ad hook)
+Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start, per convention):
+latest post was still 27 Dec's "ChatGPT voice/India" VALUE reel (DhcBlHhBGS4, 124 views, 0 likes,
+67.5% skip rate at check time) — no unlogged gap, confirming WORKSHOP AD was the correct type per
+the running ratio (two VALUE reels, 26 Dec Airtel-Adobe and 27 Dec ChatGPT voice, had run since the
+last workshop ad on 26 Dec).
+
+Date-rule computation (Python `datetime`/`calendar`, run live): December 2026 Saturdays are 5, 12,
+19, 26 — both batches (Batch A 12-13 Dec, Batch B 26-27 Dec) had already passed as of 28 Dec. January
+2027 Saturdays are 2, 9, 16, 23, 30 — Batch A (2nd Saturday) = **9-10 January 2027**, confirmed as
+the next upcoming batch.
+
+Hook-angle research (for a recurring workshop ad, "deep research" means finding a genuinely new,
+non-repeat angle, consistent with the 17/22/26 Dec convention): reviewed all 11 prior workshop-ad
+hooks (generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels
+dekhna-vs-banana, year-end FOMO/resolution-intent, job-fear, price-trust/skepticism, no-code
+reassurance, live doubt-clearing, "2026 ka aakhri batch" scarcity) to avoid repeating an emotional
+lever. Candidates:
+1. **New Year resolution accountability/follow-through** — CHOSEN. With the batch landing just after
+   New Year, the natural angle is a student who makes the exact same "I'll learn AI this year"
+   resolution every January and never follows through — distinct from the 12 Dec year-end-FOMO angle
+   (that one was backward-looking guilt about the outgoing year) and the 26 Dec scarcity angle (that
+   one was about this specific batch being literally the calendar's last) — this one is forward-
+   looking: the fix isn't "feel bad," it's "get a fixed deadline you can't dodge." No invented
+   urgency — the core claim (resolutions fail without a fixed date) is a relatable truism, not a
+   fabricated statistic, and the price/date are the already-confirmed standing values.
+2. "Naukri badalni hai iss saal?" (New Year job-change angle) — rejected: too close in spirit to the
+   16 Dec job-fear hook (same career-anxiety lever, just reframed as proactive instead of fearful).
+3. Social-proof/"itne logo ne already join kiya" numbers angle — rejected: no real registration-count
+   data confirmed by Vicky, would require inventing a number — against the "never invent urgency/
+   stats" rule.
+4. Past-student testimonial angle — rejected (same reasoning as the 22 Dec rejection): no specific
+   testimonial content Vicky has confirmed, would risk fabricating a quote/result.
+5. "Saal ka pehla weekend" generic fresh-start framing — rejected: too similar to #1 but weaker/more
+   generic, lacks the specific "same resolution every year" hook that makes #1 sharper.
+
+### 2026-12-28 build notes (New Year resolution workshop-ad reel)
+- Cast: student=Charon, teacher=Puck — a pairing not used in any prior run (Charon was previously
+  always paired as a co-lead with Puck or Kore in the teacher-ish role; this is its first run as the
+  student voice), both accepted on first try, no voice-name rejection/fallback needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries,
+  zero fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 43.56s.
+- STT QA (`gemini-3.5-flash`, explicit anti-digit-bias prompt): one transient 503 on scene 5, cleared
+  immediately on retry. All 7 transcripts matched the script in meaning — only the documented
+  cosmetic digit-normalization showed up ("नौ और दस" → "9 और 10", "एक सौ निन्यानवे" → "199"). Zero
+  regens needed.
+- Render: reused `renderer/explainer-duo/duo.py`'s whiteboard/characters/`diagram_workshop_cta`
+  unchanged, added two new diagram helpers — `diagram_resolution_streak` (2025/2026 year badges
+  greyed + crossed out "RESOLUTION FAIL", 2027 gold-highlighted "ISS BAAR PAKKA") and
+  `diagram_weekend_lock` (mini January calendar with Sat-Sun highlighted + a drawn padlock badge
+  "NO SKIP") — committed to `main` separately from the reel itself. First contact-sheet pass (mid+end
+  frame per scene, 14 frames) caught the shared `diagram_workshop_cta`'s price-burst circle
+  overlapping its own "LINK IN BIO" text against this run's whiteboard box size — fixed by enlarging
+  `WB_BOX` (440→1060 instead of 560→1010) and pushing the caption pill/characters down to match
+  (CAP_Y 1040→1095, character baseY 1560→1620) before the full render; re-rendered contact sheet
+  confirmed clean, no overlaps/cutoffs, tab highlighting correct for all 7 scenes via an explicit
+  `TAB_MAP`.
+- Final mp4: `reels/2026-12-28-workshop-resolution-duo.mp4`, commit `4ac74b0` (renderer extension
+  committed separately as `0422397`), pushed to both `main` and this session's dev branch
+  (`claude/vibrant-mendel-24rptm`) **before** the Instagram publish call, per the established
+  convention. 1080x1920, 30fps, 43.53s video vs. 43.56s audio (sub-frame rounding only, frames
+  generated directly from the joined audio's own duration end-to-end, no `-shortest` truncation
+  risk), AAC audio present. Music: synthesized I-V-vi-IV chord bed + light pluck melody, ducked to
+  0.32 volume under the voice track via `ffmpeg amix`.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the established
+  equivalent for this session's vidIQ toolset). vidIQ balance was 65/150 credits at the start of this
+  run (60/150 after the one 5-credit analytics pre-check call) — affordable throughout.
+- Previous-reel performance check (run at the very start of this run, via
+  `vidiq_instagram_my_post_analytics`): 27 Dec "ChatGPT voice/India" VALUE reel (DhcBlHhBGS4) — 124
+  views, 0 likes, 67.5% skip rate; 26 Dec "Airtel-Adobe" VALUE reel (DhZca5IB3yV) — only 36 views, 0
+  likes, 91.7% skip rate (posted ~2 days earlier, still weak); 20 Dec "Gemini Computer Use"
+  (DhKEp7WBjWX, not re-pulled this run) remained the strongest performer through the 27 Dec check at
+  382 views — nothing new to flag beyond the usual low-reach/high-skip-rate band most recent reels
+  have sat in.
 
 ### 2026-12-26 build notes ("2026 ka aakhri batch" workshop-ad reel)
 Pre-build check (`vidiq_instagram_my_post_analytics`, run at the very start of this run): latest post
