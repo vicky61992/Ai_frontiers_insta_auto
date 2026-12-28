@@ -716,3 +716,65 @@ def diagram_audio_video_compare(im, cont):
     d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
     d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
     ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'NAYA MODEL', F(26, 'Bold'), GREEN)
+
+def diagram_resolution_streak(im, cont):
+    """Three year badges: 2025 and 2026 greyed/crossed ('resolution fail'), 2027 gold+highlighted ('iss baar pakka')."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    GREY = (205, 205, 212)
+    bw, bh = 230, 220
+    gap = 36
+    total_w = bw * 3 + gap * 2
+    startx = (cx0 + cx1) / 2 - total_w / 2
+    years = [('2025', False), ('2026', False), ('2027', True)]
+    for i, (yr, hl) in enumerate(years):
+        bx = startx + i * (bw + gap)
+        if hl:
+            rrect(d, [bx, midY - bh / 2, bx + bw, midY + bh / 2], 22, fill=(255, 247, 224), outline=GOLD, width=6)
+            ctext(d, (bx + bw / 2, midY - 30), yr, F(42, 'Black'), NAVY)
+            ctext(d, (bx + bw / 2, midY + 50), 'ISS BAAR PAKKA', F(18, 'ExtraBold'), GREEN)
+        else:
+            rrect(d, [bx, midY - bh / 2, bx + bw, midY + bh / 2], 22, fill=(238, 238, 242), outline=GREY, width=5)
+            ctext(d, (bx + bw / 2, midY - 30), yr, F(42, 'Black'), (150, 150, 158))
+            ctext(d, (bx + bw / 2, midY + 50), 'RESOLUTION FAIL', F(17, 'Bold'), RED)
+            d.line([(bx + 30, midY - 70), (bx + bw - 30, midY + 10)], fill=RED, width=8)
+            d.line([(bx + 30, midY + 10), (bx + bw - 30, midY - 70)], fill=RED, width=8)
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Date nahi, deadline chahiye', F(28, 'ExtraBold'), NAVY)
+
+def diagram_weekend_lock(im, cont):
+    """Mini calendar grid with Sat-Sun highlighted gold + a drawn padlock + 'TEACHER LIVE' badge: a fixed slot, no excuse."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    # calendar card
+    calw, calh = 280, 260
+    calx = cx0 + 60
+    rrect(d, [calx, midY - calh / 2, calx + calw, midY + calh / 2], 22, fill=WHITE, outline=NAVY, width=5)
+    rrect(d, [calx, midY - calh / 2, calx + calw, midY - calh / 2 + 46], 22, fill=NAVY)
+    ctext(d, (calx + calw / 2, midY - calh / 2 + 23), 'JANUARY', F(22, 'Black'), WHITE)
+    days = ['M', 'T', 'W', 'T', 'F', 'S', 'S']
+    cell = calw / 7
+    gy0 = midY - calh / 2 + 70
+    for i, dname in enumerate(days):
+        gx = calx + i * cell
+        hl = i >= 5
+        if hl:
+            rrect(d, [gx + 6, gy0, gx + cell - 6, gy0 + cell], 10, fill=GOLD)
+        ctext(d, (gx + cell / 2, gy0 + cell / 2), dname, F(20, 'Bold'), NAVY if hl else (160, 160, 168))
+    ctext(d, (calx + calw / 2, midY + calh / 2 - 26), '9-10 FIXED', F(20, 'ExtraBold'), RED)
+
+    # arrow
+    acx0 = calx + calw + 20
+    acx1 = cx1 - 170
+    ay = midY
+    d.line([(acx0, ay), (acx1 - 14, ay)], fill=NAVY, width=6)
+    d.polygon([(acx1 - 14, ay - 14), (acx1 - 14, ay + 14), (acx1, ay)], fill=NAVY)
+
+    # lock + live badge
+    lockcx = cx1 - 110
+    rrect(d, [lockcx - 75, midY - 60, lockcx + 75, midY + 70], 20, fill=(255, 247, 224), outline=GOLD, width=5)
+    d.arc([lockcx - 35, midY - 90, lockcx + 35, midY - 10], 180, 360, fill=NAVY, width=10)
+    rrect(d, [lockcx - 45, midY - 30, lockcx + 45, midY + 40], 12, fill=NAVY)
+    ctext(d, (lockcx, midY + 55), 'NO SKIP', F(18, 'Black'), RED)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Teacher saamne — chhutti ka scope nahi', F(26, 'SemiBold'), BLUE)
