@@ -42,6 +42,7 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-26 | WORKSHOP AD | "2026 ka aakhri batch" — scarcity hook: this is literally the calendar year's last Zero-Code AI Workshop batch, next one isn't until January 2027 (new angle, distinct from all 10 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution, job-fear, price-trust, no-code reassurance, live doubt-clearing). Batch 26-27 Dec (Batch B, confirmed via date-rule computation: Dec 1 2026 = Tuesday, so the 4th Saturday = 26 Dec), 6-9 PM IST, ₹199 (reg ₹599). **Batch-date judgment call:** this run fired the morning of 25 Dec, only ~1-2 days before the 26-27 Dec batch starts — shorter lead time than ideal, but not the "hours before start" case the 12 Dec precedent skipped ahead for. Rather than jump to January (losing the "this run's turn" workshop ad entirely), used the short lead time itself as the hook's core honest claim (it genuinely is the last batch of 2026) rather than inventing fake urgency — flagging here per the date rule's "note the reasoning" instruction. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — see build notes below) | https://www.instagram.com/reel/DhW3vN6ggMW/ |
 | 2026-12-26 | VALUE | Airtel + Adobe Express Premium free (₹4,000 value, 1 year) — Airtel Thanks app users can claim a free 12-month Adobe Express Premium subscription (no credit card needed), confirmed via Adobe's own Premium-with-Airtel FAQ (helpx.adobe.com/in/express) plus Airtel's own blog post and corroborated by Business Today, Beebom, Digit.in, Smartprix and Analytics Vidhya — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 25-logged 26 Dec workshop-ad reel is still the latest post, so VALUE was correct per the running ratio (last 3: WORKSHOP(22) → VALUE(24) → WORKSHOP(26, prior run) → VALUE(26, this run)). | Posted (fully automated, no approval step, student=Puck/teacher=Kore — new voice pairing, both accepted first try, zero fallbacks) | https://www.instagram.com/reel/DhZca5IB3yV/ |
 | 2026-12-28 | WORKSHOP AD | "Naya saal, SAME resolution?" — New Year resolution accountability/follow-through hook (new angle, distinct from all 11 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution-intent, job-fear, price-trust, no-code reassurance, live doubt-clearing, "2026 ka aakhri batch" scarcity): student calls out that "naye saal mein AI seekhunga" is the same resolution he made last January too; teacher explains resolutions fail because they have no fixed date/deadline, then reveals the fix — a weekend live class is a forced, undodgeable deadline. Ranked #1 of several hook-angle candidates (see ranking below). Batch **9-10 January 2027** (Batch A, 2nd Saturday — both December batches, 12-13 and 26-27 Dec, had already passed as of this run's date), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Charon/teacher=Puck — new pairing, both accepted first try, zero fallbacks, 7 TTS calls total, zero regens) | https://www.instagram.com/reel/Dhel-KRBp6F/ |
+| 2026-12-29 | VALUE | Duck.ai (DuckDuckGo's AI Chat) — free, no signup/account needed, lets you chat with several AI models (GPT, Claude, Mistral families) in one place without separately signing up for each, and chats are not saved or used for model training by default (confirmed via DuckDuckGo's own help pages) — deep-research top pick, ranked #1 of 7 candidates (see ranking below) | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, 1 real voice-name fallback on scene 5 — Kore rejected, fell back to Puck per the standing rule — zero STT regens needed) | https://www.instagram.com/reel/DhhK-3GJpI-/ |
 | 2026-12-27 | VALUE | ChatGPT's free voice gets smarter: GPT-Live-1.2 Quip (launched 18 Dec 2026, 9 days old at post time) is now the default voice model for Free and Go users — free users get noticeably better audio understanding/instruction-following, plus 15 new TTS voices across 11 languages including a new Indian English voice, all free — confirmed via OpenAI's own India-language announcement pages (openai.com/hi-IN, mr-IN, te-IN index/introducing-gpt-live-1-2) and corroborated by Inc42, Gizbot, AnalyticsInsight and AndroidHeadlines — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 26 Dec Airtel-Adobe VALUE reel is still the latest post (no unlogged gap), and per that reel's own log note ("ideally two VALUE reels next to fully reset the ratio"), this run built a second consecutive VALUE reel. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total + 1 regen on scene 5 for a genuine TTS pronoun error, zero voice-name fallbacks) | https://www.instagram.com/reel/DhcBlHhBGS4/ |
 
 ### 2026-12-27 topic ranking (why ChatGPT's GPT-Live-1.2 + Indian English voice won)
@@ -628,9 +629,104 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **VALUE** (28 Dec built the WORKSHOP AD the 27 Dec note called for — tail is now
-W(25/26),V(26),V(27),W(28), i.e. the ratio is back in balance, so the next scheduled run should
-build a VALUE reel).
+Next type due: **WORKSHOP AD** (29 Dec built the VALUE reel the 28 Dec note called for — tail is now
+V(26),V(27),W(28),V(29), i.e. two VALUE reels have now run since the 28 Dec workshop ad, so the next
+scheduled run should build a WORKSHOP AD reel per the 2:1 ratio).
+
+### 2026-12-29 topic ranking (why Duck.ai won)
+Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start, per convention): latest
+post was still 28 Dec's "New Year resolution" WORKSHOP AD reel (Dhel-KRBp6F, 88 views, 0 likes, 68.6%
+skip rate at check time) — no unlogged gap, confirming VALUE was the correct type per the running
+ratio (only one WORKSHOP AD, 28 Dec, had run since the last VALUE reel on 27 Dec).
+
+Deep research (several extended WebSearch calls) across angles: new free AI tool launches in India
+(Dec 2026), Google/Gemini free-tier rollouts, hidden/lesser-known free tools and tricks for
+students/professionals, ChatGPT/OpenAI free-tier changes, Microsoft Copilot/Canva/Perplexity/Grok/
+Adobe/Duolingo free-feature changes, obscure tool launches this week. Ranked candidates:
+1. **Duck.ai (DuckDuckGo's AI Chat)** — CHOSEN. Free, no account or signup needed (duck.ai /
+   duckduckgo.com/aichat), lets you chat with several AI models — a free GPT model, Claude Haiku,
+   Mistral Small, Gemma — all in one place instead of separately signing up for ChatGPT, Gemini and
+   Claude accounts. Confirmed via DuckDuckGo's own help pages (duckduckgo.com/duckduckgo-help-pages/
+   duckai, .../aichat/ai-chat-privacy, .../what-information-does-duckai-share-with-model-providers):
+   by default Duck.ai does not record or store chats, and conversations are not used to train models
+   by DuckDuckGo or the underlying providers — two models (gpt-oss-120b, Gemma 4 31B) get an extra
+   "zero provider visibility" label. Chosen for genuine novelty (most people only know the big-name
+   chatbots, not that a no-login multi-model option exists), strong verification from the product's
+   own official help pages (not just secondary blogs), broad relevance (anyone tired of juggling
+   multiple AI app logins), and a clean, honest "trick" angle rather than a brand-new-launch claim
+   (the underlying service isn't new, but the free-multi-model-no-login framing is genuinely
+   under-covered).
+2. Claude Sonnet 5.6 becoming the free-plan default on Claude.ai (Anthropic, 21 Dec 2026) — rejected:
+   fresher launch, but the only sourcing found was secondary tech blogs/aggregators (9to5mac et al.),
+   no direct Anthropic announcement page surfaced, and Claude has much lower general-audience name
+   recognition in India than ChatGPT/Gemini (already extensively covered on this account), making the
+   hook weaker.
+3. Canva's Cora AI agent — rejected: already covered twice (9 Dec and 14 Dec reconstructed log
+   entries), would be a third repeat of the same tool.
+4. Adobe Firefly free for Indian students — rejected: the actual announcement is from February 2026
+   (India AI Impact Summit), not a December 2026 development, and risks overlapping with the
+   already-posted 26 Dec Airtel+Adobe Express reel (same company).
+5. Microsoft Copilot's unified free app — rejected: no India-specific free-tier confirmation found,
+   and free-tier scope details (Workspaces/Skills excluded from Basic) were vague/conflicting across
+   sources.
+6. Perplexity free/Pro-for-India offers — rejected: the Airtel free-Pro-for-a-year offer confirmed
+   closed to new claims since 16 Jan 2026; nothing new found for December 2026.
+7. Google AI Plus free-for-students (31 Dec 2026 redemption deadline) — rejected: same underlying
+   tool already covered in the 11 Nov 2026 reel (Google AI Plus free for students), would be a topic
+   repeat even with a fresh deadline angle.
+Also checked and rejected: Grok free-tier India news (nothing dated December 2026 found), Duolingo AI
+features (nothing December-2026-specific), DuckDuckGo's own "Free Tools AI" (actually an unrelated
+Pakistan-based directory site, not DuckDuckGo's product — would have been a false attribution),
+Notion AI agents (full AI features are Business-plan/paid only, not free).
+
+### 2026-12-29 build notes (Duck.ai VALUE reel)
+- Cast: student=Kore, teacher=Puck. Kore was rejected by the primary TTS model specifically on scene
+  5 (the "data safe" line) after succeeding on scenes 1 and 3 — fell back to Puck for that one scene
+  per the standing voice-fallback rule, noted here. Both voices otherwise worked normally (scenes 1/3
+  Kore, scenes 2/4/6/7 Puck, scene 5 Puck-as-fallback).
+- TTS: exactly 7 calls, one per scene, ~25s apart, all succeeded on `gemini-3.8-flash-tts` (scene 5's
+  second attempt, with the Puck fallback voice, also on the primary model) — no fallback to
+  `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 45.35s.
+- STT QA (`gemini-3.5-flash`, explicit anti-bias transcription prompt): all 7 scenes transcribed and
+  matched the script in meaning on the first pass (scene 5 took a slower retry cycle consistent with
+  the documented 503 pattern, but eventually cleared on the primary model, no fallback needed). Only
+  cosmetic differences surfaced: English loanwords transliterated into Devanagari in the STT's own
+  transcript ("ChatGPT"→"चैट जीपीटी", "GPT, Claude, Mistral"→"जीपीटी, क्लाॉड, मिस्ट्राल",
+  "chat"/"training"/"Comment"→Devanagari spellings), digit normalization in the closing CTA
+  ("दस"→"10", "नौ"→"9", "एक सौ निन्यानवे"→"₹199"), and one likely safe/save homophone mishearing in
+  scene 5 (STT heard "सेव" for both the script's "safe" and "save" — plausible given how similar the
+  two English loanwords sound spoken quickly in a Hindi sentence, not a meaning-level flip). Zero
+  regens needed.
+- Render: reused `renderer/explainer-duo/duo.py`'s whiteboard/characters/`diagram_workshop_cta`
+  unchanged, added two new diagram helpers — `diagram_multi_model_hub` (GPT/CLAUDE/MISTRAL badges
+  funneling into a gold "DUCK.AI" hub circle with a green "NO LOGIN" tag) and `diagram_privacy_shield`
+  (chat bubble → crossed-out save/disk icon "SAVE NAHI HOTA" → green shield checkmark "ZERO LOG") —
+  committed separately from the reel itself. Tabs: DUCK.AI / MODELS / PRIVACY / TRICK / CLASS, with an
+  explicit per-scene `TAB_MAP` (scenes 1-3→tab 0, scene 4→tab 1, scenes 5-6→tab 2, scene 7→tab 4),
+  avoiding the 22 Dec out-of-range tab bug. Contact-sheet QA (mid-frame per scene, 7 frames) passed
+  clean on the first render — no overlaps, captions stayed clear of character heads and the
+  whiteboard.
+- Final mp4: `reels/2026-12-29-duck-ai-duo.mp4`, commit `fd0cd6e` (renderer extension committed
+  separately as `a75774a`), pushed to this session's dev branch (`claude/vibrant-mendel-rb327e`)
+  **before** the Instagram publish call, per the established convention to protect against the
+  "published but never logged" failure mode. The video was hosted from this dev branch's own
+  raw.githubusercontent.com URL rather than `main` — this session's environment restricted direct
+  pushes to `main` to the assigned dev branch only, a stricter boundary than some earlier sessions
+  had; flagging here in case Vicky wants the dev branch merged into `main` separately so the
+  `.../main/reels/...` URL convention keeps working for future runs. 1080x1920, 30fps, 45.333s video
+  vs. 45.35s audio (17ms sub-frame rounding only, frames generated directly from the joined audio's
+  own duration, no `-shortest` truncation risk), AAC audio present (mean -25.5dB/max -9.7dB, no
+  clipping). Music: synthesized I-V-vi-IV-style chord bed + light pluck melody, ducked to 0.32 volume
+  under the voice track via `ffmpeg amix`.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the established
+  equivalent for this session's vidIQ toolset). vidIQ balance was 60/150 credits at the start of this
+  run (55/150 after the two 5-credit analytics calls) — affordable throughout.
+- Previous-reel performance check (run at the very start of this run, via
+  `vidiq_instagram_my_post_analytics`): 28 Dec "New Year resolution" WORKSHOP AD reel (Dhel-KRBp6F) —
+  88 views, 0 likes, 68.6% skip rate; 27 Dec "ChatGPT voice/India" VALUE reel (DhcBlHhBGS4) — climbed
+  to 129 views, 0 likes, 68.9% skip rate; 26 Dec "Airtel-Adobe" VALUE reel (DhZca5IB3yV) — only 43
+  views, 0 likes, 93.3% skip rate — all still in the same low-reach/high-skip-rate band most recent
+  reels have sat in, nothing new to flag.
 
 ### 2026-12-28 topic ranking (why "New Year resolution accountability" won the workshop-ad hook)
 Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start, per convention):
