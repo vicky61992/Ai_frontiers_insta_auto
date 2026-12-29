@@ -742,6 +742,80 @@ def diagram_resolution_streak(im, cont):
             d.line([(bx + 30, midY + 10), (bx + bw - 30, midY - 70)], fill=RED, width=8)
     ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Date nahi, deadline chahiye', F(28, 'ExtraBold'), NAVY)
 
+def diagram_multi_model_hub(im, cont):
+    """Three small model badges (GPT/CLAUDE/MISTRAL) -> arrows -> central DUCK.AI hub badge, 'NO LOGIN' + FREE tags."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bw, bh = 170, 130
+    gapY = 40
+    lx = cx0 + 60
+    names = [('GPT', (16, 163, 127)), ('CLAUDE', (204, 120, 92)), ('MISTRAL', (240, 120, 30))]
+    totalH = bh * 3 + gapY * 2
+    y0 = midY - totalH / 2
+    xs = []
+    for i, (name, col) in enumerate(names):
+        by = y0 + i * (bh + gapY)
+        rrect(d, [lx, by, lx + bw, by + bh], 18, fill=(234, 240, 248), outline=col, width=5)
+        ctext(d, (lx + bw / 2, by + bh / 2), name, F(22, 'ExtraBold'), col)
+        xs.append(by + bh / 2)
+
+    hubcx = (cx0 + cx1) / 2 + 60
+    for by_mid in xs:
+        ax0 = lx + bw + 10
+        ax1 = hubcx - 110
+        d.line([(ax0, by_mid), (ax1 - 10, midY + (by_mid - midY) * 0.25)], fill=(170, 170, 178), width=4)
+    d.line([(lx + bw + 10, xs[0]), (hubcx - 110, midY)], fill=NAVY, width=5)
+    d.line([(lx + bw + 10, xs[1]), (hubcx - 110, midY)], fill=NAVY, width=5)
+    d.line([(lx + bw + 10, xs[2]), (hubcx - 110, midY)], fill=NAVY, width=5)
+
+    d.ellipse([hubcx - 105, midY - 105, hubcx + 105, midY + 105], fill=GOLD, outline=NAVY, width=6)
+    ctext(d, (hubcx, midY - 16), 'DUCK', F(34, 'Black'), NAVY)
+    ctext(d, (hubcx, midY + 28), '.AI', F(30, 'Black'), NAVY)
+
+    rrect(d, [hubcx - 95, midY + 125, hubcx + 95, midY + 172], 16, fill=GREEN)
+    ctext(d, (hubcx, midY + 148), 'NO LOGIN', F(20, 'Black'), WHITE)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Sab models, ek hi jagah, free mein', F(28, 'SemiBold'), BLUE)
+
+def diagram_privacy_shield(im, cont):
+    """Chat bubble icon -> arrow -> crossed-out save/disk icon -> shield badge 'ZERO LOG, ZERO TRAINING'."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    n = 3
+    seg = (cx1 - cx0) / n
+    cx_chat = cx0 + seg * 0.5
+    cx_save = cx0 + seg * 1.5
+    cx_shield = cx0 + seg * 2.5
+
+    rrect(d, [cx_chat - 70, midY - 55, cx_chat + 70, midY + 55], 22, fill=(234, 240, 248), outline=NAVY, width=4)
+    d.polygon([(cx_chat - 20, midY + 55), (cx_chat + 20, midY + 55), (cx_chat, midY + 85)], fill=(234, 240, 248), outline=NAVY)
+    ctext(d, (cx_chat, midY), 'CHAT', F(22, 'Bold'), NAVY)
+    ctext(d, (cx_chat, midY + 110), 'TUM TYPE KARO', F(18, 'Bold'), (120, 120, 130))
+
+    a1x0, a1x1 = cx_chat + 80, cx_save - 65
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    GREY = (205, 205, 212)
+    rrect(d, [cx_save - 55, midY - 55, cx_save + 55, midY + 40], 10, fill=GREY)
+    d.ellipse([cx_save - 55, midY - 70, cx_save + 55, midY - 40], fill=GREY)
+    d.line([(cx_save - 50, midY - 60), (cx_save + 50, midY + 50)], fill=RED, width=9)
+    d.line([(cx_save - 50, midY + 50), (cx_save + 50, midY - 60)], fill=RED, width=9)
+    ctext(d, (cx_save, midY + 100), 'SAVE NAHI HOTA', F(18, 'Bold'), NAVY)
+
+    a2x0, a2x1 = cx_save + 70, cx_shield - 65
+    d.line([(a2x0, midY), (a2x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a2x1 - 14, midY - 12), (a2x1 - 14, midY + 12), (a2x1, midY)], fill=NAVY)
+
+    d.polygon([(cx_shield - 55, midY - 65), (cx_shield + 55, midY - 65), (cx_shield + 55, midY + 10),
+               (cx_shield, midY + 70), (cx_shield - 55, midY + 10)], fill=GREEN, outline=WHITE, width=5)
+    d.line([(cx_shield - 22, midY - 8), (cx_shield - 4, midY + 12)], fill=WHITE, width=7)
+    d.line([(cx_shield - 4, midY + 12), (cx_shield + 26, midY - 24)], fill=WHITE, width=7)
+    ctext(d, (cx_shield, midY + 100), 'ZERO LOG', F(18, 'Bold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Na save, na training mein use', F(28, 'SemiBold'), GREEN)
+
 def diagram_weekend_lock(im, cont):
     """Mini calendar grid with Sat-Sun highlighted gold + a drawn padlock + 'TEACHER LIVE' badge: a fixed slot, no excuse."""
     d = ImageDraw.Draw(im, 'RGBA')
