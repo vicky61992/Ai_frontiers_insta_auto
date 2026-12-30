@@ -778,3 +778,122 @@ def diagram_weekend_lock(im, cont):
     rrect(d, [lockcx - 45, midY - 30, lockcx + 45, midY + 40], 12, fill=NAVY)
     ctext(d, (lockcx, midY + 55), 'NO SKIP', F(18, 'Black'), RED)
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Teacher saamne — chhutti ka scope nahi', F(26, 'SemiBold'), BLUE)
+
+def diagram_notes_to_show(im, cont):
+    """Notes/PDF icon -> arrow -> 'produced show' badge (music note + speaker + sfx spark icons)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    notecx = cx0 + 150
+    rrect(d, [notecx - 90, midY - 115, notecx + 90, midY + 115], 18, fill=WHITE, outline=NAVY, width=5)
+    for i, ly in enumerate([-70, -38, -6, 26]):
+        d.line([(notecx - 55, midY + ly), (notecx + 55 - (20 if i == 3 else 0), midY + ly)], fill=(170, 170, 178), width=8)
+    ctext(d, (notecx, midY + 100), 'TUMHARE NOTES', F(18, 'Bold'), NAVY)
+
+    bcx = cx1 - 160
+    a1x0, a1x1 = notecx + 100, bcx - 130
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    rrect(d, [bcx - 125, midY - 115, bcx + 125, midY + 115], 24, fill=(255, 247, 224), outline=GOLD, width=6)
+    # music note
+    d.ellipse([bcx - 95, midY + 40, bcx - 65, midY + 64], fill=NAVY)
+    d.line([(bcx - 67, midY + 52), (bcx - 67, midY - 40)], fill=NAVY, width=6)
+    d.line([(bcx - 67, midY - 40), (bcx - 35, midY - 28)], fill=NAVY, width=6)
+    # speaker icon
+    rrect(d, [bcx - 10, midY + 10, bcx + 14, midY + 46], 4, fill=BLUE)
+    d.polygon([(bcx + 14, midY + 10), (bcx + 40, midY - 6), (bcx + 40, midY + 62), (bcx + 14, midY + 46)], fill=BLUE)
+    d.arc([bcx + 30, midY - 2, bcx + 58, midY + 58], -60, 60, fill=BLUE, width=5)
+    # sfx spark
+    sx, sy = bcx + 55, midY - 60
+    d.line([(sx - 16, sy), (sx + 16, sy)], fill=RED, width=5)
+    d.line([(sx, sy - 16), (sx, sy + 16)], fill=RED, width=5)
+    d.line([(sx - 11, sy - 11), (sx + 11, sy + 11)], fill=RED, width=5)
+    d.line([(sx - 11, sy + 11), (sx + 11, sy - 11)], fill=RED, width=5)
+    ctext(d, (bcx, midY + 100), 'PRODUCED SHOW', F(20, 'ExtraBold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Music + sound effects, sab apne aap', F(28, 'SemiBold'), GREEN)
+
+def diagram_voices_showcase(im, cont):
+    """Grid of 10 small voice/mic icon circles, labeled '10 VOICES / ACCENTS / LANGUAGES'."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 20
+    cols = [GOLD, BLUE, GREEN, RED, (150, 110, 210)]
+    sq, gap = 70, 18
+    cols_n, rows_n = 5, 2
+    gw = cols_n * (sq + gap) - gap
+    gh = rows_n * (sq + gap) - gap
+    gx0 = (cx0 + cx1) / 2 - gw / 2
+    gy0 = midY - gh / 2
+    for i in range(10):
+        r, c = divmod(i, cols_n)
+        x = gx0 + c * (sq + gap)
+        y = gy0 + r * (sq + gap)
+        col = cols[c]
+        d.ellipse([x, y, x + sq, y + sq], fill=col, outline=NAVY, width=3)
+        # tiny mic glyph
+        mcx, mcy = x + sq / 2, y + sq / 2
+        rrect(d, [mcx - 8, mcy - 16, mcx + 8, mcy + 4], 8, fill=WHITE)
+        d.arc([mcx - 14, mcy - 6, mcx + 14, mcy + 14], 0, 180, fill=WHITE, width=4)
+        d.line([(mcx, mcy + 14), (mcx, mcy + 22)], fill=WHITE, width=4)
+    ctext(d, ((cx0 + cx1) / 2, gy0 - 36), '10 VOICES', F(30, 'Black'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Accents aur languages bhi badal sakte ho', F(28, 'SemiBold'), BLUE)
+
+def diagram_night_revision(im, cont):
+    """Moon/bed icon -> headphone icon -> mini radio-wave icon, labeled 'REVISION / LAMBI DRIVE'."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    n = 3
+    seg = (cx1 - cx0) / n
+    cx_moon = cx0 + seg * 0.5
+    cx_phone = cx0 + seg * 1.5
+    cx_wave = cx0 + seg * 2.5
+
+    d.pieslice([cx_moon - 55, midY - 55, cx_moon + 55, midY + 55], -30, 210, fill=(90, 90, 160), outline=NAVY, width=4)
+    d.ellipse([cx_moon - 25, midY - 65, cx_moon + 55, midY + 15], fill=BG_YELLOW)
+    ctext(d, (cx_moon, midY + 100), 'RAAT KO', F(20, 'Bold'), NAVY)
+
+    a1x0, a1x1 = cx_moon + 65, cx_phone - 65
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    d.arc([cx_phone - 48, midY - 55, cx_phone + 48, midY + 40], 180, 360, fill=NAVY, width=10)
+    d.ellipse([cx_phone - 58, midY - 10, cx_phone - 28, midY + 35], fill=NAVY)
+    d.ellipse([cx_phone + 28, midY - 10, cx_phone + 58, midY + 35], fill=NAVY)
+    ctext(d, (cx_phone, midY + 100), 'REVISION', F(20, 'Bold'), NAVY)
+
+    a2x0, a2x1 = cx_phone + 65, cx_wave - 65
+    d.line([(a2x0, midY), (a2x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a2x1 - 14, midY - 12), (a2x1 - 14, midY + 12), (a2x1, midY)], fill=NAVY)
+
+    bars = [20, 45, 65, 45, 20]
+    bw = 14
+    startx = cx_wave - (len(bars) * (bw + 6)) / 2
+    for i, h in enumerate(bars):
+        bx = startx + i * (bw + 6)
+        d.rectangle([bx, midY - h / 2, bx + bw, midY + h / 2], fill=GOLD)
+    ctext(d, (cx_wave, midY + 100), 'LAMBI DRIVE', F(20, 'Bold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Bore nahi, radio show jaisa lagta hai', F(28, 'SemiBold'), RED)
+
+def diagram_comment_keyword(im, cont):
+    """Speech bubble 'AUDIO' -> arrow -> DM/link icon badge."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bcx = cx0 + 220
+    speech_bubble(im, bcx, midY + 40, 'AUDIO', F(30, 'Black'), w=230, h=100)
+    ctext(d, (bcx, midY + 110), 'COMMENT KARO', F(20, 'ExtraBold'), NAVY)
+
+    dcx = cx1 - 170
+    a1x0, a1x1 = bcx + 130, dcx - 70
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    d.ellipse([dcx - 60, midY - 60, dcx + 60, midY + 60], fill=BLUE, outline=WHITE, width=5)
+    d.line([(dcx - 26, midY - 6), (dcx + 10, midY - 6)], fill=WHITE, width=7)
+    d.polygon([(dcx + 10, midY - 22), (dcx + 10, midY + 10), (dcx + 30, midY - 6)], fill=WHITE)
+    ctext(d, (dcx, midY + 100), 'DM LINK', F(20, 'ExtraBold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Bilkul FREE hai', F(28, 'ExtraBold'), GREEN)
