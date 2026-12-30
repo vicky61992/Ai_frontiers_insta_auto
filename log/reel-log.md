@@ -42,6 +42,8 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-26 | WORKSHOP AD | "2026 ka aakhri batch" — scarcity hook: this is literally the calendar year's last Zero-Code AI Workshop batch, next one isn't until January 2027 (new angle, distinct from all 10 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution, job-fear, price-trust, no-code reassurance, live doubt-clearing). Batch 26-27 Dec (Batch B, confirmed via date-rule computation: Dec 1 2026 = Tuesday, so the 4th Saturday = 26 Dec), 6-9 PM IST, ₹199 (reg ₹599). **Batch-date judgment call:** this run fired the morning of 25 Dec, only ~1-2 days before the 26-27 Dec batch starts — shorter lead time than ideal, but not the "hours before start" case the 12 Dec precedent skipped ahead for. Rather than jump to January (losing the "this run's turn" workshop ad entirely), used the short lead time itself as the hook's core honest claim (it genuinely is the last batch of 2026) rather than inventing fake urgency — flagging here per the date rule's "note the reasoning" instruction. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — see build notes below) | https://www.instagram.com/reel/DhW3vN6ggMW/ |
 | 2026-12-26 | VALUE | Airtel + Adobe Express Premium free (₹4,000 value, 1 year) — Airtel Thanks app users can claim a free 12-month Adobe Express Premium subscription (no credit card needed), confirmed via Adobe's own Premium-with-Airtel FAQ (helpx.adobe.com/in/express) plus Airtel's own blog post and corroborated by Business Today, Beebom, Digit.in, Smartprix and Analytics Vidhya — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 25-logged 26 Dec workshop-ad reel is still the latest post, so VALUE was correct per the running ratio (last 3: WORKSHOP(22) → VALUE(24) → WORKSHOP(26, prior run) → VALUE(26, this run)). | Posted (fully automated, no approval step, student=Puck/teacher=Kore — new voice pairing, both accepted first try, zero fallbacks) | https://www.instagram.com/reel/DhZca5IB3yV/ |
 | 2026-12-28 | WORKSHOP AD | "Naya saal, SAME resolution?" — New Year resolution accountability/follow-through hook (new angle, distinct from all 11 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution-intent, job-fear, price-trust, no-code reassurance, live doubt-clearing, "2026 ka aakhri batch" scarcity): student calls out that "naye saal mein AI seekhunga" is the same resolution he made last January too; teacher explains resolutions fail because they have no fixed date/deadline, then reveals the fix — a weekend live class is a forced, undodgeable deadline. Ranked #1 of several hook-angle candidates (see ranking below). Batch **9-10 January 2027** (Batch A, 2nd Saturday — both December batches, 12-13 and 26-27 Dec, had already passed as of this run's date), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Charon/teacher=Puck — new pairing, both accepted first try, zero fallbacks, 7 TTS calls total, zero regens) | https://www.instagram.com/reel/Dhel-KRBp6F/ |
+| 2026-12-29 | VALUE (reconstructed) | Duck.ai — free, no-signup, no-login multi-model AI chat (GPT, Claude, Mistral and others in one place). **This run was not found in this repo at all** — no commit, no mp4, no log entry existed on any branch; discovered only via `vidiq_instagram_my_post_analytics` during the 30 Dec run's pre-check (183 views at check time, 45s duration). Reconstructed here from the published caption so the log/ratio/repeat-check stays accurate. This is now the **fifth** confirmed case of this failure mode (after 9/11/14/16 Dec) — some run completes the vidIQ publish step but then stops before commit/push/log, despite the 21/24/26/27/28 Dec runs all having moved the commit+push to *before* the Instagram publish call specifically to protect against this. Whatever produced the 29 Dec run evidently didn't follow that convention, or lost its working tree before even that first commit. | Posted (to Instagram) but never logged — see note | https://www.instagram.com/reel/DhhK-3GJpI-/ |
+| 2026-12-30 | VALUE | Gemini Notebook's new free "Immersive Audio Overviews" (official Google blog, 16 December 2026, 14 days old at post time): your notes/PDF become a fully produced audio show with customizable background music and sound effects, plus up to 10 different voices, accents and languages — not just the old 2-speaker Deep Dive/Brief podcast format, and no paid plan required — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start) surfaced the unlogged 29 Dec "Duck.ai" VALUE reel (reconstructed above) — confirmed the last *logged* type was WORKSHOP AD (28 Dec) and the true last post was VALUE (29 Dec, unlogged), so this run still built VALUE per the running ratio (only one VALUE since the 28 Dec workshop ad). | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero regens needed) | https://www.instagram.com/reel/DhjwGuHOqkg/ |
 | 2026-12-27 | VALUE | ChatGPT's free voice gets smarter: GPT-Live-1.2 Quip (launched 18 Dec 2026, 9 days old at post time) is now the default voice model for Free and Go users — free users get noticeably better audio understanding/instruction-following, plus 15 new TTS voices across 11 languages including a new Indian English voice, all free — confirmed via OpenAI's own India-language announcement pages (openai.com/hi-IN, mr-IN, te-IN index/introducing-gpt-live-1-2) and corroborated by Inc42, Gizbot, AnalyticsInsight and AndroidHeadlines — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 26 Dec Airtel-Adobe VALUE reel is still the latest post (no unlogged gap), and per that reel's own log note ("ideally two VALUE reels next to fully reset the ratio"), this run built a second consecutive VALUE reel. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total + 1 regen on scene 5 for a genuine TTS pronoun error, zero voice-name fallbacks) | https://www.instagram.com/reel/DhcBlHhBGS4/ |
 
 ### 2026-12-27 topic ranking (why ChatGPT's GPT-Live-1.2 + Indian English voice won)
@@ -628,9 +630,101 @@ in Nov 2026, lesser-known free dev tools, SQL AI tools. Ranked candidates:
 4. Kane CLI / Qodo Gen — too niche/technical for this account's audience.
 Vicky confirmed #1 (Ollama) before building.
 
-Next type due: **VALUE** (28 Dec built the WORKSHOP AD the 27 Dec note called for — tail is now
-W(25/26),V(26),V(27),W(28), i.e. the ratio is back in balance, so the next scheduled run should
-build a VALUE reel).
+Next type due: **WORKSHOP AD** (true sequence incl. the unlogged 29 Dec reel is now W(28),V(29),V(30)
+— two VALUE reels (29 Dec Duck.ai, 30 Dec Gemini Immersive Audio) have now run since the 28 Dec
+workshop ad, so the next scheduled run should build a WORKSHOP AD to restore the 2:1 ratio).
+
+### 2026-12-30 topic ranking (why Gemini Notebook's Immersive Audio Overviews won)
+Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start, per convention): latest
+post was **not** 28 Dec's workshop-ad reel as the log's own "next type due" note assumed — a reel
+posted 2026-12-29 ("Duck.ai", `DhhK-3GJpI-`, 183 views at check time) had no trace anywhere in this
+repo (no commit, no mp4, no log entry) — the fifth instance of this failure mode (see the reconstructed
+table row above and its note). Reconstructed it, then proceeded with VALUE as the correct next type
+(only one VALUE reel had actually run since the 28 Dec workshop ad, once Duck.ai is counted).
+
+Deep research (several extended WebSearch calls) across angles: new free AI tool launches in India
+(Dec 2026), free Gemini/ChatGPT feature rollouts in late Dec 2026, hidden/lesser-known free tools and
+tricks for students/professionals, obscure free developer tool launches this week, free AI resume/
+interview tools for India, Perplexity Comet's free-in-India status, free AI shopping assistants,
+Indian-made free AI assistants (Krutrim/Sarvam), and WhatsApp free AI feature updates. Ranked
+candidates:
+1. **Gemini Notebook's "Immersive Audio Overviews"** — CHOSEN. Confirmed via Google's own official
+   blog post (blog.google, dated 16 December 2026, by Kelly Lau-Kee, Group Product Manager for Gemini
+   Notebook): a new beta audio format that turns your notes/sources into a fully produced show with
+   customizable background music, sound effects, and multiple speakers, languages and accents (up to
+   10 speakers per independent coverage) — well beyond the original two-speaker "Deep Dive"/"Brief"
+   podcast format. Rolling out on web and mobile to users 18+ (TNW/Google), no plan restriction stated
+   in Google's own post — free, same as the base product. Chosen for strong visual/demo potential (a
+   notes-to-produced-show diagram, a 10-voice grid) and primary-source verification (Google's own blog,
+   not just secondary aggregators). **Caveat weighed, not a blocker:** this is a new *feature* of the
+   same Gemini Notebook product already covered in the 10 Nov reel (basic PDF→podcast/quiz) and a
+   13 Dec rejection flagged reusing the same tool "too soon" — but 51 days have passed since 10 Nov
+   (vs. 33 days in the 13 Dec case), and the new capability (produced music/SFX show, 10 voices/
+   accents/languages vs. a simple 2-voice podcast) is materially different, treated the same way the
+   15 Dec run treated Nano Banana 3 as distinct from the original Nano Banana — logged explicitly here
+   per the ranking-transparency rule so Vicky can flag it if he'd rather this count as a repeat.
+2. Gemini Notebook's new "Comic" mode (notes → multi-panel manga via Nano Banana 3, added to Studio
+   8 Dec 2026) — rejected: multiple sources confirm it is rolling out to Pro/Ultra subscribers first,
+   with no free-tier timeline given — would be a false "free tool" claim.
+3. Perplexity Comet free in India — rejected again (same recurring issue as many past runs): sources
+   directly conflict, with the most recent ones undated/unclear vs. older Pro-only-launch reports from
+   around September 2025 — still fails the "verify the claim is current" bar.
+4. Google's free Gemini Agent tab — rejected again: confirmed still NOT available in India (rollout
+   is US/Canada/Australia/South Korea only) — would be a false "free in India" claim, same reasoning as
+   the 21 Dec rejection.
+5. Sarvam AI's "Indus" app (free Indian multilingual voice AI assistant, 22 languages) — rejected:
+   free-tier details are murky/conflicting across sources (one guide says file uploads, free at launch
+   per press reports, are now listed under a ₹500 paid plan) — fails the claim-verification bar.
+Also checked and rejected: Google AI Plus free-for-students (Dec 31 2026 redemption deadline) — same
+underlying tool/topic as the already-posted 11 Nov reel, too close a repeat even with the new deadline
+urgency; Amazon Rufus / Flipkart Flippi AI shopping assistants — both well-established (mid-2025/
+Oct 2023), not a fresh launch, and a weaker hook for this audience than a creative/productivity tool;
+WhatsApp Business AI Agent — actually launched May 2026, not new, stale info being repackaged; Meta
+Muse WhatsApp and ChatGPT's GPT-Live-1.2 voice — both already posted (24 Dec, 27 Dec); Free Tools AI
+(45 browser utilities) and assorted dev tools (Kix Dev Tools, Loglane, Adyli) — too thin/self-published
+or too dev-niche for this account's general student/professional audience.
+
+### 2026-12-30 build notes (Gemini Notebook Immersive Audio Overviews reel)
+- Cast: student=Kore, teacher=Puck — both accepted on first try, no voice-name rejection/fallback
+  needed.
+- Workshop batch date used in the mandatory closing CTA: **9-10 January 2027** (Batch A, 2nd Saturday
+  of January) — computed live with Python's `datetime`/`calendar` (confirmed Dec 2026 Saturdays are
+  5/12/19/26, so both December batches had passed; Jan 2027 Saturdays are 2/9/16/23/30, so the 2nd
+  Saturday is 9 Jan), matching the 28 Dec run's independent computation.
+- TTS: exactly 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero
+  retries, zero fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 47.03s.
+- STT QA (`gemini-3.5-flash`, explicit anti-digit/pronoun-bias prompt): one transient read-timeout on
+  scene 1 cleared immediately on the `gemini-3.5-flash-lite` fallback; one transient 503 on scene 3
+  cleared on a retry of the primary model. All 7 transcripts matched the script in meaning — only the
+  documented cosmetic digit-normalization showed up ("सोलह" → "16", "दस" → "10", "नौ और दस" → "9 और
+  10", "एक सौ निन्यानवे" → "₹199"). Zero TTS regens needed.
+- Render: reused `renderer/explainer-duo/duo.py`'s whiteboard/characters/`diagram_workshop_cta`
+  unchanged, added four new diagram helpers — `diagram_notes_to_show` (notes/PDF icon → arrow →
+  produced-show badge with music-note/speaker/sfx-spark icons), `diagram_voices_showcase` (grid of 10
+  small mic-icon circles, "10 VOICES" label), `diagram_night_revision` (moon/headphone/soundwave-bars
+  icon row, "RAAT KO REVISION" / "LAMBI DRIVE" labels) and `diagram_comment_keyword` (speech bubble
+  "AUDIO" → arrow → DM/link badge) — committed to `main` separately from the reel itself. Contact-sheet
+  QA (mid+95%-mark frame per scene plus the cover frame, 15 frames) passed clean on the first pass — no
+  overlaps, captions stayed clear of character heads and the whiteboard, tab highlighting correct for
+  all 7 scenes via an explicit `TAB_MAP` (tabs: PODCAST/UPGRADE/SHOW/VOICES/CLASS).
+- Final mp4: `reels/2026-12-30-gemini-immersive-audio-duo.mp4`, commit `bf81a92` (renderer extension
+  committed separately as `2cc9e46`), pushed to both `main` and this session's dev branch
+  (`claude/vibrant-mendel-z14qxf`) **before** the Instagram publish call, per the established
+  convention to protect against the repeated "published but never logged" failure mode (now 5 cases:
+  9/11/14/16/29 Dec). 1080x1920, 30fps, 47.03s video vs. 47.03s audio (frames generated directly from
+  the joined audio's own duration end-to-end, no `-shortest` truncation risk), AAC audio present (mean
+  -21.3dB/max -5.4dB, no clipping). Music: synthesized I-V-vi-IV chord bed + light pluck melody, ducked
+  to 0.32 volume under the voice track via `ffmpeg amix`.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (the established
+  equivalent for this session's vidIQ toolset). vidIQ balance was 45/150 credits at the start of this
+  run (40/150 after the one 5-credit analytics pre-check call) — affordable throughout, no paid steps
+  beyond that one call.
+- Previous-reel performance check (run at the very start of this run, via
+  `vidiq_instagram_my_post_analytics`): the reconstructed 29 Dec "Duck.ai" reel (DhhK-3GJpI-) — 183
+  views, 2 likes, 1 share, 1 save, 45s duration, 13.1% avg watched, 63.8% skip rate at check time
+  (posted ~24h earlier) — one of the stronger recent openers by view count; 20 Dec "Gemini Computer
+  Use" (DhKEp7WBjWX) remained the strongest performer of the last two weeks at 388 views, 5 likes, 3
+  shares, 5 saves.
 
 ### 2026-12-28 topic ranking (why "New Year resolution accountability" won the workshop-ad hook)
 Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start, per convention):
