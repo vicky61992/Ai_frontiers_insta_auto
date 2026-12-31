@@ -877,6 +877,82 @@ def diagram_night_revision(im, cont):
 
     ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Bore nahi, radio show jaisa lagta hai', F(28, 'SemiBold'), RED)
 
+def diagram_year_flip(im, cont):
+    """'2026' grey card crossed by a turning page -> '2027' gold card, 'PEHLA BATCH' ribbon."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    GREY = (205, 205, 212)
+    cw, ch = 300, 260
+    gap = 60
+    lx = (cx0 + cx1) / 2 - gap / 2 - cw
+    rx = (cx0 + cx1) / 2 + gap / 2
+
+    rrect(d, [lx, midY - ch / 2, lx + cw, midY + ch / 2], 22, fill=(238, 238, 242), outline=GREY, width=5)
+    ctext(d, (lx + cw / 2, midY - 20), '2026', F(46, 'Black'), (150, 150, 158))
+    ctext(d, (lx + cw / 2, midY + 60), 'KHATAM', F(22, 'Bold'), (150, 150, 158))
+
+    rrect(d, [rx, midY - ch / 2, rx + cw, midY + ch / 2], 22, fill=(255, 247, 224), outline=GOLD, width=6)
+    ctext(d, (rx + cw / 2, midY - 30), '2027', F(50, 'Black'), NAVY)
+    rrect(d, [rx + 30, midY + 30, rx + cw - 30, midY + 78], 16, fill=GOLD)
+    ctext(d, (rx + cw / 2, midY + 54), 'PEHLA BATCH', F(20, 'Black'), NAVY)
+
+    ax0, ax1 = lx + cw + 8, rx - 8
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Confirm ho gaya!', F(28, 'ExtraBold'), GREEN)
+
+def diagram_first_mover_race(im, cont):
+    """One gold runner ahead ('JAN mein seekha') vs two grey runners behind ('MARCH tak sochte reh gaye')."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    GREY = (205, 205, 212)
+
+    def runner(cx, cy, col, lead=False):
+        d.ellipse([cx - 28, cy - 95, cx + 28, cy - 45], fill=col)
+        rrect(d, [cx - 22, cy - 45, cx + 22, cy + 35], 16, fill=col)
+        legoff = 22 if lead else 10
+        d.line([(cx - 8, cy + 30), (cx - legoff, cy + 85)], fill=col, width=14)
+        d.line([(cx + 8, cy + 30), (cx + legoff, cy + 85)], fill=col, width=14)
+        d.line([(cx - 20, cy - 10), (cx - 55 if lead else cx - 40, cy - 35)], fill=col, width=12)
+        d.line([(cx + 20, cy - 10), (cx + 55 if lead else cx + 40, cy + 10)], fill=col, width=12)
+
+    trackY = midY + 110
+    d.line([(cx0 + 20, trackY), (cx1 - 20, trackY)], fill=(180, 180, 188), width=5)
+
+    runner(cx0 + 150, midY - 20, GOLD, lead=True)
+    ctext(d, (cx0 + 150, midY + 120), 'JAN MEIN', F(20, 'ExtraBold'), NAVY)
+    ctext(d, (cx0 + 150, midY + 148), 'SEEKHA', F(20, 'ExtraBold'), NAVY)
+
+    runner(cx1 - 230, midY + 40, GREY)
+    runner(cx1 - 140, midY + 55, GREY)
+    ctext(d, (cx1 - 185, midY + 150), 'MARCH TAK', F(19, 'Bold'), (150, 150, 158))
+    ctext(d, (cx1 - 185, midY + 176), 'SOCHTE REH GAYE', F(17, 'Bold'), (150, 150, 158))
+
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Pehle shuru = poora saal aage', F(27, 'ExtraBold'), RED)
+
+def diagram_comment_ai(im, cont):
+    """Speech bubble 'AI' -> arrow -> DM/link icon badge (keyword-comment CTA for this topic)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bcx = cx0 + 220
+    speech_bubble(im, bcx, midY + 40, 'AI', F(34, 'Black'), w=200, h=100)
+    ctext(d, (bcx, midY + 110), 'COMMENT KARO', F(20, 'ExtraBold'), NAVY)
+
+    dcx = cx1 - 170
+    a1x0, a1x1 = bcx + 130, dcx - 70
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    d.ellipse([dcx - 60, midY - 60, dcx + 60, midY + 60], fill=BLUE, outline=WHITE, width=5)
+    d.line([(dcx - 26, midY - 6), (dcx + 10, midY - 6)], fill=WHITE, width=7)
+    d.polygon([(dcx + 10, midY - 22), (dcx + 10, midY + 10), (dcx + 30, midY - 6)], fill=WHITE)
+    ctext(d, (dcx, midY + 100), 'DM DETAILS', F(20, 'ExtraBold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Batch ki details seedha DM mein', F(28, 'ExtraBold'), GREEN)
+
 def diagram_comment_keyword(im, cont):
     """Speech bubble 'AUDIO' -> arrow -> DM/link icon badge."""
     d = ImageDraw.Draw(im, 'RGBA')
