@@ -953,6 +953,78 @@ def diagram_comment_ai(im, cont):
 
     ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Batch ki details seedha DM mein', F(28, 'ExtraBold'), GREEN)
 
+def diagram_model_upgrade(im, cont):
+    """Brain icon 'CLAUDE FREE' -> arrow -> 'SONNET 5.6' badge with a '21 DEC' date tag and a green FREE ribbon."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    micx = cx0 + 140
+    d.ellipse([micx - 65, midY - 90, micx + 65, midY + 40], fill=(205, 205, 212), outline=NAVY, width=5)
+    d.ellipse([micx - 35, midY - 60, micx + 5, midY - 10], fill=(205, 205, 212), outline=NAVY, width=3)
+    d.ellipse([micx, midY - 60, micx + 35, midY - 10], fill=(205, 205, 212), outline=NAVY, width=3)
+    ctext(d, (micx, midY + 78), 'CLAUDE FREE', F(22, 'Bold'), NAVY)
+
+    bcx = (cx0 + cx1) / 2 + 60
+    a1x0, a1x1 = micx + 80, bcx - 160
+    d.line([(a1x0, midY - 20), (a1x1 - 14, midY - 20)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 32), (a1x1 - 14, midY - 8), (a1x1, midY - 20)], fill=NAVY)
+
+    rrect(d, [bcx - 155, midY - 115, bcx + 155, midY + 95], 24, fill=(255, 247, 224), outline=GOLD, width=6)
+    ctext(d, (bcx, midY - 60), 'SONNET 5.6', F(30, 'Black'), NAVY)
+    ctext(d, (bcx, midY - 14), '21 DEC', F(24, 'ExtraBold'), RED)
+    rrect(d, [bcx - 90, midY + 30, bcx + 90, midY + 78], 16, fill=GREEN)
+    ctext(d, (bcx, midY + 54), 'FREE', F(26, 'Black'), WHITE)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Free plan ka naya default dimaag', F(28, 'SemiBold'), BLUE)
+
+def diagram_claude_uses(im, cont):
+    """Two cards: 'CODE CHECK' and 'DOC SAMJHO', both tagged FREE, joined by a plus sign."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2
+    cw, ch = 300, 260
+    gap = 60
+    lx = (cx0 + cx1) / 2 - gap / 2 - cw
+    rx = (cx0 + cx1) / 2 + gap / 2
+
+    rrect(d, [lx, midY - ch / 2, lx + cw, midY + ch / 2], 22, fill=(230, 245, 230), outline=GREEN, width=5)
+    d.rectangle([lx + cw / 2 - 55, midY - ch / 2 + 40, lx + cw / 2 + 55, midY - ch / 2 + 130], outline=NAVY, width=6)
+    d.line([(lx + cw / 2 - 35, midY - ch / 2 + 65), (lx + cw / 2 - 10, midY - ch / 2 + 65)], fill=GREEN, width=6)
+    d.line([(lx + cw / 2 - 35, midY - ch / 2 + 90), (lx + cw / 2 + 25, midY - ch / 2 + 90)], fill=GREEN, width=6)
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 70), 'CODE CHECK', F(24, 'ExtraBold'), NAVY)
+    ctext(d, (lx + cw / 2, midY + ch / 2 - 32), 'FREE', F(28, 'Black'), GREEN)
+
+    rrect(d, [rx, midY - ch / 2, rx + cw, midY + ch / 2], 22, fill=(230, 245, 230), outline=GREEN, width=5)
+    rrect(d, [rx + cw / 2 - 50, midY - ch / 2 + 35, rx + cw / 2 + 50, midY - ch / 2 + 130], 10, fill=WHITE, outline=NAVY, width=5)
+    for i in range(3):
+        yy = midY - ch / 2 + 55 + i * 22
+        d.line([(rx + cw / 2 - 30, yy), (rx + cw / 2 + 30, yy)], fill=(150, 150, 160), width=5)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 70), 'DOC SAMJHO', F(24, 'ExtraBold'), NAVY)
+    ctext(d, (rx + cw / 2, midY + ch / 2 - 32), 'FREE', F(28, 'Black'), GREEN)
+
+    plusx = (cx0 + cx1) / 2
+    d.line([(plusx - 22, midY), (plusx + 22, midY)], fill=NAVY, width=10)
+    d.line([(plusx, midY - 22), (plusx, midY + 22)], fill=NAVY, width=10)
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'JO PEHLE SIRF PAID MEIN THA', F(24, 'Bold'), RED)
+
+def diagram_comment_claude(im, cont):
+    """Speech bubble 'CLAUDE' -> arrow -> DM/link icon badge."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bcx = cx0 + 220
+    speech_bubble(im, bcx, midY + 40, 'CLAUDE', F(26, 'Black'), w=240, h=100)
+    ctext(d, (bcx, midY + 110), 'COMMENT KARO', F(20, 'ExtraBold'), NAVY)
+
+    dcx = cx1 - 170
+    a1x0, a1x1 = bcx + 135, dcx - 70
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    d.ellipse([dcx - 60, midY - 60, dcx + 60, midY + 60], fill=BLUE, outline=WHITE, width=5)
+    d.line([(dcx - 26, midY - 6), (dcx + 10, midY - 6)], fill=WHITE, width=7)
+    d.polygon([(dcx + 10, midY - 22), (dcx + 10, midY + 10), (dcx + 30, midY - 6)], fill=WHITE)
+    ctext(d, (dcx, midY + 100), 'DM LINK', F(20, 'ExtraBold'), NAVY)
+
 def diagram_comment_keyword(im, cont):
     """Speech bubble 'AUDIO' -> arrow -> DM/link icon badge."""
     d = ImageDraw.Draw(im, 'RGBA')
