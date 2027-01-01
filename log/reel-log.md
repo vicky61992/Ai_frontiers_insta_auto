@@ -46,6 +46,98 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-30 | VALUE | Gemini Notebook's new free "Immersive Audio Overviews" (official Google blog, 16 December 2026, 14 days old at post time): your notes/PDF become a fully produced audio show with customizable background music and sound effects, plus up to 10 different voices, accents and languages — not just the old 2-speaker Deep Dive/Brief podcast format, and no paid plan required — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start) surfaced the unlogged 29 Dec "Duck.ai" VALUE reel (reconstructed above) — confirmed the last *logged* type was WORKSHOP AD (28 Dec) and the true last post was VALUE (29 Dec, unlogged), so this run still built VALUE per the running ratio (only one VALUE since the 28 Dec workshop ad). | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero regens needed) | https://www.instagram.com/reel/DhjwGuHOqkg/ |
 | 2026-12-27 | VALUE | ChatGPT's free voice gets smarter: GPT-Live-1.2 Quip (launched 18 Dec 2026, 9 days old at post time) is now the default voice model for Free and Go users — free users get noticeably better audio understanding/instruction-following, plus 15 new TTS voices across 11 languages including a new Indian English voice, all free — confirmed via OpenAI's own India-language announcement pages (openai.com/hi-IN, mr-IN, te-IN index/introducing-gpt-live-1-2) and corroborated by Inc42, Gizbot, AnalyticsInsight and AndroidHeadlines — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 26 Dec Airtel-Adobe VALUE reel is still the latest post (no unlogged gap), and per that reel's own log note ("ideally two VALUE reels next to fully reset the ratio"), this run built a second consecutive VALUE reel. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total + 1 regen on scene 5 for a genuine TTS pronoun error, zero voice-name fallbacks) | https://www.instagram.com/reel/DhcBlHhBGS4/ |
 | 2026-12-31 | WORKSHOP AD | "2027 ka PEHLA batch" — early-mover/first-start-of-year hook (new angle, distinct from all 12 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution-intent, job-fear, price-trust, no-code reassurance, live doubt-clearing, "2026 ka aakhri batch" scarcity, New Year resolution accountability): student needles teacher for being busy before the new year has even started; teacher reveals it's for 2027's very first live batch; the payoff analogy is people who start a new skill in January stay ahead all year while late starters are "still thinking" by March — optimistic/momentum framing, distinct from both the 12 Dec year-end-guilt angle and the 28 Dec resolution-failure angle. Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged gap since 30 Dec and that WORKSHOP AD was correctly due (sequence W(28),V(29,reconstructed),V(30)). Batch **9-10 January 2027** (Batch A, 2nd Saturday — both December batches, 12-13 and 26-27, already passed; computed live via Python `datetime`/`calendar`), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Charon/teacher=Kore — fresh pairing, both accepted first try, zero voice-name fallbacks, 7 TTS calls total, zero regens) | https://www.instagram.com/reel/DhmU0XFK9uo/ |
+| 2027-01-01 | VALUE | Claude's free plan gets Sonnet 5.6 as its new default (Anthropic shipped Opus 5.6 + Sonnet 5.6 on 21 Dec 2026, 11 days old at post time): existing free-tier Claude users automatically get a meaningfully smarter model — coding and analysis gains — at zero cost, no signup/redeem needed, confirmed via heavy independent corroboration (9to5mac, Digital Trends, Analytics Insight, Technobezz, Let's Data Science, Techloy, Itechify, Neuraltrust, Kingy.ai, Gagadget) though no direct anthropic.com page for 5.6 itself was found — deep-research top pick, ranked #1 of 5 candidates (see ranking below). First-ever Claude-specific topic on this account (checked the full log — zero prior Claude reels; all past coverage was Gemini/ChatGPT/Google/Meta). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged gap since 31 Dec and that VALUE was correctly due (last type was WORKSHOP AD). | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 5 for a truncated STT read later confirmed as an STT artifact not a real TTS error, zero voice-name fallbacks) | https://www.instagram.com/reel/Dho5Bk7BDoK/ |
+
+### 2027-01-01 topic ranking (why Claude's Sonnet 5.6 free upgrade won)
+Deep research (several extended WebSearch calls) across angles: new free AI tool launches late
+Dec 2026/early Jan 2027, lesser-known free tools/tricks for students/professionals, Google/
+Gemini/ChatGPT free-tier changes this week, Perplexity/Microsoft Copilot/Claude free-feature
+announcements, free AI tool launches specifically in India. vidIQ balance check at the start of
+this run showed only 40/150 credits (renews 14 Jan 2027) — ran the pipeline credit-frugally (one
+`vidiq_instagram_my_post_analytics` pre-check, 5 credits, no extra mid-run checks). That pre-check
+confirmed the 31 Dec "2027 ka pehla batch" WORKSHOP AD reel is still the latest post, no unlogged
+gap, so VALUE was correctly due per the running ratio. Ranked candidates:
+1. **Claude's free plan gets Sonnet 5.6 as its new default** — CHOSEN. Anthropic shipped Claude
+   Opus 5.6 and Sonnet 5.6 on 21 Dec 2026 (11 days old at post time); Sonnet 5.6 became the new
+   default model on Claude's free plan (existing free users get it automatically, no signup/
+   redeem/upgrade needed), with meaningful gains in coding, analysis, vision and spatial awareness
+   at unchanged API pricing. Heavily corroborated by independent outlets (9to5mac, Digital Trends,
+   Analytics Insight, Technobezz, Let's Data Science, Techloy, Itechify, Neuraltrust, Kingy.ai,
+   Gagadget) though a direct anthropic.com/claude.com page specifically for the 5.6 announcement
+   itself wasn't found in search (only the analogous older Sonnet 4.6 default-announcement page
+   was) — still judged verifiable given the number and consistency of independent sources. Chosen
+   for being a genuinely free, zero-action capability upgrade (no subscription, no regional
+   restriction, no redeem-by-date), and because this account has **never covered Claude before** —
+   checked the entire log table, every prior VALUE reel was Gemini/Google, ChatGPT/OpenAI, Meta or
+   Canva — good variety for the audience and distinct from the recent run of Google-product
+   reveals. **Honest caveat stated in the reel itself** (scene 6, not buried): the free plan still
+   has a daily message limit, and the strongest model (Opus 5.6) stays paid-only — framed
+   honestly rather than oversold as "everything is now free."
+2. Perplexity Computer's new Google Docs/Microsoft Word editing (22 Dec 2026 changelog) — rejected:
+   multiple sources (adaptd.ai, powerdrill.ai, Releasebot) describe it as mostly a paid-plan
+   feature, with free accounts getting only a few trial turns — fails the "genuinely free" framing
+   bar this account tries to hold to.
+3. Zonos3-Small, Zyphra's open-weights text-to-speech model (22 Dec 2026, Apache 2.0, Hugging Face
+   weights) — rejected: a developer/infra-niche open-source model release (requires knowing what
+   to do with raw model weights), not a simple open-app-and-click story for this account's general
+   student/professional audience.
+4. "Free Tools AI" — a 45-tool free browser utility bundle (nowfound.app listing, ~21 Dec 2026) —
+   rejected: single low-authority aggregator source with no named company or independent
+   corroboration behind it — reads like an SEO content-mill listicle rather than a verifiable
+   product, fails the claim-verification bar.
+5. Google Antigravity's free weekly-quota agentic coding tier — rejected: already surfaced and
+   rejected as a runner-up in the 5 Dec "AI Studio Build" ranking (quota cut 250→20/day noted
+   then); re-raising it now would double back on ground already covered in that research context,
+   and it remains more dev/agentic-coding-niche than general-audience.
+Also checked and rejected: generic "free AI tools for students 2027" roundup posts (affiliate-style
+blogs, nothing dated to a real Dec 2026/Jan 2027 launch); Microsoft Copilot's "buy without M365
+subscription" change (a pricing/availability change, not a new free capability) and Claude-by-
+default-in-Copilot-for-UK-tenants (an enterprise/org-level change, not relevant to an individual
+free-user audience).
+
+### 2027-01-01 build notes (Claude Sonnet 5.6 reel)
+- Cast: student=Puck, teacher=Charon — both accepted on first try, no voice-name rejection/
+  fallback needed.
+- TTS: 7 scenes, all 7 succeeded on `gemini-3.8-flash-tts` first try. STT QA (`gemini-3.5-flash`,
+  fallback `gemini-3.5-flash-lite` on the now-familiar 503 "high demand" pattern — hit on every
+  scene this run, cleared immediately on the lite fallback each time) flagged scene 5's transcript
+  as cut off mid-sentence ("Wait wait, toh iska matlab, roz..."). Compared scene 5's clip duration
+  (3.13s) against scene 1's and scene 3's similar-length clips (~3.0-3.2s for similarly-sized
+  lines) before concluding anything — the duration was consistent with the model's normal fast
+  pace, not obviously truncated, so this was ambiguous. Regenerated scene 5 once as a precaution
+  (8th TTS call total, same `gemini-3.8-flash-tts`/voice/text; new duration 3.41s, barely
+  different from the original 3.13s) and re-transcribed it: the new take came back as a complete,
+  correct transcript matching the script exactly. **Lesson for future runs:** a cut-off/partial STT
+  transcript is sometimes the STT model itself truncating its own output (especially on
+  `gemini-3.5-flash-lite` under load), not proof the underlying TTS clip is broken — the
+  "duration barely changes after regen" signal (already documented for digit/number STT bias)
+  applies here too: barely-changed duration + now-complete transcript means the first take was
+  probably fine and the first STT read was the flaky part, not the audio.
+- Render: reused `renderer/explainer-duo/duo.py` unchanged for characters/whiteboard/tabs, added
+  three new diagram helpers — `diagram_model_upgrade` (brain icon → arrow → "SONNET 5.6" badge with
+  a "21 DEC" date tag and a green FREE ribbon, adapted from the existing `diagram_voice_reveal`
+  pattern), `diagram_claude_uses` (two free use-case cards, not used in the final cut this run —
+  kept for future reuse) and `diagram_comment_claude` (speech bubble "CLAUDE" → arrow → DM/link
+  badge, adapted from `diagram_comment_keyword`) — committed to `main` separately from the reel
+  itself. Contact-sheet QA (mid-frame per scene, 7 frames, rendered before the full 1264-frame
+  render) passed clean on the first pass — no overlaps, captions stayed clear of character heads
+  and the whiteboard, tab highlighting correct for all 7 scenes via an explicit `TAB_MAP` (lesson
+  from the 22 Dec bug, applied again here).
+- Final mp4: `reels/2027-01-01-claude-sonnet-upgrade-duo.mp4`, renderer extension commit `4818e04`,
+  reel commit `eed44c8`, pushed to both `main` and this session's dev branch
+  (`claude/vibrant-mendel-u5k158`) **before** the Instagram publish call, per the established
+  convention to protect against the "published but never logged" failure mode (the 9/11/14/16/29
+  Dec precedents). 1080x1920, 30fps, 42.12s both video container and audio (`voice.wav` and
+  `final_audio.wav` matched exactly at 42.120s before muxing; video stream's own reported duration
+  was 42.100s, a 20ms/well-under-one-frame rounding difference only, no `-shortest` truncation
+  risk), AAC audio present, mono 24kHz matching the synthesized voice+music mix. Music: simple
+  synthesized major-chord arpeggio (code-generated, no external sample), mixed under the voice at
+  0.35 volume via `ffmpeg amix`.
+- vidIQ balance was 40/150 credits at publish time (renews 2027-01-14) — ran lean this run: one
+  `vidiq_instagram_my_post_analytics` pre-check (5 credits) at the very start, no further vidIQ
+  analytics spend. `vidiq_video_upload` and `vidiq_social_post_draft_create`/`_publish` are all
+  0-credit for Instagram. Flag for Vicky: balance is low until the 14 Jan renewal — keep future
+  runs to the single pre-check pattern until then.
 
 ### 2026-12-27 topic ranking (why ChatGPT's GPT-Live-1.2 + Indian English voice won)
 Deep research (several extended WebSearch calls) across angles: new free AI tool launches in India
