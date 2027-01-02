@@ -1045,3 +1045,123 @@ def diagram_comment_keyword(im, cont):
     ctext(d, (dcx, midY + 100), 'DM LINK', F(20, 'ExtraBold'), NAVY)
 
     ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'Bilkul FREE hai', F(28, 'ExtraBold'), GREEN)
+
+def diagram_app_juggle(im, cont):
+    """Three scattered app icons (photo/video/mic), tilted and overlapping, with a red 'X jhanjhat' mark -> arrow -> a single question mark."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    GREY = (205, 205, 212)
+    centers = [(-170, -40, -12), (0, 30, 8), (170, -20, -6)]
+    labels = ['PHOTO', 'VIDEO', 'AUDIO']
+    cxm = (cx0 + cx1) / 2
+    for (dx, dy, rot), label in zip(centers, labels):
+        bx, by = cxm + dx, midY + dy
+        bw, bh = 150, 150
+        rrect(d, [bx - bw / 2, by - bh / 2, bx + bw / 2, by + bh / 2], 22, fill=WHITE, outline=GREY, width=5)
+        if label == 'PHOTO':
+            d.polygon([(bx - 35, by + 30), (bx - 5, by - 15), (bx + 30, by + 30)], fill=(90, 140, 90))
+            d.ellipse([bx + 10, by - 40, bx + 38, by - 12], fill=GOLD)
+        elif label == 'VIDEO':
+            rrect(d, [bx - 35, by - 25, bx + 15, by + 25], 8, fill=RED)
+            d.polygon([(bx + 15, by - 18), (bx + 15, by + 18), (bx + 42, by)], fill=RED)
+        else:
+            d.rectangle([bx - 14, by - 35, bx + 14, by + 10], fill=NAVY)
+            d.ellipse([bx - 14, by - 45, bx + 14, by - 17], fill=NAVY)
+            d.line([(bx, by + 10), (bx, by + 35)], fill=NAVY, width=6)
+        ctext(d, (bx, by + bh / 2 + 24), label, F(20, 'Bold'), (120, 120, 130))
+    ctext(d, (cxm, cy1 - 30), 'Itna jhanjhat?!', F(32, 'ExtraBold'), RED)
+
+def diagram_dreamlab_reveal(im, cont):
+    """Canva 'C' badge -> arrow -> 'DREAM LAB' badge with FREE ribbon and 3 tiny media icons."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    CANVA_PURPLE = (124, 77, 255)
+    ccx = cx0 + 170
+    d.ellipse([ccx - 95, midY - 95, ccx + 95, midY + 95], fill=CANVA_PURPLE, outline=WHITE, width=6)
+    ctext(d, (ccx, midY), 'Canva', F(34, 'Black'), WHITE)
+    ctext(d, (ccx, midY + 125), 'CANVA', F(22, 'Bold'), NAVY)
+
+    dcx = cx1 - 210
+    ax0, ax1 = ccx + 105, dcx - 130
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=8)
+    d.polygon([(ax1 - 14, midY - 16), (ax1 - 14, midY + 16), (ax1, midY)], fill=NAVY)
+
+    rrect(d, [dcx - 130, midY - 95, dcx + 130, midY + 95], 26, fill=NAVY, outline=GOLD, width=5)
+    ctext(d, (dcx, midY - 20), 'DREAM', F(30, 'Black'), WHITE)
+    ctext(d, (dcx, midY + 22), 'LAB', F(30, 'Black'), GOLD)
+    rrect(d, [dcx - 70, midY + 60, dcx + 70, midY + 100], 16, fill=GREEN)
+    ctext(d, (dcx, midY + 80), 'FREE', F(20, 'Black'), WHITE)
+    ctext(d, (dcx, midY + 125), 'image + video + audio', F(20, 'SemiBold'), NAVY)
+
+def diagram_models_grid(im, cont):
+    """Grid of model-name chips (Seedance, Kling, ElevenLabs + more) under a '15+ MODELS' label."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    names = ['SEEDANCE', 'KLING', 'ELEVENLABS', 'MINIMAX', '+ 11 MORE']
+    cxm = (cx0 + cx1) / 2
+    ctext(d, (cxm, cy0 + 40), '15+ AI MODELS', F(34, 'Black'), NAVY)
+    chip_w, chip_h, gap = 260, 64, 16
+    cols = 2
+    startY = cy0 + 100
+    for i, name in enumerate(names):
+        row, col = divmod(i, cols)
+        if i == len(names) - 1 and len(names) % cols == 1:
+            x = cxm - chip_w / 2
+        else:
+            x = cxm - chip_w - gap / 2 + col * (chip_w + gap)
+        y = startY + row * (chip_h + gap)
+        hl = name in ('SEEDANCE', 'KLING', 'ELEVENLABS')
+        rrect(d, [x, y, x + chip_w, y + chip_h], 16, fill=GOLD if hl else (230, 230, 238), outline=NAVY, width=3)
+        ctext(d, (x + chip_w / 2, y + chip_h / 2), name, F(22, 'ExtraBold'), NAVY if hl else (120, 120, 130))
+    ctext(d, (cxm, cy1 - 26), 'Video, image, audio — sab ek jagah', F(26, 'SemiBold'), BLUE)
+
+def diagram_prompt_to_output(im, cont):
+    """Prompt text box -> arrow -> three output badges (image/video/audio)."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    pw, ph = 280, 220
+    px0 = cx0 + 20
+    rrect(d, [px0, midY - ph / 2, px0 + pw, midY + ph / 2], 22, fill=WHITE, outline=NAVY, width=5)
+    ctext(d, (px0 + pw / 2, midY - 50), '"ek cat ka', F(22, 'Bold'), NAVY)
+    ctext(d, (px0 + pw / 2, midY - 14), 'video banao"', F(22, 'Bold'), NAVY)
+    ctext(d, (px0 + pw / 2, midY + 60), 'PROMPT', F(20, 'ExtraBold'), (120, 120, 130))
+
+    outx = cx1 - 150
+    ax0, ax1 = px0 + pw + 20, outx - 100
+    d.line([(ax0, midY), (ax1 - 14, midY)], fill=NAVY, width=7)
+    d.polygon([(ax1 - 14, midY - 14), (ax1 - 14, midY + 14), (ax1, midY)], fill=NAVY)
+
+    labels = ['IMAGE', 'VIDEO', 'AUDIO']
+    colors = [GOLD, RED, BLUE]
+    sp = 95
+    starty = midY - sp
+    for i, (lab, col) in enumerate(zip(labels, colors)):
+        y = starty + i * sp
+        d.ellipse([outx - 42, y - 42, outx + 42, y + 42], fill=col, outline=WHITE, width=4)
+        ctext(d, (outx, y), lab[0], F(28, 'Black'), WHITE)
+        ctext(d, (outx + 70, y), lab, F(20, 'ExtraBold'), NAVY)
+    ctext(d, ((cx0 + cx1) / 2, cy1 - 20), 'Model choose karo, seedha ban jaaye', F(26, 'SemiBold'), GREEN)
+
+def diagram_comment_dreamlab(im, cont):
+    """Speech bubble 'DREAMLAB' -> arrow -> DM/link badge, plus a small 'FREE (limited quota)' note."""
+    d = ImageDraw.Draw(im, 'RGBA')
+    cx0, cy0, cx1, cy1 = cont
+    midY = (cy0 + cy1) / 2 - 10
+    bcx = cx0 + 220
+    speech_bubble(im, bcx, midY + 40, 'DREAMLAB', F(26, 'Black'), w=260, h=100)
+    ctext(d, (bcx, midY + 110), 'COMMENT KARO', F(20, 'ExtraBold'), NAVY)
+
+    dcx = cx1 - 170
+    a1x0, a1x1 = bcx + 160, dcx - 70
+    d.line([(a1x0, midY), (a1x1 - 14, midY)], fill=NAVY, width=6)
+    d.polygon([(a1x1 - 14, midY - 12), (a1x1 - 14, midY + 12), (a1x1, midY)], fill=NAVY)
+
+    d.ellipse([dcx - 60, midY - 60, dcx + 60, midY + 60], fill=BLUE, outline=WHITE, width=5)
+    d.line([(dcx - 26, midY - 6), (dcx + 10, midY - 6)], fill=WHITE, width=7)
+    d.polygon([(dcx + 10, midY - 22), (dcx + 10, midY + 10), (dcx + 30, midY - 6)], fill=WHITE)
+    ctext(d, (dcx, midY + 100), 'DM LINK', F(20, 'ExtraBold'), NAVY)
+
+    ctext(d, ((cx0 + cx1) / 2, cy0 + 26), 'FREE plan — quota limited', F(26, 'ExtraBold'), GREEN)
