@@ -46,7 +46,127 @@ Rule: 2 VALUE Reels : 1 WORKSHOP AD Reel. Never repeat a topic.
 | 2026-12-30 | VALUE | Gemini Notebook's new free "Immersive Audio Overviews" (official Google blog, 16 December 2026, 14 days old at post time): your notes/PDF become a fully produced audio show with customizable background music and sound effects, plus up to 10 different voices, accents and languages — not just the old 2-speaker Deep Dive/Brief podcast format, and no paid plan required — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` (run at the very start) surfaced the unlogged 29 Dec "Duck.ai" VALUE reel (reconstructed above) — confirmed the last *logged* type was WORKSHOP AD (28 Dec) and the true last post was VALUE (29 Dec, unlogged), so this run still built VALUE per the running ratio (only one VALUE since the 28 Dec workshop ad). | Posted (fully automated, no approval step, student=Kore/teacher=Puck, 7 TTS calls total, zero voice-name fallbacks, zero regens needed) | https://www.instagram.com/reel/DhjwGuHOqkg/ |
 | 2026-12-27 | VALUE | ChatGPT's free voice gets smarter: GPT-Live-1.2 Quip (launched 18 Dec 2026, 9 days old at post time) is now the default voice model for Free and Go users — free users get noticeably better audio understanding/instruction-following, plus 15 new TTS voices across 11 languages including a new Indian English voice, all free — confirmed via OpenAI's own India-language announcement pages (openai.com/hi-IN, mr-IN, te-IN index/introducing-gpt-live-1-2) and corroborated by Inc42, Gizbot, AnalyticsInsight and AndroidHeadlines — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 26 Dec Airtel-Adobe VALUE reel is still the latest post (no unlogged gap), and per that reel's own log note ("ideally two VALUE reels next to fully reset the ratio"), this run built a second consecutive VALUE reel. | Posted (fully automated, no approval step, student=Kore/teacher=Charon, 7 TTS calls total + 1 regen on scene 5 for a genuine TTS pronoun error, zero voice-name fallbacks) | https://www.instagram.com/reel/DhcBlHhBGS4/ |
 | 2026-12-31 | WORKSHOP AD | "2027 ka PEHLA batch" — early-mover/first-start-of-year hook (new angle, distinct from all 12 earlier workshop-ad hooks: generic launch, 3D/pizza-price, weekend/calendar, YouTube dekhna-vs-karna, Reels dekhna-vs-banana, year-end FOMO/resolution-intent, job-fear, price-trust, no-code reassurance, live doubt-clearing, "2026 ka aakhri batch" scarcity, New Year resolution accountability): student needles teacher for being busy before the new year has even started; teacher reveals it's for 2027's very first live batch; the payoff analogy is people who start a new skill in January stay ahead all year while late starters are "still thinking" by March — optimistic/momentum framing, distinct from both the 12 Dec year-end-guilt angle and the 28 Dec resolution-failure angle. Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged gap since 30 Dec and that WORKSHOP AD was correctly due (sequence W(28),V(29,reconstructed),V(30)). Batch **9-10 January 2027** (Batch A, 2nd Saturday — both December batches, 12-13 and 26-27, already passed; computed live via Python `datetime`/`calendar`), 6-9 PM IST, ₹199 (reg ₹599). | Posted (fully automated, no approval step, student=Charon/teacher=Kore — fresh pairing, both accepted first try, zero voice-name fallbacks, 7 TTS calls total, zero regens) | https://www.instagram.com/reel/DhmU0XFK9uo/ |
+| 2027-01-02 | VALUE | Canva's revamped Dream Lab — free AI studio combining 15+ image/video/audio generation models in one place (Seedance, Kling, ElevenLabs Music/Sound Effects, MiniMax and more), relaunched 15-16 Dec 2026, open on Canva's Free plan (limited AI quota; some premium "crown" models need Pro/Business) — deep-research top pick, ranked #1 of 5 candidates (see ranking below). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed the 1 Jan "Claude Sonnet 5.6" VALUE reel is still the latest post, no unlogged gap, and per the established W,V,V pattern (W-31Dec, V-1Jan, **V-2Jan**) this second VALUE reel was correctly due. | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 7 TTS calls total, zero voice-name fallbacks, zero TTS regens — one STT discrepancy on scene 3 traced to the flash-lite fallback dropping the word "AI", confirmed as an STT artifact not a TTS error once re-checked on the primary model) | https://www.instagram.com/reel/Dhrehfxpun9/ |
 | 2027-01-01 | VALUE | Claude's free plan gets Sonnet 5.6 as its new default (Anthropic shipped Opus 5.6 + Sonnet 5.6 on 21 Dec 2026, 11 days old at post time): existing free-tier Claude users automatically get a meaningfully smarter model — coding and analysis gains — at zero cost, no signup/redeem needed, confirmed via heavy independent corroboration (9to5mac, Digital Trends, Analytics Insight, Technobezz, Let's Data Science, Techloy, Itechify, Neuraltrust, Kingy.ai, Gagadget) though no direct anthropic.com page for 5.6 itself was found — deep-research top pick, ranked #1 of 5 candidates (see ranking below). First-ever Claude-specific topic on this account (checked the full log — zero prior Claude reels; all past coverage was Gemini/ChatGPT/Google/Meta). Pre-build check of `vidiq_instagram_my_post_analytics` confirmed no unlogged gap since 31 Dec and that VALUE was correctly due (last type was WORKSHOP AD). | Posted (fully automated, no approval step, student=Puck/teacher=Charon, 8 TTS calls total incl. 1 regen on scene 5 for a truncated STT read later confirmed as an STT artifact not a real TTS error, zero voice-name fallbacks) | https://www.instagram.com/reel/Dho5Bk7BDoK/ |
+
+### 2027-01-02 topic ranking (why Canva Dream Lab won)
+vidIQ balance check at the start of this run showed only 35/150 credits (renews 14 Jan 2027) — ran
+credit-frugally: one `vidiq_instagram_my_post_analytics` pre-check (5 credits, also reused for the
+"previous reel" performance line below, no second call needed) and zero other paid vidIQ calls. That
+pre-check confirmed the 1 Jan "Claude Sonnet 5.6" VALUE reel is still the latest post, no unlogged
+gap — safe to proceed, and VALUE was the correct type per the established W(31),V(1),V(2) pattern.
+
+Deep research (many extended WebSearch calls) across several angles: new free AI tool launches in
+January 2027, Google/Gemini free-tier changes in India, lesser-known free tools/tricks for students
+and professionals, ChatGPT/OpenAI free-tier changes, Microsoft Copilot/Grok/WhatsApp Meta AI updates,
+free AI resume/interview tools, Samsung Galaxy AI, Google Translate, Duolingo, CapCut and Canva
+updates. Most candidates found this run were weaker than usual (several searches turned up only
+stale/undated roundup blogs, a dev-engineer-only Google/Kaggle course, or offers with expired claim
+windows) — ranked candidates:
+1. **Canva's revamped Dream Lab** — CHOSEN. Canva relaunched Dream Lab around 15-16 Dec 2026 (per
+   multiple independent outlets: Storyboard18, Zeebiz, dtptips, chatgate.ai, pivotnews, explainx.ai,
+   world-today-news, cut.pro — strong multi-source corroboration, 17-18 days old at post time): one
+   studio combining 15+ AI models for image, video and audio generation, letting you pick the engine
+   yourself (named models include Seedance 2.0/2.5, Kling 4.0 Flash, MiniMax H3 Max for video, plus
+   ElevenLabs Eleven Music/Sound Effects and MiniMax Music 2.6 for audio). Confirmed open to Canva's
+   Free plan (not just Pro/Business), though free-plan AI generation quota is limited and
+   crown-marked premium models need a paid tier — stated honestly in the reel (scene 6) rather than
+   oversold as unlimited. Chosen for strong audience fit (Canva is already well-known to this
+   account's audience from the 9/14 Dec "Cora" reels), excellent visual/demo potential (prompt → pick
+   model → image/video/audio output maps directly to a clean diagram), and because it's a materially
+   different Canva capability from the already-posted Cora reels (Cora = one-line-prompt agent that
+   builds a finished design; Dream Lab = a multi-model raw generation studio) — not a topic repeat.
+2. Google & Kaggle's free "5-Day AI Evaluation Intensive" course (Jan 25-29 2027, confirmed via
+   Google's own blog.google announcement + Forbes) — rejected: explicitly aimed at developers/AI
+   engineers who have already shipped an agent, too technical/dev-niche for this account's general
+   student/professional audience (same rejection pattern as past GitHub Copilot/Hermes Agent/DeepWiki
+   rejections).
+3. Duolingo's AI Video Call feature — rejected: moved from Max to the paid Super tier during 2026,
+   and the one known free route (an Airtel Thanks 12-month Super bundle) had a claim window that
+   closed 2 Dec 2026 — no confirmed free access remains for a general audience.
+4. Gemini for Home's new "Saved info" feature (confirmed via Google's own Dec 2026 recap blog) —
+   rejected: requires owning a Google Home/Nest smart-speaker device, too narrow a hardware
+   prerequisite for this account's general Indian student/professional audience.
+5. Sora (OpenAI's AI video app) — rejected: still not confirmed available in India as of the most
+   recent sources found, and free-tier access is unclear (appears tied to ChatGPT Plus/Pro) — fails
+   both the India-availability and "genuinely free" bars.
+Also checked and rejected: Gemini Tasks' shopping/booking expansion (same underlying tool/launch
+window as the already-posted 20 Nov "Gemini Tasks" reel, too close a repeat); Grok, WhatsApp/Meta AI,
+Microsoft Copilot, Samsung Galaxy AI, Google Translate and CapCut — no verifiable new free-tier launch
+specifically dated to Dec 2026/Jan 2027 turned up for any of them in this run's searches; a free,
+open-source non-AI proofreader ("Harper") — explicitly positioned as a non-AI alternative, fails the
+"AI tool" framing this account covers; several India-made AI platforms (Atomesus AI etc.) — rejected
+on weak/conflicting single-source pricing claims, same bar that has excluded similar candidates in
+past runs.
+
+**Next type due: WORKSHOP AD** (sequence is now W(31),V(1),V(2) — two VALUE reels have now run since
+the 31 Dec workshop ad, completing the 2:1 ratio, so the next scheduled run should build a WORKSHOP
+AD reel with a fresh, non-repeated hook angle).
+
+### 2027-01-02 build notes (Canva Dream Lab reel)
+- Cast: student=Puck, teacher=Charon — both accepted on first try, no voice-name rejection/fallback
+  needed.
+- TTS: 7 scenes, 7 calls total, all succeeded on `gemini-3.8-flash-tts` first try — zero retries, zero
+  fallback to `gemini-2.5-flash-preview-tts` needed. Joined `voice.wav` = 56.84s (15ms fades, 0.4s
+  gaps, ~25s between calls as instructed — no pre-flight/smoke-test calls made, exactly 7 calls
+  against the daily cap).
+- STT QA (`gemini-3.5-flash`, explicit anti-digit/pronoun-bias prompt, fallback
+  `gemini-3.5-flash-lite` on 503s): scenes 1, 2, 4, 6, 7 transcribed cleanly on first try (scene 2 hit
+  one transient 503, cleared on the flash-lite fallback); scene 7 used the flash-lite fallback
+  directly after two primary-model 503s, transcript matched the script exactly (only the usual
+  cosmetic digit-normalization: "नौ और दस" → "9 और 10", "एक सौ निन्यानवे" → "₹199"). Scene 3's
+  flash-lite-fallback transcript dropped the word "AI" ("kaunsa hi yeh kaam karta hai" instead of
+  "kaunsa AI kaam karta hai") — per the documented lesson on trusting flash-lite meaning-level
+  discrepancies, re-checked the same clip on the primary model after a ~45s wait rather than
+  regenerating; the primary model's transcript matched the script exactly, confirming the dropped
+  word was a flash-lite transcription artifact, not a genuine TTS error. Zero TTS regens needed this
+  run (all 7 scenes kept their original take).
+- Render: reused `renderer/explainer-duo/duo.py`'s whiteboard/characters/`diagram_workshop_cta`/
+  `diagram_comment_keyword` pattern unchanged, added five new diagram helpers — `diagram_app_juggle`
+  (three scattered photo/video/audio app icons, "Itna jhanjhat?!" caption), `diagram_dreamlab_reveal`
+  (Canva badge → arrow → "DREAM LAB" badge with a FREE ribbon), `diagram_models_grid` (chip grid of
+  SEEDANCE/KLING/ELEVENLABS/MINIMAX/+11 MORE under a "15+ AI MODELS" label, reused across scenes 3 and
+  4 which share the MODELS tab), `diagram_prompt_to_output` (prompt box → arrow → image/video/audio
+  output badges) and `diagram_comment_dreamlab` (speech bubble "DREAMLAB" → arrow → DM/link badge,
+  plus a "FREE plan — quota limited" honest-caveat line) — committed to `main`'s dev branch separately
+  from the reel itself. Contact-sheet QA (mid+end frame per scene plus the cover frame, 15 frames)
+  caught one bug on the first pass: an emoji (😫) in `diagram_app_juggle`'s caption rendered as a
+  garbled, rotated tofu glyph because the Inter font used by this renderer has no emoji glyphs —
+  removed the emoji (kept the plain "Itna jhanjhat?!" text) and re-rendered; the re-rendered contact
+  sheet and two additional full-resolution spot-checks (scene 2 reveal, scene 7 CTA) came back clean
+  — no overlaps, no cutoffs, captions stayed clear of character heads and the whiteboard, tab
+  highlighting correct for all 7 scenes via an explicit `TAB_MAP`. **Lesson for future runs:** avoid
+  emoji characters inside `ctext()`/PIL-drawn diagram text in this renderer — the Inter font family in
+  use has no emoji coverage and PIL falls back to a garbled rotated glyph instead of silently
+  skipping it; emoji are fine in captions/diagram labels only via the caption pill's Latin text where
+  this hasn't been an issue so far (not tested this run, flagging as a thing to watch).
+- Final mp4: `reels/2027-01-02-canva-dreamlab-duo.mp4`, reel commit `9826d3a` (renderer extension
+  committed separately as `c2847f5`). **Branch note:** this session's environment explicitly
+  restricted git pushes to only the `claude/vibrant-mendel-sccrqk` branch ("push to no other branch
+  without explicit permission") — unlike most past runs, this run did **not** push to `main`, only to
+  that dev branch, and the GitHub raw URL used for the vidIQ upload/Instagram publish pointed at that
+  branch instead of `main` (confirmed reachable via a direct HTTPS check before uploading). Flagging
+  for Vicky: if the repo's `main` branch is meant to always carry the latest reel, this run's commits
+  will need merging into `main` separately, since this session could not push there itself.
+  1080x1920, 30fps, 56.83s video vs. 56.84s audio (7ms sub-frame rounding only, frames generated
+  directly from the joined audio's own duration end-to-end, no `-shortest` truncation risk), AAC audio
+  present (mean -24.0dB/max -7.4dB, no clipping). Music: synthesized I-V-vi-IV chord bed + light pluck
+  melody, mixed under the voice at 0.32 volume via `ffmpeg amix`.
+- Published via `vidiq_social_post_draft_create` + `vidiq_social_post_publish` (postId
+  `7bac8617-86a9-47b6-a0ca-50f2a36885bb`), permalink `https://www.instagram.com/reel/Dhrehfxpun9/`.
+  Publishing took about 2 minutes in the background (Instagram's own processing), polled via
+  `vidiq_social_post_status` every ~20-30s until `completed`. vidIQ balance was 35/150 credits at the
+  start of this run (30/150 after the one 5-credit analytics pre-check) — the video upload and social
+  post draft/publish calls were all 0-credit, so no further vidIQ spend this run.
+- Previous-reel performance (from the single pre-check pulled at the very start of this run, reused
+  here instead of a second paid call): 1 Jan "Claude Sonnet 5.6" VALUE reel (Dho5Bk7BDoK) — 165 views,
+  1 like, 42s duration, 15.9% avg watched, 64% skip rate; 31 Dec "2027 pehla batch" workshop-ad
+  (DhmU0XFK9uo) — 41 views, 1 like, 6.2% avg watched, 69.4% skip rate; 30 Dec "Gemini Immersive Audio"
+  VALUE (DhjwGuHOqkg) — 149 views, 1 like, 6.7% avg watched, 79.7% skip rate — all still in the same
+  low-reach/high-skip-rate band recent reels have sat in, nothing new to flag.
+- After publishing, sent Vicky the mp4, cover.jpg and voice-only mp3 directly in this session (not a
+  repo artifact) along with the Roman script, caption and permalink, per the "status report, not a
+  request for permission" instruction — this was a post-publish FYI, not a pause for approval.
 
 ### 2027-01-01 topic ranking (why Claude's Sonnet 5.6 free upgrade won)
 Deep research (several extended WebSearch calls) across angles: new free AI tool launches late
